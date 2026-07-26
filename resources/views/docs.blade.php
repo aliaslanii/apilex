@@ -55,7 +55,7 @@
             }
 
             // 3. Custom User-Agent
-            const userAgent = localStorage.getItem('scramble_user_agent');
+            const userAgent = localStorage.getItem('scramble_user_agent') || (window.defaultUserAgent || '');
             if (userAgent && userAgent.trim() !== '') {
                 updateFetchHeaders(headers, 'X-User-Agent', userAgent.trim());
                 try {
@@ -239,7 +239,13 @@
         (function() {
             const STORAGE_KEY = 'scramble_theme';
             const defaultTheme = "{{ $config->renderer()->get('theme', 'light') }}";
-            const appTitle = @json($config->get('ui.title') ?? config('app.name'));
+            const appName = @json($config->get('ui.title') ?? config('app.name'));
+            const defaultUserAgent = `${appName.replace(/\s+/g, '')} 1000 (iOS; 26.0; iPhone; iPhone17,2; US; AE5FF87C-FF6D-4EE5-B610-04CE1EA1BAF8; en; $RCAnonymousID:0c026fb744eb42c193dcd84c977dda76)`;
+            window.defaultUserAgent = defaultUserAgent;
+
+            function getStoredUserAgent() {
+                return localStorage.getItem('scramble_user_agent') || defaultUserAgent;
+            }
 
             function getStoredTheme() {
                 return localStorage.getItem(STORAGE_KEY) || defaultTheme;
@@ -268,16 +274,16 @@
                 });
             }
 
-            function injectSidebarThemeToggle() {
+            function injectSidebarFooterButtons() {
                 const docsEl = document.getElementById('docs');
                 const root = docsEl?.shadowRoot || document;
 
+                // 1. Inject Theme Toggle at Top Title
                 const nodes = Array.from(root.querySelectorAll('*'));
                 let titleCount = 0;
                 for (const node of nodes) {
                     if (node.children.length === 0 && node.textContent.trim() === appTitle) {
                         titleCount++;
-                        // The sidebar title is always rendered FIRST in Stoplight Elements layout before the main content page title!
                         if (titleCount === 1) {
                             const container = node.parentElement;
                             if (container && !container.querySelector('.sidebar-theme-svg-btn')) {
@@ -306,6 +312,38 @@
                             }
                         }
                     }
+                }
+
+                // 2. Inject Logout Button at Fixed Bottom Left of Sidebar
+                if (!document.getElementById('sidebar-fixed-logout-btn')) {
+                    const logoutBtn = document.createElement('button');
+                    logoutBtn.id = 'sidebar-fixed-logout-btn';
+                    logoutBtn.style.cssText = 'position: fixed; bottom: 16px; left: 16px; z-index: 99999; display: flex; align-items: center; justify-content: center; gap: 6px; padding: 6px 14px; font-family: system-ui, -apple-system, sans-serif; font-size: 12px; font-weight: 600; color: #ef4444; background: rgba(239, 68, 68, 0.12); border: 1px solid rgba(239, 68, 68, 0.3); border-radius: 20px; backdrop-filter: blur(8px); cursor: pointer; transition: all 0.2s ease; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);';
+                    logoutBtn.innerHTML = `
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"></path>
+                            <polyline points="16 17 21 12 16 7"></polyline>
+                            <line x1="21" y1="12" x2="9" y2="12"></line>
+                        </svg>
+                        <span>Logout</span>
+                    `;
+
+                    logoutBtn.addEventListener('mouseenter', () => {
+                        logoutBtn.style.background = 'rgba(239, 68, 68, 0.22)';
+                        logoutBtn.style.transform = 'translateY(-1px)';
+                    });
+                    logoutBtn.addEventListener('mouseleave', () => {
+                        logoutBtn.style.background = 'rgba(239, 68, 68, 0.12)';
+                        logoutBtn.style.transform = 'none';
+                    });
+
+                    logoutBtn.addEventListener('click', () => {
+                        localStorage.removeItem('scramble_auth_token');
+                        localStorage.removeItem('scramble_user_agent');
+                        window.location.reload();
+                    });
+
+                    document.body.appendChild(logoutBtn);
                 }
             }
 
@@ -340,7 +378,8 @@
                             `;
 
                             const uaInput = wrapper.querySelector('.tryit-ua-input');
-                            uaInput.value = localStorage.getItem('scramble_user_agent') || '';
+                            uaInput.placeholder = window.defaultUserAgent || '';
+                            uaInput.value = getStoredUserAgent();
                             uaInput.addEventListener('input', (e) => {
                                 localStorage.setItem('scramble_user_agent', e.target.value.trim());
                             });
@@ -370,7 +409,7 @@
             document.addEventListener('DOMContentLoaded', () => {
                 applyTheme(getStoredTheme());
                 setInterval(() => {
-                    injectSidebarThemeToggle();
+                    injectSidebarFooterButtons();
                     injectUserAgentInputInTryIt();
                 }, 400);
 
@@ -384,7 +423,8 @@
 
                 openBtn?.addEventListener('click', () => {
                     tokenInput.value = localStorage.getItem('scramble_auth_token') || '';
-                    userAgentInput.value = localStorage.getItem('scramble_user_agent') || '';
+                    userAgentInput.placeholder = window.defaultUserAgent || '';
+                    userAgentInput.value = getStoredUserAgent();
                     modal.classList.add('active');
                 });
 
