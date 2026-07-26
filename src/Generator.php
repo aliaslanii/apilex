@@ -2,7 +2,6 @@
 
 namespace AliAslani\Scramble;
 
-use Closure;
 use AliAslani\Scramble\Attributes\Api;
 use AliAslani\Scramble\Attributes\ExcludeAllRoutesFromDocs;
 use AliAslani\Scramble\Attributes\ExcludeRouteFromDocs;
@@ -24,6 +23,7 @@ use AliAslani\Scramble\Support\Generator\UniqueNamesOptionsCollection;
 use AliAslani\Scramble\Support\OperationBuilder;
 use AliAslani\Scramble\Support\RouteInfo;
 use AliAslani\Scramble\Support\ServerFactory;
+use Closure;
 use Illuminate\Routing\Route;
 use Illuminate\Support\Arr;
 use Illuminate\Support\Collection;

@@ -2,8 +2,6 @@
 
 namespace AliAslani\Scramble\Support\InferExtensions;
 
-use Carbon\Carbon;
-use Carbon\CarbonImmutable;
 use AliAslani\Scramble\Infer\AutoResolvingArgumentTypeBag;
 use AliAslani\Scramble\Infer\Extensions\Event\MethodCallEvent;
 use AliAslani\Scramble\Infer\Extensions\Event\PropertyFetchEvent;
@@ -36,6 +34,8 @@ use AliAslani\Scramble\Support\Type\Type;
 use AliAslani\Scramble\Support\Type\TypeWalker;
 use AliAslani\Scramble\Support\Type\Union;
 use AliAslani\Scramble\Support\Type\UnknownType;
+use Carbon\Carbon;
+use Carbon\CarbonImmutable;
 use Illuminate\Database\Eloquent\Attributes\UseResource;
 use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Database\Eloquent\Model;

@@ -13,6 +13,7 @@ use AliAslani\Scramble\DocumentTransformers\CleanupUnusedResponseReferencesTrans
 use AliAslani\Scramble\Extensions\ExceptionToResponseExtension;
 use AliAslani\Scramble\Extensions\OperationExtension;
 use AliAslani\Scramble\Extensions\TypeToSchemaExtension;
+use AliAslani\Scramble\Http\Controllers\LoginController;
 use AliAslani\Scramble\Http\Middleware\RestrictedDocsAccess;
 use AliAslani\Scramble\Infer\Definition\FunctionLikeDefinition;
 use AliAslani\Scramble\Infer\Extensions\ExtensionsBroker;
@@ -102,13 +103,13 @@ class ScrambleServiceProvider extends PackageServiceProvider
     public function configurePackage(Package $package): void
     {
         $package
-            ->name('scramble')
+            ->name('api-docs')
             ->hasConfigFile()
             ->hasCommand(ExportDocumentation::class)
             ->hasCommand(AnalyzeDocumentation::class)
             ->hasCommand(CacheDocumentation::class)
             ->hasCommand(ClearDocumentationCache::class)
-            ->hasViews('scramble');
+            ->hasViews('api-docs');
 
         $this->app->singleton(FileParser::class, function () {
             return new FileParser(
@@ -157,7 +158,7 @@ class ScrambleServiceProvider extends PackageServiceProvider
         $this->app->when(ExtensionsBroker::class)
             ->needs('$extensions')
             ->give(function ($app) {
-                $extensions = array_merge(config('scramble.extensions', []), Scramble::$extensions);
+                $extensions = array_merge(config('api-docs.extensions', []), Scramble::$extensions);
 
                 $inferExtensionsClasses = array_values(array_filter(
                     $extensions,
@@ -213,7 +214,7 @@ class ScrambleServiceProvider extends PackageServiceProvider
         $this->app->when(IndexBuildingBroker::class)
             ->needs('$indexBuilders')
             ->give(function () {
-                $extensions = array_merge(config('scramble.extensions', []), Scramble::$extensions);
+                $extensions = array_merge(config('api-docs.extensions', []), Scramble::$extensions);
 
                 $indexBuilders = array_values(array_filter(
                     $extensions,
@@ -226,7 +227,7 @@ class ScrambleServiceProvider extends PackageServiceProvider
             });
 
         $this->app->bind(TypeTransformer::class, function (Application $application, array $parameters) {
-            $extensions = array_merge(config('scramble.extensions', []), Scramble::$extensions);
+            $extensions = array_merge(config('api-docs.extensions', []), Scramble::$extensions);
 
             $typesToSchemaExtensions = array_values(array_filter(
                 $extensions,
@@ -279,9 +280,9 @@ class ScrambleServiceProvider extends PackageServiceProvider
     public function bootingPackage()
     {
         Scramble::configure()
-            ->useConfig(config('scramble'))
+            ->useConfig(config('api-docs'))
             ->withOperationTransformers(function (OperationTransformers $transformers) {
-                $extensions = array_merge(config('scramble.extensions', []), Scramble::$extensions);
+                $extensions = array_merge(config('api-docs.extensions', []), Scramble::$extensions);
 
                 $operationExtensions = array_values(array_filter(
                     $extensions,
@@ -306,10 +307,22 @@ class ScrambleServiceProvider extends PackageServiceProvider
 
     private function registerRoutes(): void
     {
-        foreach (Scramble::getConfigurationsInstance()->all() as $api => $generatorConfig) {
-            /** @var Router $router */
-            $router = $this->app->get(Router::class);
+        /** @var Router $router */
+        $router = $this->app->get(Router::class);
 
+        $router->get('docs/login', [LoginController::class, 'showLoginForm'])
+            ->middleware(['web'])
+            ->name('api-docs.login');
+
+        $router->post('docs/login', [LoginController::class, 'login'])
+            ->middleware(['web'])
+            ->name('api-docs.login.submit');
+
+        $router->post('docs/logout', [LoginController::class, 'logout'])
+            ->middleware(['web'])
+            ->name('api-docs.logout');
+
+        foreach (Scramble::getConfigurationsInstance()->all() as $api => $generatorConfig) {
             if ($generatorConfig->uiRoute) {
                 $cb = is_callable($generatorConfig->uiRoute)
                     ? $generatorConfig->uiRoute

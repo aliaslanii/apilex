@@ -2,10 +2,10 @@
 
 namespace AliAslani\Scramble\Support\TypeToSchemaExtensions;
 
-use Carbon\CarbonInterface;
 use AliAslani\Scramble\Extensions\TypeToSchemaExtension;
 use AliAslani\Scramble\Support\Generator\Types\StringType;
 use AliAslani\Scramble\Support\Type\Type;
+use Carbon\CarbonInterface;
 
 class CarbonInterfaceToSchema extends TypeToSchemaExtension
 {

@@ -2,7 +2,6 @@
 
 namespace AliAslani\Scramble\Attributes;
 
-use Attribute;
 use AliAslani\Scramble\Infer\Services\FileNameResolver;
 use AliAslani\Scramble\PhpDoc\PhpDocTypeHelper;
 use AliAslani\Scramble\Support\Generator\Reference;
@@ -12,6 +11,7 @@ use AliAslani\Scramble\Support\Generator\Types\StringType;
 use AliAslani\Scramble\Support\Generator\Types\Type;
 use AliAslani\Scramble\Support\Generator\TypeTransformer;
 use AliAslani\Scramble\Support\PhpDoc;
+use Attribute;
 use Illuminate\Support\Str;
 use PHPStan\PhpDocParser\Ast\Type\IdentifierTypeNode;
 

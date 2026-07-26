@@ -2,7 +2,6 @@
 
 namespace AliAslani\Scramble\RuleTransformers;
 
-use BackedEnum;
 use AliAslani\Scramble\Contracts\RuleTransformer;
 use AliAslani\Scramble\Support\EnumTransformer;
 use AliAslani\Scramble\Support\Generator\Types\Type;
@@ -10,6 +9,7 @@ use AliAslani\Scramble\Support\Generator\TypeTransformer;
 use AliAslani\Scramble\Support\RuleTransforming\NormalizedRule;
 use AliAslani\Scramble\Support\RuleTransforming\RuleTransformerContext;
 use AliAslani\Scramble\Support\Type\ObjectType;
+use BackedEnum;
 use Illuminate\Validation\Rules\Enum;
 
 class EnumRule implements RuleTransformer

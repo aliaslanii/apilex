@@ -2,9 +2,9 @@
 
 namespace AliAslani\Scramble\Infer\Contracts;
 
-use Countable;
 use AliAslani\Scramble\Support\Type\Type;
 use AliAslani\Scramble\Support\Type\UnknownType;
+use Countable;
 
 interface ArgumentTypeBag extends Countable
 {

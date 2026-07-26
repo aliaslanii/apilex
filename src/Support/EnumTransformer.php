@@ -2,11 +2,11 @@
 
 namespace AliAslani\Scramble\Support;
 
-use BackedEnum;
 use AliAslani\Scramble\Support\Generator\Types as OpenApi;
 use AliAslani\Scramble\Support\Generator\Types\IntegerType;
 use AliAslani\Scramble\Support\Generator\Types\StringType;
 use AliAslani\Scramble\Support\Generator\Types\UnknownType;
+use BackedEnum;
 use Illuminate\Support\Collection;
 use Illuminate\Support\Str;
 use ReflectionEnum;
@@ -35,8 +35,8 @@ class EnumTransformer
     public static function make(string $enumClassName): self
     {
         return new self($enumClassName, [
-            'nameStrategy' => config('scramble.enum_cases_names_strategy'),
-            'descriptionStrategy' => config('scramble.enum_cases_description_strategy'),
+            'nameStrategy' => config('api-docs.enum_cases_names_strategy'),
+            'descriptionStrategy' => config('api-docs.enum_cases_description_strategy'),
         ]);
     }
 

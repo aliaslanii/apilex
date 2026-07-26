@@ -2,7 +2,6 @@
 
 namespace AliAslani\Scramble\Infer\Reflector;
 
-use Closure;
 use AliAslani\Scramble\Infer;
 use AliAslani\Scramble\Infer\Definition\FunctionLikeDefinition;
 use AliAslani\Scramble\Infer\Services\FileNameResolver;
@@ -10,6 +9,7 @@ use AliAslani\Scramble\Infer\Services\FileParser;
 use AliAslani\Scramble\Infer\Visitors\PhpDocResolver;
 use AliAslani\Scramble\Support\IndexBuilders\IndexBuilder;
 use AliAslani\Scramble\Support\IndexBuilders\ScopeCollector;
+use Closure;
 use Laravel\SerializableClosure\Support\ReflectionClosure;
 use PhpParser\NameContext;
 use PhpParser\Node;

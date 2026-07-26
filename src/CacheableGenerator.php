@@ -15,8 +15,8 @@ class CacheableGenerator
     {
         $config ??= Scramble::getGeneratorConfig(Scramble::DEFAULT_API);
 
-        $store = config('scramble.cache.store');
-        $keyBase = config('scramble.cache.key');
+        $store = config('api-docs.cache.store');
+        $keyBase = config('api-docs.cache.key');
 
         if (! is_string($store) || ! is_string($keyBase)) {
             return ($this->generator)($config);

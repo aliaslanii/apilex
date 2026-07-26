@@ -23,7 +23,7 @@ class CacheDocumentation extends Command
             return self::SUCCESS;
         }
 
-        $store = config('scramble.cache.store');
+        $store = config('api-docs.cache.store');
         if (! is_string($store)) {
             return self::SUCCESS;
         }

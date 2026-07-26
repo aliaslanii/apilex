@@ -2,13 +2,13 @@
 
 namespace AliAslani\Scramble\Infer\Flow;
 
-use Closure;
 use AliAslani\Scramble\Support\Type\Reference\MethodCallReferenceType;
 use AliAslani\Scramble\Support\Type\Reference\PotentialMethodMutatingCallType;
 use AliAslani\Scramble\Support\Type\Type;
 use AliAslani\Scramble\Support\Type\Union;
 use AliAslani\Scramble\Support\Type\UnknownType;
 use AliAslani\Scramble\Support\Type\VoidType;
+use Closure;
 use PhpParser\Node\Expr;
 use PhpParser\Node\Expr\Variable;
 use PhpParser\Node\Identifier;

@@ -33,7 +33,7 @@ class ApiPath
         }
 
         throw new InvalidArgumentException(
-            'Invalid scramble.api_path config. Expected a string or an array with `include` and/or `exclude` keys.'
+            'Invalid api-docs.api_path config. Expected a string or an array with `include` and/or `exclude` keys.'
         );
     }
 

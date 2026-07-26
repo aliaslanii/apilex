@@ -2,7 +2,6 @@
 
 namespace AliAslani\Scramble;
 
-use Closure;
 use AliAslani\Scramble\Configuration\ApiPath;
 use AliAslani\Scramble\Configuration\DocumentTransformers;
 use AliAslani\Scramble\Configuration\JsonApiConfig;
@@ -16,6 +15,7 @@ use AliAslani\Scramble\Contracts\RuleTransformer;
 use AliAslani\Scramble\Contracts\SecurityDocumentationStrategy;
 use AliAslani\Scramble\Enums\JsonApiArraySerialization;
 use AliAslani\Scramble\Support\Generator\ServerVariable;
+use Closure;
 use Illuminate\Routing\Route;
 use Illuminate\Routing\Router;
 use Illuminate\Support\Arr;
@@ -84,14 +84,14 @@ class GeneratorConfig
             $ui = $this->get('ui', []);
 
             return new RendererConfig(array_merge(
-                ['view' => 'scramble::docs'],
+                ['view' => 'api-docs::docs'],
                 $this->get('renderers.elements', []),
                 collect(is_array($ui) ? $ui : [])->mapWithKeys(fn ($v, $k) => [Str::camel($k) => $v])->all(),
             ));
         }
 
         return new RendererConfig(array_merge(
-            ['view' => 'scramble::docs'],
+            ['view' => 'api-docs::docs'],
             $this->get('renderers.'.$this->get('renderer', 'elements'), []),
         ));
     }
@@ -311,7 +311,7 @@ class GeneratorConfig
 
         if ($class === null) {
             throw new InvalidArgumentException(
-                'Invalid scramble.security_strategy config. Expected null, a class-string, or [class-string, options array].'
+                'Invalid api-docs.security_strategy config. Expected null, a class-string, or [class-string, options array].'
             );
         }
 

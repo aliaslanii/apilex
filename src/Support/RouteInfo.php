@@ -2,7 +2,6 @@
 
 namespace AliAslani\Scramble\Support;
 
-use Closure;
 use AliAslani\Scramble\Infer;
 use AliAslani\Scramble\Infer\Reflector\ClosureReflector;
 use AliAslani\Scramble\Infer\Reflector\MethodReflector;
@@ -11,6 +10,7 @@ use AliAslani\Scramble\Support\IndexBuilders\RequestParametersBuilder;
 use AliAslani\Scramble\Support\IndexBuilders\ScopeCollector;
 use AliAslani\Scramble\Support\OperationExtensions\ParameterExtractor\InferredParameter;
 use AliAslani\Scramble\Support\Type\FunctionType;
+use Closure;
 use Illuminate\Routing\Route;
 use Laravel\SerializableClosure\Support\ReflectionClosure;
 use LogicException;

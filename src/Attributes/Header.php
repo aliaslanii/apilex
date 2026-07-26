@@ -2,7 +2,6 @@
 
 namespace AliAslani\Scramble\Attributes;
 
-use Attribute;
 use AliAslani\Scramble\PhpDoc\PhpDocTypeHelper;
 use AliAslani\Scramble\Support\Generator\Header as OpenApiHeader;
 use AliAslani\Scramble\Support\Generator\MissingValue as OpenApiMissingValue;
@@ -12,6 +11,7 @@ use AliAslani\Scramble\Support\Generator\Types\StringType;
 use AliAslani\Scramble\Support\Generator\Types\Type as OpenApiType;
 use AliAslani\Scramble\Support\Generator\TypeTransformer;
 use AliAslani\Scramble\Support\PhpDoc;
+use Attribute;
 use PHPStan\PhpDocParser\Ast\Type\IdentifierTypeNode;
 
 #[Attribute(Attribute::IS_REPEATABLE | Attribute::TARGET_METHOD | Attribute::TARGET_FUNCTION)]

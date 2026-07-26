@@ -2,7 +2,6 @@
 
 namespace AliAslani\Scramble\Infer\Flow;
 
-use Closure;
 use AliAslani\Scramble\Infer\Scope\NodeTypesResolver;
 use AliAslani\Scramble\Infer\Scope\Scope;
 use AliAslani\Scramble\Infer\SimpleTypeGetters\BooleanNotTypeGetter;
@@ -27,6 +26,7 @@ use AliAslani\Scramble\Support\Type\SelfType;
 use AliAslani\Scramble\Support\Type\Type;
 use AliAslani\Scramble\Support\Type\Union;
 use AliAslani\Scramble\Support\Type\UnknownType;
+use Closure;
 use PhpParser\Node as PhpParserNode;
 use PhpParser\Node\Expr;
 use PhpParser\Node\Expr\NullsafeMethodCall;

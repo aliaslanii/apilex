@@ -8,14 +8,14 @@ trait ManagesDocumentationCache
 {
     protected function ensureDocumentationCacheConfigured(): bool
     {
-        if (! is_string(config('scramble.cache.store'))) {
-            $this->info('Documentation cache store is not configured. Set `scramble.cache.store` in your config.');
+        if (! is_string(config('api-docs.cache.store'))) {
+            $this->info('Documentation cache store is not configured. Set `api-docs.cache.store` in your config.');
 
             return false;
         }
 
-        if (! is_string(config('scramble.cache.key'))) {
-            $this->info('Documentation cache key is not configured. Set `scramble.cache.key` in your config.');
+        if (! is_string(config('api-docs.cache.key'))) {
+            $this->info('Documentation cache key is not configured. Set `api-docs.cache.key` in your config.');
 
             return false;
         }
@@ -37,7 +37,7 @@ trait ManagesDocumentationCache
 
     protected function cacheKey(string $api): string
     {
-        $key = config('scramble.cache.key');
+        $key = config('api-docs.cache.key');
 
         return (is_string($key) ? $key : '').':'.$api;
     }
