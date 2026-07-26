@@ -11,7 +11,7 @@ class RestrictedDocsAccess
 {
     public function handle(Request $request, Closure $next): Response
     {
-        $authEnabled = config('api-docs.auth.enabled', false);
+        $authEnabled = config('api-docs.auth.enabled', true);
 
         if (! $authEnabled) {
             return $next($request);

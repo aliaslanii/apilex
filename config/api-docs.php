@@ -141,7 +141,7 @@ return [
     'flatten_deep_query_parameters' => true,
 
     'auth' => [
-        'enabled' => env('API_DOCS_AUTH_ENABLED', false),
+        'enabled' => env('API_DOCS_AUTH_ENABLED', true),
         'username' => env('API_DOCS_USERNAME', 'admin'),
         'password' => env('API_DOCS_PASSWORD', 'secret'),
         'token' => env('API_DOCS_TOKEN', null),
