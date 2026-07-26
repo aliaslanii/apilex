@@ -1,6 +1,6 @@
-# Scramble
+# Apilex
 
-Scramble generates API documentation for Laravel projects without requiring you to manually write PHPDoc annotations. Docs are generated in OpenAPI 3.1.0 format.
+**Apilex** automatically generates OpenAPI 3.1.0 specification and interactive documentation for Laravel projects without requiring you to manually write PHPDoc annotations or attributes.
 
 ## Author & Maintainer
 
@@ -8,22 +8,34 @@ Developed and maintained by **Ali Aslani** ([me@aliaslani.dev](mailto:me@aliasla
 
 ## Introduction
 
-The main motto of the project is generating your API documentation without requiring you to annotate your code.
+The main objective of **Apilex** is to generate precise, zero-config API documentation directly from your code implementation.
 
-This allows you to focus on code and avoid annotating every possible param/field as it may result in outdated documentation. By generating docs automatically from the code your API will always have up-to-date docs which you can trust.
+This allows developers to focus on writing clean code and avoiding tedious manual annotations that frequently become outdated. By analyzing your codebase dynamically, **Apilex** keeps your API documentation always in sync with your real endpoints.
+
+## Features
+
+- 🚀 **Zero-Config**: Generates docs without mandatory code annotations.
+- ⚡ **OpenAPI 3.1.0 Standard**: Outputs strict, standardized schema definitions.
+- 🎨 **Interactive UI**: Built-in documentation UI viewer out-of-the-box.
+- 📦 **Laravel Support**: Supports Laravel 10.x, 11.x, 12.x, and 13.x.
 
 ## Installation
 
-You can install the package via composer:
+You can install the package via Composer:
+
 ```shell
-composer require aliaslani/scramble
+composer require aliaslani/apilex
 ```
 
 ## Usage
 
-After install you will have 2 routes added to your application:
+After installation, the following default routes will be available in your application:
 
-- `/docs/api` - UI viewer for your documentation
-- `/docs/api.json` - OpenAPI document in JSON format describing your API.
+- `/docs/api` - Interactive UI viewer for your API documentation.
+- `/docs/api.json` - OpenAPI specification document in JSON format.
 
-By default, these routes are available only in `local` environment.
+By default, documentation routes are enabled in the `local` environment.
+
+## License
+
+The MIT License (MIT). Please see [LICENSE.md](LICENSE.md) for more information.
