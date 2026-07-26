@@ -61,12 +61,20 @@ class RequestEssentialsExtension extends OperationExtension
             $moduleName = null;
             if (Str::contains($className, 'Modules\\')) {
                 $moduleName = Str::between($className, 'Modules\\', '\\');
+            } elseif (! Str::startsWith($className, ['App\\', 'Illuminate\\', 'AliAslani\\'])) {
+                $firstSegment = Str::before($className, '\\');
+                if ($firstSegment && $firstSegment !== $className) {
+                    $moduleName = $firstSegment;
+                }
             }
 
             if (Str::contains($className, 'Controllers\\')) {
                 $subNamespace = Str::after($className, 'Controllers\\');
                 if (Str::contains($subNamespace, '\\')) {
-                    $folderTag = str_replace('\\', ' / ', Str::beforeLast($subNamespace, '\\'));
+                    $foldersString = Str::beforeLast($subNamespace, '\\');
+                    $folderTag = Str::contains($foldersString, '\\')
+                        ? Str::afterLast($foldersString, '\\')
+                        : $foldersString;
                 } else {
                     $folderTag = $defaultName;
                 }
