@@ -56,38 +56,44 @@ class RequestEssentialsExtension extends OperationExtension
             ]);
         }
 
-        $folderTag = null;
+        $tag = null;
         if ($className) {
+            $normalizedClass = str_replace('/', '\\', trim($className, '\\'));
+
             $moduleName = null;
-            if (Str::contains($className, 'Modules\\')) {
-                $moduleName = Str::between($className, 'Modules\\', '\\');
-            } elseif (! Str::startsWith($className, ['App\\', 'Illuminate\\', 'AliAslani\\'])) {
-                $firstSegment = Str::before($className, '\\');
-                if ($firstSegment && $firstSegment !== $className) {
-                    $moduleName = $firstSegment;
+            if (Str::startsWith($normalizedClass, 'Modules\\')) {
+                $parts = explode('\\', $normalizedClass);
+                $moduleName = $parts[1] ?? null;
+            } elseif (! Str::startsWith($normalizedClass, ['App\\', 'Illuminate\\', 'AliAslani\\'])) {
+                $parts = explode('\\', $normalizedClass);
+                if (count($parts) > 1) {
+                    $moduleName = $parts[0];
                 }
             }
 
-            if (Str::contains($className, 'Controllers\\')) {
-                $subNamespace = Str::after($className, 'Controllers\\');
-                if (Str::contains($subNamespace, '\\')) {
-                    $foldersString = Str::beforeLast($subNamespace, '\\');
-                    $folderTag = Str::contains($foldersString, '\\')
-                        ? Str::afterLast($foldersString, '\\')
-                        : $foldersString;
-                } else {
-                    $folderTag = $defaultName;
+            $lastFolder = null;
+            if (Str::contains($normalizedClass, '\\Controllers\\')) {
+                $subNamespace = Str::after($normalizedClass, '\\Controllers\\');
+                $parts = explode('\\', $subNamespace);
+                array_pop($parts);
+
+                if (! empty($parts)) {
+                    $lastFolder = end($parts);
                 }
             }
+
+            $lastFolder = $lastFolder ?: $defaultName;
 
             if ($moduleName) {
-                $folderTag = $folderTag ? "{$moduleName} / {$folderTag}" : $moduleName;
+                $tag = "{$moduleName}/{$lastFolder}";
+            } else {
+                $tag = $lastFolder;
             }
         }
 
         return array_values(array_unique(array_filter([
             ...$this->extractTagsForMethod($routeInfo),
-            $folderTag ?: ($defaultName ?: 'Other'),
+            $tag ?: ($defaultName ?: 'Other'),
         ])));
     }
 
