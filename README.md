@@ -1,0 +1,29 @@
+# Scramble
+
+Scramble generates API documentation for Laravel projects without requiring you to manually write PHPDoc annotations. Docs are generated in OpenAPI 3.1.0 format.
+
+## Author & Maintainer
+
+Developed and maintained by **Ali Aslani** ([me@aliaslani.dev](mailto:me@aliaslani.dev)).
+
+## Introduction
+
+The main motto of the project is generating your API documentation without requiring you to annotate your code.
+
+This allows you to focus on code and avoid annotating every possible param/field as it may result in outdated documentation. By generating docs automatically from the code your API will always have up-to-date docs which you can trust.
+
+## Installation
+
+You can install the package via composer:
+```shell
+composer require aliaslani/scramble
+```
+
+## Usage
+
+After install you will have 2 routes added to your application:
+
+- `/docs/api` - UI viewer for your documentation
+- `/docs/api.json` - OpenAPI document in JSON format describing your API.
+
+By default, these routes are available only in `local` environment.
