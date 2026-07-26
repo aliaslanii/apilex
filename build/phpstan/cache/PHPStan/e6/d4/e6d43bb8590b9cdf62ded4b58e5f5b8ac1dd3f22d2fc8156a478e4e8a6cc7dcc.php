@@ -2,7 +2,7 @@
 
 // odsl-/Users/aliaslani/Developer/apilex/src/Support/OperationExtensions/RequestEssentialsExtension.php-PHPStan\BetterReflection\Reflection\ReflectionClass-AliAslani\Scramble\Support\OperationExtensions\RequestEssentialsExtension
 return \PHPStan\Cache\CacheItem::__set_state(array(
-   'variableKey' => 'v2-6.70.0.3-8.4.23-612fe179d4d1c9fa0564734696a32e81550aa3afed4421ff0d930a277e34f5ea',
+   'variableKey' => 'v2-6.70.0.3-8.4.23-cd620040f6170d17b2caaa76050b4f34681422cce01640a562d2fd09ebab0235',
    'data' => 
   array (
     'locatedSource' => 
@@ -27,7 +27,7 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
     array (
     ),
     'startLine' => 29,
-    'endLine' => 294,
+    'endLine' => 302,
     'startColumn' => 1,
     'endColumn' => 1,
     'parentClassName' => 'AliAslani\\Scramble\\Extensions\\OperationExtension',
@@ -339,7 +339,7 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
  * @return string[]
  */',
         'startLine' => 44,
-        'endLine' => 84,
+        'endLine' => 92,
         'startColumn' => 5,
         'endColumn' => 5,
         'couldThrow' => false,
@@ -377,8 +377,8 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
             'attributes' => 
             array (
             ),
-            'startLine' => 86,
-            'endLine' => 86,
+            'startLine' => 94,
+            'endLine' => 94,
             'startColumn' => 28,
             'endColumn' => 47,
             'parameterIndex' => 0,
@@ -403,8 +403,8 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
             'attributes' => 
             array (
             ),
-            'startLine' => 86,
-            'endLine' => 86,
+            'startLine' => 94,
+            'endLine' => 94,
             'startColumn' => 50,
             'endColumn' => 69,
             'parameterIndex' => 1,
@@ -417,8 +417,8 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
         array (
         ),
         'docComment' => NULL,
-        'startLine' => 86,
-        'endLine' => 113,
+        'startLine' => 94,
+        'endLine' => 121,
         'startColumn' => 5,
         'endColumn' => 5,
         'couldThrow' => false,
@@ -456,8 +456,8 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
             'attributes' => 
             array (
             ),
-            'startLine' => 115,
-            'endLine' => 115,
+            'startLine' => 123,
+            'endLine' => 123,
             'startColumn' => 41,
             'endColumn' => 60,
             'parameterIndex' => 0,
@@ -478,8 +478,8 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
         array (
         ),
         'docComment' => NULL,
-        'startLine' => 115,
-        'endLine' => 128,
+        'startLine' => 123,
+        'endLine' => 136,
         'startColumn' => 5,
         'endColumn' => 5,
         'couldThrow' => false,
@@ -517,8 +517,8 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
             'attributes' => 
             array (
             ),
-            'startLine' => 136,
-            'endLine' => 136,
+            'startLine' => 144,
+            'endLine' => 144,
             'startColumn' => 44,
             'endColumn' => 55,
             'parameterIndex' => 0,
@@ -536,8 +536,8 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
  *
  * Domain is matching if all the server variables matching.
  */',
-        'startLine' => 136,
-        'endLine' => 156,
+        'startLine' => 144,
+        'endLine' => 164,
         'startColumn' => 5,
         'endColumn' => 5,
         'couldThrow' => false,
@@ -575,8 +575,8 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
             'attributes' => 
             array (
             ),
-            'startLine' => 158,
-            'endLine' => 158,
+            'startLine' => 166,
+            'endLine' => 166,
             'startColumn' => 53,
             'endColumn' => 74,
             'parameterIndex' => 0,
@@ -601,8 +601,8 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
             'attributes' => 
             array (
             ),
-            'startLine' => 158,
-            'endLine' => 158,
+            'startLine' => 166,
+            'endLine' => 166,
             'startColumn' => 77,
             'endColumn' => 96,
             'parameterIndex' => 1,
@@ -615,8 +615,8 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
         array (
         ),
         'docComment' => NULL,
-        'startLine' => 158,
-        'endLine' => 161,
+        'startLine' => 166,
+        'endLine' => 169,
         'startColumn' => 5,
         'endColumn' => 5,
         'couldThrow' => false,
@@ -654,8 +654,8 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
             'attributes' => 
             array (
             ),
-            'startLine' => 163,
-            'endLine' => 163,
+            'startLine' => 171,
+            'endLine' => 171,
             'startColumn' => 43,
             'endColumn' => 61,
             'parameterIndex' => 0,
@@ -680,8 +680,8 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
             'attributes' => 
             array (
             ),
-            'startLine' => 163,
-            'endLine' => 163,
+            'startLine' => 171,
+            'endLine' => 171,
             'startColumn' => 64,
             'endColumn' => 80,
             'parameterIndex' => 1,
@@ -694,8 +694,8 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
         array (
         ),
         'docComment' => NULL,
-        'startLine' => 163,
-        'endLine' => 176,
+        'startLine' => 171,
+        'endLine' => 184,
         'startColumn' => 5,
         'endColumn' => 5,
         'couldThrow' => false,
@@ -733,8 +733,8 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
             'attributes' => 
             array (
             ),
-            'startLine' => 178,
-            'endLine' => 178,
+            'startLine' => 186,
+            'endLine' => 186,
             'startColumn' => 43,
             'endColumn' => 62,
             'parameterIndex' => 0,
@@ -747,8 +747,8 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
         array (
         ),
         'docComment' => NULL,
-        'startLine' => 178,
-        'endLine' => 191,
+        'startLine' => 186,
+        'endLine' => 199,
         'startColumn' => 5,
         'endColumn' => 5,
         'couldThrow' => false,
@@ -786,8 +786,8 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
             'attributes' => 
             array (
             ),
-            'startLine' => 193,
-            'endLine' => 193,
+            'startLine' => 201,
+            'endLine' => 201,
             'startColumn' => 37,
             'endColumn' => 56,
             'parameterIndex' => 0,
@@ -800,8 +800,8 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
         array (
         ),
         'docComment' => NULL,
-        'startLine' => 193,
-        'endLine' => 238,
+        'startLine' => 201,
+        'endLine' => 246,
         'startColumn' => 5,
         'endColumn' => 5,
         'couldThrow' => false,
@@ -839,8 +839,8 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
             'attributes' => 
             array (
             ),
-            'startLine' => 243,
-            'endLine' => 243,
+            'startLine' => 251,
+            'endLine' => 251,
             'startColumn' => 47,
             'endColumn' => 66,
             'parameterIndex' => 0,
@@ -863,8 +863,8 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
         'docComment' => '/**
  * @return ReflectionAttribute<Group>[]
  */',
-        'startLine' => 243,
-        'endLine' => 255,
+        'startLine' => 251,
+        'endLine' => 263,
         'startColumn' => 5,
         'endColumn' => 5,
         'couldThrow' => false,
@@ -902,8 +902,8 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
             'attributes' => 
             array (
             ),
-            'startLine' => 257,
-            'endLine' => 257,
+            'startLine' => 265,
+            'endLine' => 265,
             'startColumn' => 42,
             'endColumn' => 61,
             'parameterIndex' => 0,
@@ -924,8 +924,8 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
         array (
         ),
         'docComment' => NULL,
-        'startLine' => 257,
-        'endLine' => 272,
+        'startLine' => 265,
+        'endLine' => 280,
         'startColumn' => 5,
         'endColumn' => 5,
         'couldThrow' => false,
@@ -963,8 +963,8 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
             'attributes' => 
             array (
             ),
-            'startLine' => 274,
-            'endLine' => 274,
+            'startLine' => 282,
+            'endLine' => 282,
             'startColumn' => 66,
             'endColumn' => 85,
             'parameterIndex' => 0,
@@ -989,8 +989,8 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
             'attributes' => 
             array (
             ),
-            'startLine' => 274,
-            'endLine' => 274,
+            'startLine' => 282,
+            'endLine' => 282,
             'startColumn' => 88,
             'endColumn' => 107,
             'parameterIndex' => 1,
@@ -1011,8 +1011,8 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
         array (
         ),
         'docComment' => NULL,
-        'startLine' => 274,
-        'endLine' => 287,
+        'startLine' => 282,
+        'endLine' => 295,
         'startColumn' => 5,
         'endColumn' => 5,
         'couldThrow' => false,
@@ -1050,8 +1050,8 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
             'attributes' => 
             array (
             ),
-            'startLine' => 289,
-            'endLine' => 289,
+            'startLine' => 297,
+            'endLine' => 297,
             'startColumn' => 51,
             'endColumn' => 70,
             'parameterIndex' => 0,
@@ -1091,8 +1091,8 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
         array (
         ),
         'docComment' => NULL,
-        'startLine' => 289,
-        'endLine' => 293,
+        'startLine' => 297,
+        'endLine' => 301,
         'startColumn' => 5,
         'endColumn' => 5,
         'couldThrow' => false,

@@ -5585,7 +5585,7 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
     ),
     '/Users/aliaslani/Developer/apilex/src/Support/OperationExtensions/RequestEssentialsExtension.php' => 
     array (
-      0 => '612fe179d4d1c9fa0564734696a32e81550aa3afed4421ff0d930a277e34f5ea',
+      0 => 'cd620040f6170d17b2caaa76050b4f34681422cce01640a562d2fd09ebab0235',
       1 => 
       array (
         0 => 'aliaslani\\scramble\\support\\operationextensions\\requestessentialsextension',
