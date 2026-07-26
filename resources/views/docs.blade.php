@@ -351,12 +351,14 @@
                 const docsEl = document.getElementById('docs');
                 const root = docsEl?.shadowRoot || document;
 
-                const nodes = Array.from(root.querySelectorAll('button, div, span'));
-                for (const node of nodes) {
-                    if ((node.textContent.trim() === 'Send API Request' || node.textContent.trim() === 'Send Request') && node.children.length === 0) {
-                        const container = node.closest('div');
+                // Search for send request buttons and tryit container elements inside shadow root
+                const allElements = Array.from(root.querySelectorAll('*'));
+                for (const el of allElements) {
+                    const text = el.textContent?.trim();
+                    if ((text === 'Send API Request' || text === 'Send Request' || text === 'Send') && el.children.length === 0 && (el.tagName === 'BUTTON' || el.getAttribute('role') === 'button' || el.classList.contains('sl-button') || el.closest('button'))) {
+                        const targetBtn = el.tagName === 'BUTTON' ? el : (el.closest('button') || el);
+                        const container = targetBtn.parentElement;
                         if (container && !container.querySelector('.tryit-headers-wrapper')) {
-                            // Enforce vertical column layout with right alignment for button
                             container.style.display = 'flex';
                             container.style.flexDirection = 'column';
                             container.style.alignItems = 'flex-end';
@@ -369,7 +371,7 @@
                             wrapper.innerHTML = `
                                 <div>
                                     <label style="font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; opacity: 0.85; margin-bottom: 4px; display: block;">User-Agent</label>
-                                    <input type="text" class="tryit-ua-input" placeholder="e.g. TravelyApp/1.0.0 (iOS)" style="width: 100%; padding: 8px 12px; border-radius: 6px; font-size: 12px; border: 1px solid rgba(125, 125, 125, 0.3); background: rgba(0,0,0,0.06); color: inherit; box-sizing: border-box; font-family: inherit;" />
+                                    <input type="text" class="tryit-ua-input" placeholder="e.g. Travely/1.0 (iOS)" style="width: 100%; padding: 8px 12px; border-radius: 6px; font-size: 12px; border: 1px solid rgba(125, 125, 125, 0.3); background: rgba(0,0,0,0.06); color: inherit; box-sizing: border-box; font-family: inherit;" />
                                 </div>
                                 <div>
                                     <label style="font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; opacity: 0.85; margin-bottom: 4px; display: block;">Authorization Token</label>
@@ -390,15 +392,14 @@
                                 localStorage.setItem('scramble_auth_token', e.target.value.trim());
                             });
 
-                            container.insertBefore(wrapper, node);
+                            container.insertBefore(wrapper, targetBtn);
 
-                            // Make the Send API Request button compact and align it to the right
-                            node.style.width = 'auto';
-                            node.style.alignSelf = 'flex-end';
-                            node.style.padding = '8px 16px';
-                            node.style.fontSize = '12px';
-                            node.style.fontWeight = '600';
-                            node.style.borderRadius = '6px';
+                            targetBtn.style.width = 'auto';
+                            targetBtn.style.alignSelf = 'flex-end';
+                            targetBtn.style.padding = '8px 16px';
+                            targetBtn.style.fontSize = '12px';
+                            targetBtn.style.fontWeight = '600';
+                            targetBtn.style.borderRadius = '6px';
                         }
                     }
                 }
