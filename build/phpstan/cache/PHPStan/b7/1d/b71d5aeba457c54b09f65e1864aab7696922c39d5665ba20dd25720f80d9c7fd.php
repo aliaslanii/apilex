@@ -2,7 +2,7 @@
 
 // odsl-/Users/aliaslani/Developer/apilex/src/Http/Middleware/RestrictedDocsAccess.php-PHPStan\BetterReflection\Reflection\ReflectionClass-AliAslani\Scramble\Http\Middleware\RestrictedDocsAccess
 return \PHPStan\Cache\CacheItem::__set_state(array(
-   'variableKey' => 'v2-6.70.0.3-8.4.23-6a512f8e58952357886db9f29b0d17bdad8b03590f8048a74627f3f36f0ecd27',
+   'variableKey' => 'v2-6.70.0.3-8.4.23-f763ef515471f0eb48ef2e1c025cc1e9447f5f8d1647b87c72906bd0663a476b',
    'data' => 
   array (
     'locatedSource' => 

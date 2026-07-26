@@ -1030,7 +1030,7 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
     ),
     '/Users/aliaslani/Developer/apilex/src/Http/Middleware/RestrictedDocsAccess.php' => 
     array (
-      0 => '6a512f8e58952357886db9f29b0d17bdad8b03590f8048a74627f3f36f0ecd27',
+      0 => 'f763ef515471f0eb48ef2e1c025cc1e9447f5f8d1647b87c72906bd0663a476b',
       1 => 
       array (
         0 => 'aliaslani\\scramble\\http\\middleware\\restricteddocsaccess',
@@ -5585,7 +5585,7 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
     ),
     '/Users/aliaslani/Developer/apilex/src/Support/OperationExtensions/RequestEssentialsExtension.php' => 
     array (
-      0 => 'cd620040f6170d17b2caaa76050b4f34681422cce01640a562d2fd09ebab0235',
+      0 => '8dc5a7eafe478a6449b53d7ca597a0d2c6df8fee76f10662b7062b4b8d3273bb',
       1 => 
       array (
         0 => 'aliaslani\\scramble\\support\\operationextensions\\requestessentialsextension',

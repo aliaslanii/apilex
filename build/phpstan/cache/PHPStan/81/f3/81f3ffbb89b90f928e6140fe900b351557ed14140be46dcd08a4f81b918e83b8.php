@@ -640,7 +640,7 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
     ),
     1 => 
     array (
-      '/Users/aliaslani/Developer/apilex/src/Support/OperationExtensions/RequestEssentialsExtension.php' => 'cd620040f6170d17b2caaa76050b4f34681422cce01640a562d2fd09ebab0235',
+      '/Users/aliaslani/Developer/apilex/src/Support/OperationExtensions/RequestEssentialsExtension.php' => '8dc5a7eafe478a6449b53d7ca597a0d2c6df8fee76f10662b7062b4b8d3273bb',
     ),
   ),
 ));

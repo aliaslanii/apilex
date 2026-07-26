@@ -7,7 +7,7 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
   array (
     '/Users/aliaslani/Developer/apilex/config/api-docs.php' => 
     array (
-      0 => '5ce16db49eae04ef14823be74feb3a8c76decba8167114b99bbeee806f00ed83',
+      0 => '82d192be670e42009843a4a484f10539f5b459c2465ab4a959d8b84518b87f56',
       1 => 
       array (
       ),
