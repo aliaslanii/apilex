@@ -57,12 +57,23 @@ class RequestEssentialsExtension extends OperationExtension
         }
 
         $folderTag = null;
-        if ($className && Str::contains($className, 'Controllers\\')) {
-            $subNamespace = Str::after($className, 'Controllers\\');
-            if (Str::contains($subNamespace, '\\')) {
-                $folderTag = str_replace('\\', ' / ', Str::beforeLast($subNamespace, '\\'));
-            } else {
-                $folderTag = $defaultName;
+        if ($className) {
+            $moduleName = null;
+            if (Str::contains($className, 'Modules\\')) {
+                $moduleName = Str::between($className, 'Modules\\', '\\');
+            }
+
+            if (Str::contains($className, 'Controllers\\')) {
+                $subNamespace = Str::after($className, 'Controllers\\');
+                if (Str::contains($subNamespace, '\\')) {
+                    $folderTag = str_replace('\\', ' / ', Str::beforeLast($subNamespace, '\\'));
+                } else {
+                    $folderTag = $defaultName;
+                }
+            }
+
+            if ($moduleName) {
+                $folderTag = $folderTag ? "{$moduleName} / {$folderTag}" : $moduleName;
             }
         }
 
