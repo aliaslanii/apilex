@@ -240,6 +240,7 @@
             const STORAGE_KEY = 'scramble_theme';
             const defaultTheme = "{{ $config->renderer()->get('theme', 'light') }}";
             const appName = @json($config->get('ui.title') ?? config('app.name'));
+            const appTitle = appName;
             const defaultUserAgent = `${appName.replace(/\s+/g, '')} 1000 (iOS; 26.0; iPhone; iPhone17,2; US; AE5FF87C-FF6D-4EE5-B610-04CE1EA1BAF8; en; $RCAnonymousID:0c026fb744eb42c193dcd84c977dda76)`;
             window.defaultUserAgent = defaultUserAgent;
 
@@ -278,11 +279,12 @@
                 const docsEl = document.getElementById('docs');
                 const root = docsEl?.shadowRoot || document;
 
-                // 1. Inject Theme Toggle at Top Title
+                // 1. Inject Theme Toggle at Top Title / Sidebar Header
                 const nodes = Array.from(root.querySelectorAll('*'));
                 let titleCount = 0;
                 for (const node of nodes) {
-                    if (node.children.length === 0 && node.textContent.trim() === appTitle) {
+                    const text = node.textContent?.trim();
+                    if (node.children.length === 0 && (text === appTitle || text === 'OVERVIEW' || node.classList.contains('sl-sidebar-item') || node.getAttribute('data-testid') === 'sidebar-title')) {
                         titleCount++;
                         if (titleCount === 1) {
                             const container = node.parentElement;
@@ -354,8 +356,8 @@
                 // Search for send request buttons and tryit container elements inside shadow root
                 const allElements = Array.from(root.querySelectorAll('*'));
                 for (const el of allElements) {
-                    const text = el.textContent?.trim();
-                    if ((text === 'Send API Request' || text === 'Send Request' || text === 'Send') && el.children.length === 0 && (el.tagName === 'BUTTON' || el.getAttribute('role') === 'button' || el.classList.contains('sl-button') || el.closest('button'))) {
+                    const text = el.textContent?.trim()?.toLowerCase();
+                    if ((text === 'send api request' || text === 'send request' || text === 'send') && el.children.length === 0) {
                         const targetBtn = el.tagName === 'BUTTON' ? el : (el.closest('button') || el);
                         const container = targetBtn.parentElement;
                         if (container && !container.querySelector('.tryit-headers-wrapper')) {
