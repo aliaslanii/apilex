@@ -84,11 +84,7 @@ class RequestEssentialsExtension extends OperationExtension
 
             $lastFolder = $lastFolder ?: $defaultName;
 
-            if ($moduleName) {
-                $tag = "{$moduleName}/{$lastFolder}";
-            } else {
-                $tag = $lastFolder;
-            }
+            $tag = $moduleName ?: $lastFolder;
         }
 
         return array_values(array_unique(array_filter([
