@@ -34,7 +34,20 @@ After installation, the following default routes will be available in your appli
 - `/docs/api` - Interactive UI viewer for your API documentation.
 - `/docs/api.json` - OpenAPI specification document in JSON format.
 
-By default, documentation routes are enabled in the `local` environment.
+## Authentication
+
+The docs are protected by a login page (`/docs/login`). Configure it in `.env`:
+
+```dotenv
+API_DOCS_USERNAME=your-username
+API_DOCS_PASSWORD=your-password   # plain text or a bcrypt/argon hash
+API_DOCS_TOKEN=optional-token     # sent via `X-Api-Docs-Token` or `Authorization: Bearer`
+```
+
+- In the `local` environment `admin` / `secret` are used when no credentials are set. In any other environment login is refused until both are configured.
+- Login attempts are throttled (`api-docs.auth.max_attempts` per minute, default 5).
+- Tokens are never accepted in the query string.
+- Access can also be granted via the `viewApiDocs` gate.
 
 ## License
 
