@@ -1,7 +1,7 @@
 <?php
 
-use AliAslani\Scramble\Scramble;
+use AliAslani\Apilex\Apilex;
 
-Scramble::registerUiRoute(path: 'docs/api')->name('scramble.docs.ui');
+Apilex::registerUiRoute(path: 'docs/api')->name('apilex.docs.ui');
 
-Scramble::registerJsonSpecificationRoute(path: 'docs/api.json')->name('scramble.docs.document');
+Apilex::registerJsonSpecificationRoute(path: 'docs/api.json')->name('apilex.docs.document');

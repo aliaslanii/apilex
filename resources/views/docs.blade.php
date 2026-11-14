@@ -46,7 +46,7 @@
             }
 
             // 2. Custom Auth Token
-            const authToken = localStorage.getItem('scramble_auth_token');
+            const authToken = localStorage.getItem('apilex_auth_token');
             if (authToken && authToken.trim() !== '') {
                 const formattedToken = authToken.trim().toLowerCase().startsWith('bearer ')
                     ? authToken.trim()
@@ -55,7 +55,7 @@
             }
 
             // 3. Custom User-Agent
-            const userAgent = localStorage.getItem('scramble_user_agent') || (window.defaultUserAgent || '');
+            const userAgent = localStorage.getItem('apilex_user_agent') || (window.defaultUserAgent || '');
             if (userAgent && userAgent.trim() !== '') {
                 updateFetchHeaders(headers, 'X-User-Agent', userAgent.trim());
                 try {
@@ -136,7 +136,7 @@
         }
 
         /* Modal Overlay & Card */
-        .scramble-modal-overlay {
+        .apilex-modal-overlay {
             position: fixed;
             top: 0; left: 0; right: 0; bottom: 0;
             background: rgba(0, 0, 0, 0.5);
@@ -146,10 +146,10 @@
             align-items: center;
             justify-content: center;
         }
-        .scramble-modal-overlay.active {
+        .apilex-modal-overlay.active {
             display: flex;
         }
-        .scramble-modal-card {
+        .apilex-modal-card {
             width: 90%;
             max-width: 460px;
             background: #ffffff;
@@ -160,12 +160,12 @@
             color: #1a1a1a;
             border: 1px solid rgba(0,0,0,0.1);
         }
-        [data-theme="dark"] .scramble-modal-card {
+        [data-theme="dark"] .apilex-modal-card {
             background: #1e1e24;
             color: #f0f0f0;
             border-color: rgba(255,255,255,0.15);
         }
-        .scramble-modal-title {
+        .apilex-modal-title {
             margin: 0 0 16px 0;
             font-size: 18px;
             font-weight: 700;
@@ -173,10 +173,10 @@
             justify-content: space-between;
             align-items: center;
         }
-        .scramble-modal-close {
+        .apilex-modal-close {
             background: none; border: none; font-size: 20px; cursor: pointer; color: inherit; opacity: 0.7;
         }
-        .scramble-modal-close:hover { opacity: 1; }
+        .apilex-modal-close:hover { opacity: 1; }
         .form-group {
             margin-bottom: 16px;
         }
@@ -237,7 +237,7 @@
 
     <script>
         (function() {
-            const STORAGE_KEY = 'scramble_theme';
+            const STORAGE_KEY = 'apilex_theme';
             const defaultTheme = "{{ $config->renderer()->get('theme', 'light') }}";
             const appName = @json($config->get('ui.title') ?? config('app.name'));
             const appTitle = appName;
@@ -245,7 +245,7 @@
             window.defaultUserAgent = defaultUserAgent;
 
             function getStoredUserAgent() {
-                return localStorage.getItem('scramble_user_agent') || defaultUserAgent;
+                return localStorage.getItem('apilex_user_agent') || defaultUserAgent;
             }
 
             function getStoredTheme() {
@@ -340,8 +340,8 @@
                     });
 
                     logoutBtn.addEventListener('click', () => {
-                        localStorage.removeItem('scramble_auth_token');
-                        localStorage.removeItem('scramble_user_agent');
+                        localStorage.removeItem('apilex_auth_token');
+                        localStorage.removeItem('apilex_user_agent');
                         window.location.reload();
                     });
 
@@ -385,13 +385,13 @@
                             uaInput.placeholder = window.defaultUserAgent || '';
                             uaInput.value = getStoredUserAgent();
                             uaInput.addEventListener('input', (e) => {
-                                localStorage.setItem('scramble_user_agent', e.target.value.trim());
+                                localStorage.setItem('apilex_user_agent', e.target.value.trim());
                             });
 
                             const tokenInput = wrapper.querySelector('.tryit-token-input');
-                            tokenInput.value = localStorage.getItem('scramble_auth_token') || '';
+                            tokenInput.value = localStorage.getItem('apilex_auth_token') || '';
                             tokenInput.addEventListener('input', (e) => {
-                                localStorage.setItem('scramble_auth_token', e.target.value.trim());
+                                localStorage.setItem('apilex_auth_token', e.target.value.trim());
                             });
 
                             container.insertBefore(wrapper, targetBtn);
@@ -421,11 +421,11 @@
                 const openBtn = document.getElementById('open-credentials-modal');
                 const closeBtn = document.getElementById('close-credentials-modal');
                 const saveBtn = document.getElementById('save-credentials');
-                const tokenInput = document.getElementById('scramble-token-input');
-                const userAgentInput = document.getElementById('scramble-ua-input');
+                const tokenInput = document.getElementById('apilex-token-input');
+                const userAgentInput = document.getElementById('apilex-ua-input');
 
                 openBtn?.addEventListener('click', () => {
-                    tokenInput.value = localStorage.getItem('scramble_auth_token') || '';
+                    tokenInput.value = localStorage.getItem('apilex_auth_token') || '';
                     userAgentInput.placeholder = window.defaultUserAgent || '';
                     userAgentInput.value = getStoredUserAgent();
                     modal.classList.add('active');
@@ -434,8 +434,8 @@
                 closeBtn?.addEventListener('click', () => modal.classList.remove('active'));
 
                 saveBtn?.addEventListener('click', () => {
-                    localStorage.setItem('scramble_auth_token', tokenInput.value.trim());
-                    localStorage.setItem('scramble_user_agent', userAgentInput.value.trim());
+                    localStorage.setItem('apilex_auth_token', tokenInput.value.trim());
+                    localStorage.setItem('apilex_user_agent', userAgentInput.value.trim());
                     modal.classList.remove('active');
                 });
             });
@@ -451,19 +451,19 @@
 </div>
 
 <!-- Modal Dialog -->
-<div id="credentials-modal" class="scramble-modal-overlay">
-    <div class="scramble-modal-card">
-        <div class="scramble-modal-title">
+<div id="credentials-modal" class="apilex-modal-overlay">
+    <div class="apilex-modal-card">
+        <div class="apilex-modal-title">
             <span>Request Configuration</span>
-            <button id="close-credentials-modal" class="scramble-modal-close">&times;</button>
+            <button id="close-credentials-modal" class="apilex-modal-close">&times;</button>
         </div>
         <div class="form-group">
-            <label for="scramble-token-input">Bearer Auth Token</label>
-            <input type="text" id="scramble-token-input" placeholder="e.g. 1|laravel_sanctum_token or JWT...">
+            <label for="apilex-token-input">Bearer Auth Token</label>
+            <input type="text" id="apilex-token-input" placeholder="e.g. 1|laravel_sanctum_token or JWT...">
         </div>
         <div class="form-group">
-            <label for="scramble-ua-input">Custom User-Agent</label>
-            <input type="text" id="scramble-ua-input" placeholder="e.g. TravelyApp/1.0.0 (iOS)">
+            <label for="apilex-ua-input">Custom User-Agent</label>
+            <input type="text" id="apilex-ua-input" placeholder="e.g. TravelyApp/1.0.0 (iOS)">
         </div>
         <div class="modal-actions">
             <button id="save-credentials" class="btn-primary">Save Headers</button>
