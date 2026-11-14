@@ -1,13 +1,13 @@
 <?php
 
-namespace AliAslani\Scramble\Infer\SimpleTypeGetters;
+namespace AliAslani\Apilex\Infer\SimpleTypeGetters;
 
-use AliAslani\Scramble\Support\Type\BooleanType;
-use AliAslani\Scramble\Support\Type\FloatType;
-use AliAslani\Scramble\Support\Type\IntegerType;
-use AliAslani\Scramble\Support\Type\StringType;
-use AliAslani\Scramble\Support\Type\Type;
-use AliAslani\Scramble\Support\Type\UnknownType;
+use AliAslani\Apilex\Support\Type\BooleanType;
+use AliAslani\Apilex\Support\Type\FloatType;
+use AliAslani\Apilex\Support\Type\IntegerType;
+use AliAslani\Apilex\Support\Type\StringType;
+use AliAslani\Apilex\Support\Type\Type;
+use AliAslani\Apilex\Support\Type\UnknownType;
 use PhpParser\Node;
 
 class CastTypeGetter

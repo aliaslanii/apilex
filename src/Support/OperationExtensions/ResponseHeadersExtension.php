@@ -1,13 +1,13 @@
 <?php
 
-namespace AliAslani\Scramble\Support\OperationExtensions;
+namespace AliAslani\Apilex\Support\OperationExtensions;
 
-use AliAslani\Scramble\Attributes\Header as HeaderAttribute;
-use AliAslani\Scramble\Extensions\OperationExtension;
-use AliAslani\Scramble\Support\Generator\Operation;
-use AliAslani\Scramble\Support\Generator\Reference;
-use AliAslani\Scramble\Support\Generator\Response;
-use AliAslani\Scramble\Support\RouteInfo;
+use AliAslani\Apilex\Attributes\Header as HeaderAttribute;
+use AliAslani\Apilex\Extensions\OperationExtension;
+use AliAslani\Apilex\Support\Generator\Operation;
+use AliAslani\Apilex\Support\Generator\Reference;
+use AliAslani\Apilex\Support\Generator\Response;
+use AliAslani\Apilex\Support\RouteInfo;
 use ReflectionAttribute;
 
 use function DeepCopy\deep_copy;

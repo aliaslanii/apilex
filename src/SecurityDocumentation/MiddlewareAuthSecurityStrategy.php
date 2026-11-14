@@ -1,15 +1,15 @@
 <?php
 
-namespace AliAslani\Scramble\SecurityDocumentation;
+namespace AliAslani\Apilex\SecurityDocumentation;
 
-use AliAslani\Scramble\Configuration\OperationTransformers;
-use AliAslani\Scramble\Configuration\SecurityDocumentationContext;
-use AliAslani\Scramble\Contracts\SecurityDocumentationStrategy;
-use AliAslani\Scramble\GeneratorConfig;
-use AliAslani\Scramble\Support\Generator\OpenApi;
-use AliAslani\Scramble\Support\Generator\Operation;
-use AliAslani\Scramble\Support\Generator\SecurityScheme;
-use AliAslani\Scramble\Support\RouteInfo;
+use AliAslani\Apilex\Configuration\OperationTransformers;
+use AliAslani\Apilex\Configuration\SecurityDocumentationContext;
+use AliAslani\Apilex\Contracts\SecurityDocumentationStrategy;
+use AliAslani\Apilex\GeneratorConfig;
+use AliAslani\Apilex\Support\Generator\OpenApi;
+use AliAslani\Apilex\Support\Generator\Operation;
+use AliAslani\Apilex\Support\Generator\SecurityScheme;
+use AliAslani\Apilex\Support\RouteInfo;
 use Illuminate\Routing\Route;
 use Illuminate\Support\Str;
 

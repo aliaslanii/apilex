@@ -1,10 +1,10 @@
 <?php
 
-namespace AliAslani\Scramble\Infer\Handler;
+namespace AliAslani\Apilex\Infer\Handler;
 
-use AliAslani\Scramble\Infer\Scope\Scope;
-use AliAslani\Scramble\Support\Type\TypeHelper;
-use AliAslani\Scramble\Support\Type\VoidType;
+use AliAslani\Apilex\Infer\Scope\Scope;
+use AliAslani\Apilex\Support\Type\TypeHelper;
+use AliAslani\Apilex\Support\Type\VoidType;
 use PhpParser\Node;
 
 class ReturnHandler

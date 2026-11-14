@@ -1,10 +1,10 @@
 <?php
 
-namespace AliAslani\Scramble\Infer;
+namespace AliAslani\Apilex\Infer;
 
-use AliAslani\Scramble\Infer\Contracts\ArgumentTypeBag;
-use AliAslani\Scramble\Support\Type\Type;
-use AliAslani\Scramble\Support\Type\UnknownType;
+use AliAslani\Apilex\Infer\Contracts\ArgumentTypeBag;
+use AliAslani\Apilex\Support\Type\Type;
+use AliAslani\Apilex\Support\Type\UnknownType;
 
 class UnresolvableArgumentTypeBag implements ArgumentTypeBag
 {

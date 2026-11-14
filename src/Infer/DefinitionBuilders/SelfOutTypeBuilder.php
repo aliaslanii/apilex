@@ -1,20 +1,20 @@
 <?php
 
-namespace AliAslani\Scramble\Infer\DefinitionBuilders;
+namespace AliAslani\Apilex\Infer\DefinitionBuilders;
 
-use AliAslani\Scramble\Infer\Definition\FunctionLikeDefinition;
-use AliAslani\Scramble\Infer\Scope\Scope;
-use AliAslani\Scramble\Infer\Services\RecursionGuard;
-use AliAslani\Scramble\Infer\Services\ReferenceTypeResolver;
-use AliAslani\Scramble\Infer\Services\TemplateTypesSolver;
-use AliAslani\Scramble\Infer\UnresolvableArgumentTypeBag;
-use AliAslani\Scramble\Support\Type\Generic;
-use AliAslani\Scramble\Support\Type\Reference\MethodCallReferenceType;
-use AliAslani\Scramble\Support\Type\SelfType;
-use AliAslani\Scramble\Support\Type\TemplatePlaceholderType;
-use AliAslani\Scramble\Support\Type\TemplateType;
-use AliAslani\Scramble\Support\Type\Type;
-use AliAslani\Scramble\Support\Type\TypeWalker;
+use AliAslani\Apilex\Infer\Definition\FunctionLikeDefinition;
+use AliAslani\Apilex\Infer\Scope\Scope;
+use AliAslani\Apilex\Infer\Services\RecursionGuard;
+use AliAslani\Apilex\Infer\Services\ReferenceTypeResolver;
+use AliAslani\Apilex\Infer\Services\TemplateTypesSolver;
+use AliAslani\Apilex\Infer\UnresolvableArgumentTypeBag;
+use AliAslani\Apilex\Support\Type\Generic;
+use AliAslani\Apilex\Support\Type\Reference\MethodCallReferenceType;
+use AliAslani\Apilex\Support\Type\SelfType;
+use AliAslani\Apilex\Support\Type\TemplatePlaceholderType;
+use AliAslani\Apilex\Support\Type\TemplateType;
+use AliAslani\Apilex\Support\Type\Type;
+use AliAslani\Apilex\Support\Type\TypeWalker;
 use PhpParser\Node;
 use PhpParser\Node\Expr\Assign;
 use PhpParser\Node\Expr\MethodCall;

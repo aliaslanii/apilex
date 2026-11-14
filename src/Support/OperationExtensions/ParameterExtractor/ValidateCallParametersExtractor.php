@@ -1,14 +1,14 @@
 <?php
 
-namespace AliAslani\Scramble\Support\OperationExtensions\ParameterExtractor;
+namespace AliAslani\Apilex\Support\OperationExtensions\ParameterExtractor;
 
-use AliAslani\Scramble\Support\Generator\TypeTransformer;
-use AliAslani\Scramble\Support\OperationExtensions\RequestBodyExtension;
-use AliAslani\Scramble\Support\OperationExtensions\RulesEvaluator\NodeRulesEvaluator;
-use AliAslani\Scramble\Support\OperationExtensions\RulesExtractor\GeneratesParametersFromRules;
-use AliAslani\Scramble\Support\OperationExtensions\RulesExtractor\ParametersExtractionResult;
-use AliAslani\Scramble\Support\RouteInfo;
-use AliAslani\Scramble\Support\SchemaClassDocReflector;
+use AliAslani\Apilex\Support\Generator\TypeTransformer;
+use AliAslani\Apilex\Support\OperationExtensions\RequestBodyExtension;
+use AliAslani\Apilex\Support\OperationExtensions\RulesEvaluator\NodeRulesEvaluator;
+use AliAslani\Apilex\Support\OperationExtensions\RulesExtractor\GeneratesParametersFromRules;
+use AliAslani\Apilex\Support\OperationExtensions\RulesExtractor\ParametersExtractionResult;
+use AliAslani\Apilex\Support\RouteInfo;
+use AliAslani\Apilex\Support\SchemaClassDocReflector;
 use Illuminate\Http\Request;
 use PhpParser\Node;
 use PhpParser\Node\FunctionLike;

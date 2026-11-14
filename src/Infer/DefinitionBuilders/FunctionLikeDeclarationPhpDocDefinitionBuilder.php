@@ -1,15 +1,15 @@
 <?php
 
-namespace AliAslani\Scramble\Infer\DefinitionBuilders;
+namespace AliAslani\Apilex\Infer\DefinitionBuilders;
 
-use AliAslani\Scramble\Infer\Contracts\FunctionLikeDefinitionBuilder;
-use AliAslani\Scramble\Infer\Definition\ClassDefinition;
-use AliAslani\Scramble\Infer\Definition\FunctionLikeDefinition;
-use AliAslani\Scramble\PhpDoc\PhpDocTypeHelper;
-use AliAslani\Scramble\Support\Type\ObjectType;
-use AliAslani\Scramble\Support\Type\TemplateType;
-use AliAslani\Scramble\Support\Type\Type;
-use AliAslani\Scramble\Support\Type\TypeWalker;
+use AliAslani\Apilex\Infer\Contracts\FunctionLikeDefinitionBuilder;
+use AliAslani\Apilex\Infer\Definition\ClassDefinition;
+use AliAslani\Apilex\Infer\Definition\FunctionLikeDefinition;
+use AliAslani\Apilex\PhpDoc\PhpDocTypeHelper;
+use AliAslani\Apilex\Support\Type\ObjectType;
+use AliAslani\Apilex\Support\Type\TemplateType;
+use AliAslani\Apilex\Support\Type\Type;
+use AliAslani\Apilex\Support\Type\TypeWalker;
 use Illuminate\Support\Str;
 use PHPStan\PhpDocParser\Ast\PhpDoc\PhpDocNode;
 

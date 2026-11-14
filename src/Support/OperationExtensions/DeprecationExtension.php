@@ -1,12 +1,12 @@
 <?php
 
-namespace AliAslani\Scramble\Support\OperationExtensions;
+namespace AliAslani\Apilex\Support\OperationExtensions;
 
-use AliAslani\Scramble\Extensions\OperationExtension;
-use AliAslani\Scramble\Infer\Reflector\ClassReflector;
-use AliAslani\Scramble\Support\Generator\Operation;
-use AliAslani\Scramble\Support\PhpDoc;
-use AliAslani\Scramble\Support\RouteInfo;
+use AliAslani\Apilex\Extensions\OperationExtension;
+use AliAslani\Apilex\Infer\Reflector\ClassReflector;
+use AliAslani\Apilex\Support\Generator\Operation;
+use AliAslani\Apilex\Support\PhpDoc;
+use AliAslani\Apilex\Support\RouteInfo;
 use Illuminate\Support\Str;
 use PHPStan\PhpDocParser\Ast\PhpDoc\DeprecatedTagValueNode;
 use ReflectionMethod;

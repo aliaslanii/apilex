@@ -1,14 +1,14 @@
 <?php
 
-namespace AliAslani\Scramble\Extensions;
+namespace AliAslani\Apilex\Extensions;
 
-use AliAslani\Scramble\Infer;
-use AliAslani\Scramble\Support\Generator\Components;
-use AliAslani\Scramble\Support\Generator\Response;
-use AliAslani\Scramble\Support\Generator\Types\Type as OpenApiType;
-use AliAslani\Scramble\Support\Generator\Types\UnknownType;
-use AliAslani\Scramble\Support\Generator\TypeTransformer;
-use AliAslani\Scramble\Support\Type\Type;
+use AliAslani\Apilex\Infer;
+use AliAslani\Apilex\Support\Generator\Components;
+use AliAslani\Apilex\Support\Generator\Response;
+use AliAslani\Apilex\Support\Generator\Types\Type as OpenApiType;
+use AliAslani\Apilex\Support\Generator\Types\UnknownType;
+use AliAslani\Apilex\Support\Generator\TypeTransformer;
+use AliAslani\Apilex\Support\Type\Type;
 
 abstract class TypeToSchemaExtension
 {

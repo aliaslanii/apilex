@@ -1,14 +1,14 @@
 <?php
 
-namespace AliAslani\Scramble\Support\TypeToSchemaExtensions;
+namespace AliAslani\Apilex\Support\TypeToSchemaExtensions;
 
-use AliAslani\Scramble\Extensions\TypeToSchemaExtension;
-use AliAslani\Scramble\Support\EnumTransformer;
-use AliAslani\Scramble\Support\Generator\ClassBasedReference;
-use AliAslani\Scramble\Support\Generator\Reference;
-use AliAslani\Scramble\Support\Generator\Types as OpenApi;
-use AliAslani\Scramble\Support\Type\ObjectType;
-use AliAslani\Scramble\Support\Type\Type;
+use AliAslani\Apilex\Extensions\TypeToSchemaExtension;
+use AliAslani\Apilex\Support\EnumTransformer;
+use AliAslani\Apilex\Support\Generator\ClassBasedReference;
+use AliAslani\Apilex\Support\Generator\Reference;
+use AliAslani\Apilex\Support\Generator\Types as OpenApi;
+use AliAslani\Apilex\Support\Type\ObjectType;
+use AliAslani\Apilex\Support\Type\Type;
 
 class EnumToSchema extends TypeToSchemaExtension
 {

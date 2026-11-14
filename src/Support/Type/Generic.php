@@ -1,9 +1,9 @@
 <?php
 
-namespace AliAslani\Scramble\Support\Type;
+namespace AliAslani\Apilex\Support\Type;
 
-use AliAslani\Scramble\Infer\Scope\GlobalScope;
-use AliAslani\Scramble\Infer\Scope\Scope;
+use AliAslani\Apilex\Infer\Scope\GlobalScope;
+use AliAslani\Apilex\Infer\Scope\Scope;
 use Traversable;
 
 class Generic extends ObjectType

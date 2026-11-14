@@ -1,8 +1,8 @@
 <?php
 
-namespace AliAslani\Scramble\Infer\Extensions\Event;
+namespace AliAslani\Apilex\Infer\Extensions\Event;
 
-use AliAslani\Scramble\Support\Type\Type;
+use AliAslani\Apilex\Support\Type\Type;
 
 class ReferenceResolutionEvent
 {

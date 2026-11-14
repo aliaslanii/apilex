@@ -1,20 +1,20 @@
 <?php
 
-namespace AliAslani\Scramble\Support\TypeToSchemaExtensions;
+namespace AliAslani\Apilex\Support\TypeToSchemaExtensions;
 
-use AliAslani\Scramble\Extensions\TypeToSchemaExtension;
-use AliAslani\Scramble\Support\Generator\Header;
-use AliAslani\Scramble\Support\Generator\Response;
-use AliAslani\Scramble\Support\Generator\Schema;
-use AliAslani\Scramble\Support\Type\ArrayItemType_;
-use AliAslani\Scramble\Support\Type\Generic;
-use AliAslani\Scramble\Support\Type\KeyedArrayType;
-use AliAslani\Scramble\Support\Type\Literal\LiteralIntegerType;
-use AliAslani\Scramble\Support\Type\Literal\LiteralStringType;
-use AliAslani\Scramble\Support\Type\NullType;
-use AliAslani\Scramble\Support\Type\ObjectType;
-use AliAslani\Scramble\Support\Type\Type;
-use AliAslani\Scramble\Support\Type\UnknownType;
+use AliAslani\Apilex\Extensions\TypeToSchemaExtension;
+use AliAslani\Apilex\Support\Generator\Header;
+use AliAslani\Apilex\Support\Generator\Response;
+use AliAslani\Apilex\Support\Generator\Schema;
+use AliAslani\Apilex\Support\Type\ArrayItemType_;
+use AliAslani\Apilex\Support\Type\Generic;
+use AliAslani\Apilex\Support\Type\KeyedArrayType;
+use AliAslani\Apilex\Support\Type\Literal\LiteralIntegerType;
+use AliAslani\Apilex\Support\Type\Literal\LiteralStringType;
+use AliAslani\Apilex\Support\Type\NullType;
+use AliAslani\Apilex\Support\Type\ObjectType;
+use AliAslani\Apilex\Support\Type\Type;
+use AliAslani\Apilex\Support\Type\UnknownType;
 use Illuminate\Contracts\Support\Responsable;
 use Illuminate\Http\JsonResponse;
 use Illuminate\Http\Resources\Json\ResourceResponse;

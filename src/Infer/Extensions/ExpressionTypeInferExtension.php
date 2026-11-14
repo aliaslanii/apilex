@@ -1,9 +1,9 @@
 <?php
 
-namespace AliAslani\Scramble\Infer\Extensions;
+namespace AliAslani\Apilex\Infer\Extensions;
 
-use AliAslani\Scramble\Infer\Scope\Scope;
-use AliAslani\Scramble\Support\Type\Type;
+use AliAslani\Apilex\Infer\Scope\Scope;
+use AliAslani\Apilex\Support\Type\Type;
 use PhpParser\Node\Expr;
 
 interface ExpressionTypeInferExtension extends InferExtension

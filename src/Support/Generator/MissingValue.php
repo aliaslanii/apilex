@@ -1,5 +1,5 @@
 <?php
 
-namespace AliAslani\Scramble\Support\Generator;
+namespace AliAslani\Apilex\Support\Generator;
 
 class MissingValue {}

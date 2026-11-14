@@ -1,6 +1,6 @@
 <?php
 
-namespace AliAslani\Scramble;
+namespace AliAslani\Apilex;
 
 class CacheableGenerator
 {
@@ -13,7 +13,7 @@ class CacheableGenerator
      */
     public function __invoke(?GeneratorConfig $config = null): array
     {
-        $config ??= Scramble::getGeneratorConfig(Scramble::DEFAULT_API);
+        $config ??= Apilex::getGeneratorConfig(Apilex::DEFAULT_API);
 
         $store = config('api-docs.cache.store');
         $keyBase = config('api-docs.cache.key');

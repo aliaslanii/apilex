@@ -1,13 +1,13 @@
 <?php
 
-namespace AliAslani\Scramble\Support\Helpers;
+namespace AliAslani\Apilex\Support\Helpers;
 
-use AliAslani\Scramble\Infer\Definition\ClassDefinition;
-use AliAslani\Scramble\Infer\Reflector\ClassReflector;
-use AliAslani\Scramble\Infer\Services\FileNameResolver;
-use AliAslani\Scramble\Support\Type\ObjectType;
-use AliAslani\Scramble\Support\Type\Type;
-use AliAslani\Scramble\Support\Type\UnknownType;
+use AliAslani\Apilex\Infer\Definition\ClassDefinition;
+use AliAslani\Apilex\Infer\Reflector\ClassReflector;
+use AliAslani\Apilex\Infer\Services\FileNameResolver;
+use AliAslani\Apilex\Support\Type\ObjectType;
+use AliAslani\Apilex\Support\Type\Type;
+use AliAslani\Apilex\Support\Type\UnknownType;
 use Illuminate\Support\Str;
 
 class JsonResourceHelper

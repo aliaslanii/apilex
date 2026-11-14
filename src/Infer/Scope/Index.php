@@ -1,14 +1,14 @@
 <?php
 
-namespace AliAslani\Scramble\Infer\Scope;
+namespace AliAslani\Apilex\Infer\Scope;
 
-use AliAslani\Scramble\Infer\Analyzer\ClassAnalyzer;
-use AliAslani\Scramble\Infer\Contracts\Index as IndexContract;
-use AliAslani\Scramble\Infer\Definition\ClassDefinition;
-use AliAslani\Scramble\Infer\Definition\FunctionLikeDefinition;
-use AliAslani\Scramble\Infer\DefinitionBuilders\FunctionLikeReflectionDefinitionBuilder;
-use AliAslani\Scramble\Infer\DefinitionBuilders\ShallowClassReflectionDefinitionBuilder;
-use AliAslani\Scramble\Scramble;
+use AliAslani\Apilex\Apilex;
+use AliAslani\Apilex\Infer\Analyzer\ClassAnalyzer;
+use AliAslani\Apilex\Infer\Contracts\Index as IndexContract;
+use AliAslani\Apilex\Infer\Definition\ClassDefinition;
+use AliAslani\Apilex\Infer\Definition\FunctionLikeDefinition;
+use AliAslani\Apilex\Infer\DefinitionBuilders\FunctionLikeReflectionDefinitionBuilder;
+use AliAslani\Apilex\Infer\DefinitionBuilders\ShallowClassReflectionDefinitionBuilder;
 use ReflectionClass;
 use ReflectionException;
 
@@ -41,7 +41,7 @@ class Index implements IndexContract
             return null;
         }
 
-        if (! Scramble::infer()->config->shouldAnalyzeAst($className)) {
+        if (! Apilex::infer()->config->shouldAnalyzeAst($className)) {
             return $this->classesDefinitions[$className] = (new ShallowClassReflectionDefinitionBuilder($this, $reflection))->build();
         }
 

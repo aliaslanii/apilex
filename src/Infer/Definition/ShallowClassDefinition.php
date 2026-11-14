@@ -1,9 +1,9 @@
 <?php
 
-namespace AliAslani\Scramble\Infer\Definition;
+namespace AliAslani\Apilex\Infer\Definition;
 
-use AliAslani\Scramble\Infer\Scope\GlobalScope;
-use AliAslani\Scramble\Infer\Scope\Scope;
+use AliAslani\Apilex\Infer\Scope\GlobalScope;
+use AliAslani\Apilex\Infer\Scope\Scope;
 
 class ShallowClassDefinition extends ClassDefinition
 {

@@ -1,11 +1,11 @@
 <?php
 
-namespace AliAslani\Scramble\Infer\Handler;
+namespace AliAslani\Apilex\Infer\Handler;
 
-use AliAslani\Scramble\Infer\Scope\Scope;
-use AliAslani\Scramble\PhpDoc\PhpDocTypeHelper;
-use AliAslani\Scramble\Support\Type\Type;
-use AliAslani\Scramble\Support\Type\Union;
+use AliAslani\Apilex\Infer\Scope\Scope;
+use AliAslani\Apilex\PhpDoc\PhpDocTypeHelper;
+use AliAslani\Apilex\Support\Type\Type;
+use AliAslani\Apilex\Support\Type\Union;
 use PhpParser\Node;
 use PHPStan\PhpDocParser\Ast\PhpDoc\PhpDocNode;
 use PHPStan\PhpDocParser\Ast\PhpDoc\ThrowsTagValueNode;

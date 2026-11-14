@@ -1,13 +1,13 @@
 <?php
 
-namespace AliAslani\Scramble\Infer\Analyzer;
+namespace AliAslani\Apilex\Infer\Analyzer;
 
-use AliAslani\Scramble\Infer\Definition\ClassDefinition;
-use AliAslani\Scramble\Infer\Definition\FunctionLikeDefinition;
-use AliAslani\Scramble\Infer\DefinitionBuilders\FunctionLikeAstDefinitionBuilder;
-use AliAslani\Scramble\Infer\Reflector\ClassReflector;
-use AliAslani\Scramble\Infer\Scope\Index;
-use AliAslani\Scramble\Infer\Services\FileNameResolver;
+use AliAslani\Apilex\Infer\Definition\ClassDefinition;
+use AliAslani\Apilex\Infer\Definition\FunctionLikeDefinition;
+use AliAslani\Apilex\Infer\DefinitionBuilders\FunctionLikeAstDefinitionBuilder;
+use AliAslani\Apilex\Infer\Reflector\ClassReflector;
+use AliAslani\Apilex\Infer\Scope\Index;
+use AliAslani\Apilex\Infer\Services\FileNameResolver;
 
 class MethodAnalyzer
 {

@@ -1,10 +1,10 @@
 <?php
 
-namespace AliAslani\Scramble\Infer\Reflector;
+namespace AliAslani\Apilex\Infer\Reflector;
 
-use AliAslani\Scramble\Infer\Services\FileNameResolver;
-use AliAslani\Scramble\Infer\Services\FileParser;
-use AliAslani\Scramble\Infer\Visitors\PhpDocResolver;
+use AliAslani\Apilex\Infer\Services\FileNameResolver;
+use AliAslani\Apilex\Infer\Services\FileParser;
+use AliAslani\Apilex\Infer\Visitors\PhpDocResolver;
 use PhpParser\NameContext;
 use PhpParser\Node;
 use PhpParser\Node\Stmt\Property;

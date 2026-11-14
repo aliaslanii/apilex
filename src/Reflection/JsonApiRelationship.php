@@ -1,8 +1,8 @@
 <?php
 
-namespace AliAslani\Scramble\Reflection;
+namespace AliAslani\Apilex\Reflection;
 
-use AliAslani\Scramble\Support\Type\ObjectType;
+use AliAslani\Apilex\Support\Type\ObjectType;
 use PHPStan\PhpDocParser\Ast\PhpDoc\PhpDocNode;
 
 class JsonApiRelationship

@@ -1,6 +1,6 @@
 <?php
 
-namespace AliAslani\Scramble\Support\ResponseExtractor;
+namespace AliAslani\Apilex\Support\ResponseExtractor;
 
 use BackedEnum;
 use Illuminate\Database\Eloquent\Model;

@@ -1,10 +1,10 @@
 <?php
 
-namespace AliAslani\Scramble\Infer\Extensions;
+namespace AliAslani\Apilex\Infer\Extensions;
 
-use AliAslani\Scramble\Infer\Scope\Scope;
-use AliAslani\Scramble\Support\Type\Generic;
-use AliAslani\Scramble\Support\Type\ObjectType;
+use AliAslani\Apilex\Infer\Scope\Scope;
+use AliAslani\Apilex\Support\Type\Generic;
+use AliAslani\Apilex\Support\Type\ObjectType;
 use PhpParser\Node\Expr;
 
 /**

@@ -1,15 +1,15 @@
 <?php
 
-namespace AliAslani\Scramble\Support\TypeManagers;
+namespace AliAslani\Apilex\Support\TypeManagers;
 
-use AliAslani\Scramble\Infer\Scope\Index;
-use AliAslani\Scramble\Support\Type\Generic;
-use AliAslani\Scramble\Support\Type\GenericClassStringType;
-use AliAslani\Scramble\Support\Type\ObjectType;
-use AliAslani\Scramble\Support\Type\Type;
-use AliAslani\Scramble\Support\Type\TypeWalker;
-use AliAslani\Scramble\Support\Type\Union;
-use AliAslani\Scramble\Support\Type\UnknownType;
+use AliAslani\Apilex\Infer\Scope\Index;
+use AliAslani\Apilex\Support\Type\Generic;
+use AliAslani\Apilex\Support\Type\GenericClassStringType;
+use AliAslani\Apilex\Support\Type\ObjectType;
+use AliAslani\Apilex\Support\Type\Type;
+use AliAslani\Apilex\Support\Type\TypeWalker;
+use AliAslani\Apilex\Support\Type\Union;
+use AliAslani\Apilex\Support\Type\UnknownType;
 use Illuminate\Http\Resources\Json\JsonResource;
 use Illuminate\Http\Resources\Json\PaginatedResourceResponse;
 use Illuminate\Http\Resources\Json\ResourceCollection;

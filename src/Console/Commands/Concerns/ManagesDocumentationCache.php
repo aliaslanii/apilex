@@ -1,8 +1,8 @@
 <?php
 
-namespace AliAslani\Scramble\Console\Commands\Concerns;
+namespace AliAslani\Apilex\Console\Commands\Concerns;
 
-use AliAslani\Scramble\Scramble;
+use AliAslani\Apilex\Apilex;
 
 trait ManagesDocumentationCache
 {
@@ -29,7 +29,7 @@ trait ManagesDocumentationCache
         $apis = array_filter((array) ($this->option('api') ?: []));
 
         if ($apis === [] || $apis === ['*']) {
-            return array_keys(Scramble::getConfigurationsInstance()->all());
+            return array_keys(Apilex::getConfigurationsInstance()->all());
         }
 
         return $apis;

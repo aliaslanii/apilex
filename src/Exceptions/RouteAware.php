@@ -1,6 +1,6 @@
 <?php
 
-namespace AliAslani\Scramble\Exceptions;
+namespace AliAslani\Apilex\Exceptions;
 
 use Illuminate\Routing\Route;
 

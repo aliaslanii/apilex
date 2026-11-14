@@ -1,17 +1,17 @@
 <?php
 
-namespace AliAslani\Scramble\Support\TypeToSchemaExtensions;
+namespace AliAslani\Apilex\Support\TypeToSchemaExtensions;
 
-use AliAslani\Scramble\Extensions\TypeToSchemaExtension;
-use AliAslani\Scramble\Infer;
-use AliAslani\Scramble\OpenApiContext;
-use AliAslani\Scramble\Support\Generator\Components;
-use AliAslani\Scramble\Support\Generator\Response;
-use AliAslani\Scramble\Support\Generator\Schema;
-use AliAslani\Scramble\Support\Generator\TypeTransformer;
-use AliAslani\Scramble\Support\Type\Generic;
-use AliAslani\Scramble\Support\Type\Reference\MethodCallReferenceType;
-use AliAslani\Scramble\Support\Type\Type;
+use AliAslani\Apilex\Extensions\TypeToSchemaExtension;
+use AliAslani\Apilex\Infer;
+use AliAslani\Apilex\OpenApiContext;
+use AliAslani\Apilex\Support\Generator\Components;
+use AliAslani\Apilex\Support\Generator\Response;
+use AliAslani\Apilex\Support\Generator\Schema;
+use AliAslani\Apilex\Support\Generator\TypeTransformer;
+use AliAslani\Apilex\Support\Type\Generic;
+use AliAslani\Apilex\Support\Type\Reference\MethodCallReferenceType;
+use AliAslani\Apilex\Support\Type\Type;
 use Illuminate\Pagination\Paginator;
 
 class PaginatorTypeToSchema extends TypeToSchemaExtension

@@ -1,12 +1,12 @@
 <?php
 
-namespace AliAslani\Scramble\RuleTransformers;
+namespace AliAslani\Apilex\RuleTransformers;
 
-use AliAslani\Scramble\Contracts\RuleTransformer;
-use AliAslani\Scramble\Support\Generator\Types\Type;
-use AliAslani\Scramble\Support\RuleTransforming\NormalizedRule;
-use AliAslani\Scramble\Support\RuleTransforming\RuleSetToSchemaTransformer;
-use AliAslani\Scramble\Support\RuleTransforming\RuleTransformerContext;
+use AliAslani\Apilex\Contracts\RuleTransformer;
+use AliAslani\Apilex\Support\Generator\Types\Type;
+use AliAslani\Apilex\Support\RuleTransforming\NormalizedRule;
+use AliAslani\Apilex\Support\RuleTransforming\RuleSetToSchemaTransformer;
+use AliAslani\Apilex\Support\RuleTransforming\RuleTransformerContext;
 use Illuminate\Contracts\Validation\ValidationRule;
 use Illuminate\Validation\Rules\File;
 

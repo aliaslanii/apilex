@@ -1,20 +1,20 @@
 <?php
 
-namespace AliAslani\Scramble;
+namespace AliAslani\Apilex;
 
-use AliAslani\Scramble\Configuration\ApiPath;
-use AliAslani\Scramble\Configuration\DocumentTransformers;
-use AliAslani\Scramble\Configuration\JsonApiConfig;
-use AliAslani\Scramble\Configuration\OperationTransformers;
-use AliAslani\Scramble\Configuration\ParametersExtractors;
-use AliAslani\Scramble\Configuration\RendererConfig;
-use AliAslani\Scramble\Configuration\RuleTransformers;
-use AliAslani\Scramble\Configuration\ServerVariables;
-use AliAslani\Scramble\Contracts\AllRulesSchemasTransformer;
-use AliAslani\Scramble\Contracts\RuleTransformer;
-use AliAslani\Scramble\Contracts\SecurityDocumentationStrategy;
-use AliAslani\Scramble\Enums\JsonApiArraySerialization;
-use AliAslani\Scramble\Support\Generator\ServerVariable;
+use AliAslani\Apilex\Configuration\ApiPath;
+use AliAslani\Apilex\Configuration\DocumentTransformers;
+use AliAslani\Apilex\Configuration\JsonApiConfig;
+use AliAslani\Apilex\Configuration\OperationTransformers;
+use AliAslani\Apilex\Configuration\ParametersExtractors;
+use AliAslani\Apilex\Configuration\RendererConfig;
+use AliAslani\Apilex\Configuration\RuleTransformers;
+use AliAslani\Apilex\Configuration\ServerVariables;
+use AliAslani\Apilex\Contracts\AllRulesSchemasTransformer;
+use AliAslani\Apilex\Contracts\RuleTransformer;
+use AliAslani\Apilex\Contracts\SecurityDocumentationStrategy;
+use AliAslani\Apilex\Enums\JsonApiArraySerialization;
+use AliAslani\Apilex\Support\Generator\ServerVariable;
 use Closure;
 use Illuminate\Routing\Route;
 use Illuminate\Routing\Router;
@@ -42,7 +42,7 @@ class GeneratorConfig
     public Closure $operationMethodsResolver;
 
     public function __construct(
-        public readonly string $name = Scramble::DEFAULT_API,
+        public readonly string $name = Apilex::DEFAULT_API,
         private array $config = [],
         private ?Closure $routeResolver = null,
         public readonly ParametersExtractors $parametersExtractors = new ParametersExtractors,
@@ -257,7 +257,7 @@ class GeneratorConfig
     }
 
     /**
-     * Force Scramble to use `PATCH` for `PUT|PATCH` routes.
+     * Force Apilex to use `PATCH` for `PUT|PATCH` routes.
      */
     public function preferPatchMethod(): static
     {

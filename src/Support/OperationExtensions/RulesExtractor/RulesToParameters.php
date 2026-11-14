@@ -1,17 +1,17 @@
 <?php
 
-namespace AliAslani\Scramble\Support\OperationExtensions\RulesExtractor;
+namespace AliAslani\Apilex\Support\OperationExtensions\RulesExtractor;
 
-use AliAslani\Scramble\Contracts\AllRulesSchemasTransformer;
-use AliAslani\Scramble\GeneratorConfig;
-use AliAslani\Scramble\Support\Generator\Parameter;
-use AliAslani\Scramble\Support\Generator\TypeTransformer;
-use AliAslani\Scramble\Support\OperationExtensions\ParameterExtractor\RulesDocumentationRetriever;
-use AliAslani\Scramble\Support\OperationExtensions\ParameterExtractor\RulesNodes;
-use AliAslani\Scramble\Support\RuleTransforming\NormalizedRule;
-use AliAslani\Scramble\Support\RuleTransforming\RuleSetToSchemaTransformer;
-use AliAslani\Scramble\Support\RuleTransforming\RuleTransformerContext;
-use AliAslani\Scramble\Support\RuleTransforming\SchemaBag;
+use AliAslani\Apilex\Contracts\AllRulesSchemasTransformer;
+use AliAslani\Apilex\GeneratorConfig;
+use AliAslani\Apilex\Support\Generator\Parameter;
+use AliAslani\Apilex\Support\Generator\TypeTransformer;
+use AliAslani\Apilex\Support\OperationExtensions\ParameterExtractor\RulesDocumentationRetriever;
+use AliAslani\Apilex\Support\OperationExtensions\ParameterExtractor\RulesNodes;
+use AliAslani\Apilex\Support\RuleTransforming\NormalizedRule;
+use AliAslani\Apilex\Support\RuleTransforming\RuleSetToSchemaTransformer;
+use AliAslani\Apilex\Support\RuleTransforming\RuleTransformerContext;
+use AliAslani\Apilex\Support\RuleTransforming\SchemaBag;
 use Illuminate\Support\Arr;
 use PhpParser\Node;
 use PHPStan\PhpDocParser\Ast\PhpDoc\PhpDocNode;

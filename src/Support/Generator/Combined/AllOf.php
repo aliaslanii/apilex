@@ -1,9 +1,9 @@
 <?php
 
-namespace AliAslani\Scramble\Support\Generator\Combined;
+namespace AliAslani\Apilex\Support\Generator\Combined;
 
-use AliAslani\Scramble\Support\Generator\Types\StringType;
-use AliAslani\Scramble\Support\Generator\Types\Type;
+use AliAslani\Apilex\Support\Generator\Types\StringType;
+use AliAslani\Apilex\Support\Generator\Types\Type;
 use InvalidArgumentException;
 
 class AllOf extends Type

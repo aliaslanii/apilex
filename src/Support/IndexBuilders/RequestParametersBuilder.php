@@ -1,23 +1,23 @@
 <?php
 
-namespace AliAslani\Scramble\Support\IndexBuilders;
+namespace AliAslani\Apilex\Support\IndexBuilders;
 
-use AliAslani\Scramble\Infer\Scope\Scope;
-use AliAslani\Scramble\Support\Generator\MissingValue;
-use AliAslani\Scramble\Support\Helpers\ExamplesExtractor;
-use AliAslani\Scramble\Support\OperationExtensions\ParameterExtractor\InferredParameter;
-use AliAslani\Scramble\Support\Type\BooleanType;
-use AliAslani\Scramble\Support\Type\FloatType;
-use AliAslani\Scramble\Support\Type\GenericClassStringType;
-use AliAslani\Scramble\Support\Type\IntegerType;
-use AliAslani\Scramble\Support\Type\Literal\LiteralBooleanType;
-use AliAslani\Scramble\Support\Type\Literal\LiteralFloatType;
-use AliAslani\Scramble\Support\Type\Literal\LiteralIntegerType;
-use AliAslani\Scramble\Support\Type\Literal\LiteralStringType;
-use AliAslani\Scramble\Support\Type\StringType;
-use AliAslani\Scramble\Support\Type\Type as InferType;
-use AliAslani\Scramble\Support\Type\TypeHelper;
-use AliAslani\Scramble\Support\Type\UnknownType;
+use AliAslani\Apilex\Infer\Scope\Scope;
+use AliAslani\Apilex\Support\Generator\MissingValue;
+use AliAslani\Apilex\Support\Helpers\ExamplesExtractor;
+use AliAslani\Apilex\Support\OperationExtensions\ParameterExtractor\InferredParameter;
+use AliAslani\Apilex\Support\Type\BooleanType;
+use AliAslani\Apilex\Support\Type\FloatType;
+use AliAslani\Apilex\Support\Type\GenericClassStringType;
+use AliAslani\Apilex\Support\Type\IntegerType;
+use AliAslani\Apilex\Support\Type\Literal\LiteralBooleanType;
+use AliAslani\Apilex\Support\Type\Literal\LiteralFloatType;
+use AliAslani\Apilex\Support\Type\Literal\LiteralIntegerType;
+use AliAslani\Apilex\Support\Type\Literal\LiteralStringType;
+use AliAslani\Apilex\Support\Type\StringType;
+use AliAslani\Apilex\Support\Type\Type as InferType;
+use AliAslani\Apilex\Support\Type\TypeHelper;
+use AliAslani\Apilex\Support\Type\UnknownType;
 use Illuminate\Http\Request;
 use Illuminate\Support\Str;
 use PhpParser\Comment;

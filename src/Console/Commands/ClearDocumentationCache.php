@@ -1,15 +1,15 @@
 <?php
 
-namespace AliAslani\Scramble\Console\Commands;
+namespace AliAslani\Apilex\Console\Commands;
 
-use AliAslani\Scramble\Console\Commands\Concerns\ManagesDocumentationCache;
+use AliAslani\Apilex\Console\Commands\Concerns\ManagesDocumentationCache;
 use Illuminate\Console\Command;
 
 class ClearDocumentationCache extends Command
 {
     use ManagesDocumentationCache;
 
-    protected $signature = 'scramble:clear
+    protected $signature = 'apilex:clear
         {--api=* : The API to clear a documentation cache for (by default, clears all APIs)}
     ';
 

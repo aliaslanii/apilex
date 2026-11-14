@@ -1,11 +1,11 @@
 <?php
 
-namespace AliAslani\Scramble\Support;
+namespace AliAslani\Apilex\Support;
 
-use AliAslani\Scramble\Support\Generator\Types as OpenApi;
-use AliAslani\Scramble\Support\Generator\Types\IntegerType;
-use AliAslani\Scramble\Support\Generator\Types\StringType;
-use AliAslani\Scramble\Support\Generator\Types\UnknownType;
+use AliAslani\Apilex\Support\Generator\Types as OpenApi;
+use AliAslani\Apilex\Support\Generator\Types\IntegerType;
+use AliAslani\Apilex\Support\Generator\Types\StringType;
+use AliAslani\Apilex\Support\Generator\Types\UnknownType;
 use BackedEnum;
 use Illuminate\Support\Collection;
 use Illuminate\Support\Str;

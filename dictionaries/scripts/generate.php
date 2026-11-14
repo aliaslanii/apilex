@@ -1,7 +1,7 @@
 <?php
 
-use AliAslani\Scramble\Infer\Scope\Index;
-use AliAslani\Scramble\Infer\Services\FileParser;
+use AliAslani\Apilex\Infer\Scope\Index;
+use AliAslani\Apilex\Infer\Services\FileParser;
 use PhpParser\ParserFactory;
 
 include 'vendor/autoload.php';
@@ -26,7 +26,7 @@ foreach ($classes as $className) {
 
 function generateClassDefinitionInitialization(string $name)
 {
-    $classAnalyzer = app(\AliAslani\Scramble\Infer\Analyzer\ClassAnalyzer::class);
+    $classAnalyzer = app(\AliAslani\Apilex\Infer\Analyzer\ClassAnalyzer::class);
 
     $classDefinition = $classAnalyzer->analyze($name);
     foreach ($classDefinition->methods as $methodName => $method) {

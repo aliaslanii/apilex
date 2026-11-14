@@ -1,14 +1,14 @@
 <?php
 
-namespace AliAslani\Scramble\Configuration;
+namespace AliAslani\Apilex\Configuration;
 
-use AliAslani\Scramble\Support\OperationExtensions\ParameterExtractor\AttributesParametersExtractor;
-use AliAslani\Scramble\Support\OperationExtensions\ParameterExtractor\FormRequestParametersExtractor;
-use AliAslani\Scramble\Support\OperationExtensions\ParameterExtractor\JsonApiResourceParametersExtractor;
-use AliAslani\Scramble\Support\OperationExtensions\ParameterExtractor\MethodCallsParametersExtractor;
-use AliAslani\Scramble\Support\OperationExtensions\ParameterExtractor\ParameterExtractor;
-use AliAslani\Scramble\Support\OperationExtensions\ParameterExtractor\PathParametersExtractor;
-use AliAslani\Scramble\Support\OperationExtensions\ParameterExtractor\ValidateCallParametersExtractor;
+use AliAslani\Apilex\Support\OperationExtensions\ParameterExtractor\AttributesParametersExtractor;
+use AliAslani\Apilex\Support\OperationExtensions\ParameterExtractor\FormRequestParametersExtractor;
+use AliAslani\Apilex\Support\OperationExtensions\ParameterExtractor\JsonApiResourceParametersExtractor;
+use AliAslani\Apilex\Support\OperationExtensions\ParameterExtractor\MethodCallsParametersExtractor;
+use AliAslani\Apilex\Support\OperationExtensions\ParameterExtractor\ParameterExtractor;
+use AliAslani\Apilex\Support\OperationExtensions\ParameterExtractor\PathParametersExtractor;
+use AliAslani\Apilex\Support\OperationExtensions\ParameterExtractor\ValidateCallParametersExtractor;
 use Illuminate\Support\Arr;
 
 class ParametersExtractors

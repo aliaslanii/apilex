@@ -1,13 +1,13 @@
 <?php
 
-namespace AliAslani\Scramble\Support\OperationExtensions\RulesExtractor;
+namespace AliAslani\Apilex\Support\OperationExtensions\RulesExtractor;
 
-use AliAslani\Scramble\Support\Generator\Parameter;
-use AliAslani\Scramble\Support\Generator\Schema;
-use AliAslani\Scramble\Support\Generator\Types\ArrayType;
-use AliAslani\Scramble\Support\Generator\Types\ObjectType;
-use AliAslani\Scramble\Support\Generator\Types\Type;
-use AliAslani\Scramble\Support\Generator\Types\UnknownType;
+use AliAslani\Apilex\Support\Generator\Parameter;
+use AliAslani\Apilex\Support\Generator\Schema;
+use AliAslani\Apilex\Support\Generator\Types\ArrayType;
+use AliAslani\Apilex\Support\Generator\Types\ObjectType;
+use AliAslani\Apilex\Support\Generator\Types\Type;
+use AliAslani\Apilex\Support\Generator\Types\UnknownType;
 use Illuminate\Support\Collection;
 
 class DeepParametersMerger

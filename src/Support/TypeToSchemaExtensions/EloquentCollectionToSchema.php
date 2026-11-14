@@ -1,11 +1,11 @@
 <?php
 
-namespace AliAslani\Scramble\Support\TypeToSchemaExtensions;
+namespace AliAslani\Apilex\Support\TypeToSchemaExtensions;
 
-use AliAslani\Scramble\Extensions\TypeToSchemaExtension;
-use AliAslani\Scramble\Support\Type\ArrayType;
-use AliAslani\Scramble\Support\Type\Generic;
-use AliAslani\Scramble\Support\Type\Type;
+use AliAslani\Apilex\Extensions\TypeToSchemaExtension;
+use AliAslani\Apilex\Support\Type\ArrayType;
+use AliAslani\Apilex\Support\Type\Generic;
+use AliAslani\Apilex\Support\Type\Type;
 use Illuminate\Database\Eloquent\Collection;
 use Illuminate\Database\Eloquent\Model;
 

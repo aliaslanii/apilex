@@ -1,14 +1,14 @@
 <?php
 
-namespace AliAslani\Scramble\RuleTransformers;
+namespace AliAslani\Apilex\RuleTransformers;
 
-use AliAslani\Scramble\Contracts\RuleTransformer;
-use AliAslani\Scramble\Support\Generator\Types\Type;
-use AliAslani\Scramble\Support\Generator\Types\UnknownType;
-use AliAslani\Scramble\Support\InferExtensions\ModelExtension;
-use AliAslani\Scramble\Support\OperationExtensions\RulesExtractor\RulesMapper;
-use AliAslani\Scramble\Support\RuleTransforming\NormalizedRule;
-use AliAslani\Scramble\Support\RuleTransforming\RuleTransformerContext;
+use AliAslani\Apilex\Contracts\RuleTransformer;
+use AliAslani\Apilex\Support\Generator\Types\Type;
+use AliAslani\Apilex\Support\Generator\Types\UnknownType;
+use AliAslani\Apilex\Support\InferExtensions\ModelExtension;
+use AliAslani\Apilex\Support\OperationExtensions\RulesExtractor\RulesMapper;
+use AliAslani\Apilex\Support\RuleTransforming\NormalizedRule;
+use AliAslani\Apilex\Support\RuleTransforming\RuleTransformerContext;
 use Illuminate\Database\Connection;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Support\Facades\DB;

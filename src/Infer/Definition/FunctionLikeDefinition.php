@@ -1,11 +1,11 @@
 <?php
 
-namespace AliAslani\Scramble\Infer\Definition;
+namespace AliAslani\Apilex\Infer\Definition;
 
-use AliAslani\Scramble\Infer\DefinitionBuilders\SelfOutTypeBuilder;
-use AliAslani\Scramble\Support\Type\FunctionType;
-use AliAslani\Scramble\Support\Type\Generic;
-use AliAslani\Scramble\Support\Type\Type;
+use AliAslani\Apilex\Infer\DefinitionBuilders\SelfOutTypeBuilder;
+use AliAslani\Apilex\Support\Type\FunctionType;
+use AliAslani\Apilex\Support\Type\Generic;
+use AliAslani\Apilex\Support\Type\Type;
 
 class FunctionLikeDefinition
 {

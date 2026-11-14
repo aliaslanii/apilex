@@ -1,12 +1,12 @@
 <?php
 
-namespace AliAslani\Scramble\Support\Factories;
+namespace AliAslani\Apilex\Support\Factories;
 
-use AliAslani\Scramble\Enums\JsonApiArraySerialization;
-use AliAslani\Scramble\Support\Generator\Parameter;
-use AliAslani\Scramble\Support\Generator\Schema;
-use AliAslani\Scramble\Support\Generator\Types\ArrayType;
-use AliAslani\Scramble\Support\Generator\Types\StringType;
+use AliAslani\Apilex\Enums\JsonApiArraySerialization;
+use AliAslani\Apilex\Support\Generator\Parameter;
+use AliAslani\Apilex\Support\Generator\Schema;
+use AliAslani\Apilex\Support\Generator\Types\ArrayType;
+use AliAslani\Apilex\Support\Generator\Types\StringType;
 
 class JsonApiQueryParameterFactory
 {

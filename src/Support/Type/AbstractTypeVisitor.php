@@ -1,6 +1,6 @@
 <?php
 
-namespace AliAslani\Scramble\Support\Type;
+namespace AliAslani\Apilex\Support\Type;
 
 abstract class AbstractTypeVisitor implements TypeVisitor
 {

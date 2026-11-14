@@ -1,6 +1,6 @@
 <?php
 
-namespace AliAslani\Scramble\Infer\Flow;
+namespace AliAslani\Apilex\Infer\Flow;
 
 use Illuminate\Support\Str;
 use PhpParser\Node as PhpParserNode;

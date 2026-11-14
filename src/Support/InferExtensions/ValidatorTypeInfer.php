@@ -1,12 +1,12 @@
 <?php
 
-namespace AliAslani\Scramble\Support\InferExtensions;
+namespace AliAslani\Apilex\Support\InferExtensions;
 
-use AliAslani\Scramble\Infer\Extensions\ExpressionTypeInferExtension;
-use AliAslani\Scramble\Infer\Scope\Scope;
-use AliAslani\Scramble\Support\Type\Generic;
-use AliAslani\Scramble\Support\Type\Type;
-use AliAslani\Scramble\Support\Type\TypeHelper;
+use AliAslani\Apilex\Infer\Extensions\ExpressionTypeInferExtension;
+use AliAslani\Apilex\Infer\Scope\Scope;
+use AliAslani\Apilex\Support\Type\Generic;
+use AliAslani\Apilex\Support\Type\Type;
+use AliAslani\Apilex\Support\Type\TypeHelper;
 use Illuminate\Contracts\Validation\Validator;
 use Illuminate\Support\Facades\Validator as ValidatorFacade;
 use PhpParser\Node;

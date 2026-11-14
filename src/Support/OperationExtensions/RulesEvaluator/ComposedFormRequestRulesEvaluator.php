@@ -1,9 +1,9 @@
 <?php
 
-namespace AliAslani\Scramble\Support\OperationExtensions\RulesEvaluator;
+namespace AliAslani\Apilex\Support\OperationExtensions\RulesEvaluator;
 
-use AliAslani\Scramble\Exceptions\RulesEvaluationException;
-use AliAslani\Scramble\Infer\Reflector\ClassReflector;
+use AliAslani\Apilex\Exceptions\RulesEvaluationException;
+use AliAslani\Apilex\Infer\Reflector\ClassReflector;
 use PhpParser\Node\Expr\Array_;
 use PhpParser\Node\Stmt\Return_;
 use PhpParser\NodeFinder;

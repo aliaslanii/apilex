@@ -1,16 +1,16 @@
 <?php
 
-namespace AliAslani\Scramble\Attributes;
+namespace AliAslani\Apilex\Attributes;
 
-use AliAslani\Scramble\Infer\Services\FileNameResolver;
-use AliAslani\Scramble\PhpDoc\PhpDocTypeHelper;
-use AliAslani\Scramble\Support\Generator\Reference;
-use AliAslani\Scramble\Support\Generator\Response as OpenApiResponse;
-use AliAslani\Scramble\Support\Generator\Schema;
-use AliAslani\Scramble\Support\Generator\Types\StringType;
-use AliAslani\Scramble\Support\Generator\Types\Type;
-use AliAslani\Scramble\Support\Generator\TypeTransformer;
-use AliAslani\Scramble\Support\PhpDoc;
+use AliAslani\Apilex\Infer\Services\FileNameResolver;
+use AliAslani\Apilex\PhpDoc\PhpDocTypeHelper;
+use AliAslani\Apilex\Support\Generator\Reference;
+use AliAslani\Apilex\Support\Generator\Response as OpenApiResponse;
+use AliAslani\Apilex\Support\Generator\Schema;
+use AliAslani\Apilex\Support\Generator\Types\StringType;
+use AliAslani\Apilex\Support\Generator\Types\Type;
+use AliAslani\Apilex\Support\Generator\TypeTransformer;
+use AliAslani\Apilex\Support\PhpDoc;
 use Attribute;
 use Illuminate\Support\Str;
 use PHPStan\PhpDocParser\Ast\Type\IdentifierTypeNode;

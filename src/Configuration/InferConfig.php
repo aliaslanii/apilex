@@ -1,9 +1,9 @@
 <?php
 
-namespace AliAslani\Scramble\Configuration;
+namespace AliAslani\Apilex\Configuration;
 
-use AliAslani\Scramble\Infer\Configuration\ClassLike;
-use AliAslani\Scramble\Infer\Configuration\DefinitionMatcher;
+use AliAslani\Apilex\Infer\Configuration\ClassLike;
+use AliAslani\Apilex\Infer\Configuration\DefinitionMatcher;
 use Illuminate\Support\Arr;
 use Illuminate\Support\Str;
 

@@ -1,15 +1,15 @@
 <?php
 
-namespace AliAslani\Scramble\Support\InferExtensions;
+namespace AliAslani\Apilex\Support\InferExtensions;
 
-use AliAslani\Scramble\Support\Type\ArrayType;
-use AliAslani\Scramble\Support\Type\Generic;
-use AliAslani\Scramble\Support\Type\Literal\LiteralIntegerType;
-use AliAslani\Scramble\Support\Type\Literal\LiteralStringType;
-use AliAslani\Scramble\Support\Type\NullType;
-use AliAslani\Scramble\Support\Type\Type;
-use AliAslani\Scramble\Support\Type\TypeWalker;
-use AliAslani\Scramble\Support\Type\Union;
+use AliAslani\Apilex\Support\Type\ArrayType;
+use AliAslani\Apilex\Support\Type\Generic;
+use AliAslani\Apilex\Support\Type\Literal\LiteralIntegerType;
+use AliAslani\Apilex\Support\Type\Literal\LiteralStringType;
+use AliAslani\Apilex\Support\Type\NullType;
+use AliAslani\Apilex\Support\Type\Type;
+use AliAslani\Apilex\Support\Type\TypeWalker;
+use AliAslani\Apilex\Support\Type\Union;
 use League\MimeTypeDetection\ExtensionMimeTypeDetector;
 use Symfony\Component\HttpFoundation\BinaryFileResponse;
 

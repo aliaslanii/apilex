@@ -1,14 +1,14 @@
 <?php
 
-namespace AliAslani\Scramble\Support\InferExtensions;
+namespace AliAslani\Apilex\Support\InferExtensions;
 
-use AliAslani\Scramble\Infer\Extensions\AfterClassDefinitionCreatedExtension;
-use AliAslani\Scramble\Infer\Extensions\Event\ClassDefinitionCreatedEvent;
-use AliAslani\Scramble\Support\Type\FunctionType;
-use AliAslani\Scramble\Support\Type\Generic;
-use AliAslani\Scramble\Support\Type\SelfType;
-use AliAslani\Scramble\Support\Type\TemplatePlaceholderType;
-use AliAslani\Scramble\Support\Type\TemplateType;
+use AliAslani\Apilex\Infer\Extensions\AfterClassDefinitionCreatedExtension;
+use AliAslani\Apilex\Infer\Extensions\Event\ClassDefinitionCreatedEvent;
+use AliAslani\Apilex\Support\Type\FunctionType;
+use AliAslani\Apilex\Support\Type\Generic;
+use AliAslani\Apilex\Support\Type\SelfType;
+use AliAslani\Apilex\Support\Type\TemplatePlaceholderType;
+use AliAslani\Apilex\Support\Type\TemplateType;
 use Symfony\Component\HttpFoundation\Response;
 
 class AfterResponseDefinitionCreatedExtension implements AfterClassDefinitionCreatedExtension

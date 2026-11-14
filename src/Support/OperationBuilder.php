@@ -1,13 +1,13 @@
 <?php
 
-namespace AliAslani\Scramble\Support;
+namespace AliAslani\Apilex\Support;
 
-use AliAslani\Scramble\Contracts\OperationTransformer;
-use AliAslani\Scramble\GeneratorConfig;
-use AliAslani\Scramble\OpenApiContext;
-use AliAslani\Scramble\Support\Generator\OpenApi;
-use AliAslani\Scramble\Support\Generator\Operation;
-use AliAslani\Scramble\Support\Generator\TypeTransformer;
+use AliAslani\Apilex\Contracts\OperationTransformer;
+use AliAslani\Apilex\GeneratorConfig;
+use AliAslani\Apilex\OpenApiContext;
+use AliAslani\Apilex\Support\Generator\OpenApi;
+use AliAslani\Apilex\Support\Generator\Operation;
+use AliAslani\Apilex\Support\Generator\TypeTransformer;
 use InvalidArgumentException;
 
 /** @internal */

@@ -1,9 +1,9 @@
 <?php
 
-namespace AliAslani\Scramble\Infer\Contracts;
+namespace AliAslani\Apilex\Infer\Contracts;
 
-use AliAslani\Scramble\Infer\Contracts\ClassDefinition as ClassDefinitionContract;
-use AliAslani\Scramble\Infer\Definition\FunctionLikeDefinition;
+use AliAslani\Apilex\Infer\Contracts\ClassDefinition as ClassDefinitionContract;
+use AliAslani\Apilex\Infer\Definition\FunctionLikeDefinition;
 
 interface Index
 {

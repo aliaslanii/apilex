@@ -1,13 +1,13 @@
 <?php
 
-namespace AliAslani\Scramble\Infer\Reflector;
+namespace AliAslani\Apilex\Infer\Reflector;
 
-use AliAslani\Scramble\Infer;
-use AliAslani\Scramble\Infer\Definition\FunctionLikeDefinition;
-use AliAslani\Scramble\Infer\Services\FileNameResolver;
-use AliAslani\Scramble\Infer\Services\FileParser;
-use AliAslani\Scramble\Infer\Visitors\PhpDocResolver;
-use AliAslani\Scramble\Support\IndexBuilders\IndexBuilder;
+use AliAslani\Apilex\Infer;
+use AliAslani\Apilex\Infer\Definition\FunctionLikeDefinition;
+use AliAslani\Apilex\Infer\Services\FileNameResolver;
+use AliAslani\Apilex\Infer\Services\FileParser;
+use AliAslani\Apilex\Infer\Visitors\PhpDocResolver;
+use AliAslani\Apilex\Support\IndexBuilders\IndexBuilder;
 use LogicException;
 use PhpParser\NameContext;
 use PhpParser\Node;

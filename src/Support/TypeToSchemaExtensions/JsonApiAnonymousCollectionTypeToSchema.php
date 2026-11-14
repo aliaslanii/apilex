@@ -1,13 +1,13 @@
 <?php
 
-namespace AliAslani\Scramble\Support\TypeToSchemaExtensions;
+namespace AliAslani\Apilex\Support\TypeToSchemaExtensions;
 
-use AliAslani\Scramble\Infer\Scope\GlobalScope;
-use AliAslani\Scramble\Infer\Services\ReferenceTypeResolver;
-use AliAslani\Scramble\Support\InferExtensions\JsonApiResourceCollectionMethodReturnTypeExtension;
-use AliAslani\Scramble\Support\Type\ObjectType;
-use AliAslani\Scramble\Support\Type\Reference\MethodCallReferenceType;
-use AliAslani\Scramble\Support\Type\Type;
+use AliAslani\Apilex\Infer\Scope\GlobalScope;
+use AliAslani\Apilex\Infer\Services\ReferenceTypeResolver;
+use AliAslani\Apilex\Support\InferExtensions\JsonApiResourceCollectionMethodReturnTypeExtension;
+use AliAslani\Apilex\Support\Type\ObjectType;
+use AliAslani\Apilex\Support\Type\Reference\MethodCallReferenceType;
+use AliAslani\Apilex\Support\Type\Type;
 use Illuminate\Http\Resources\JsonApi\AnonymousResourceCollection as JsonApiAnonymousResourceCollection;
 
 /**

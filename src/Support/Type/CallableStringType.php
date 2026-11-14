@@ -1,6 +1,6 @@
 <?php
 
-namespace AliAslani\Scramble\Support\Type;
+namespace AliAslani\Apilex\Support\Type;
 
 class CallableStringType extends AbstractType
 {

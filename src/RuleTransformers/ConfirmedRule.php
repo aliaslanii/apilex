@@ -1,11 +1,11 @@
 <?php
 
-namespace AliAslani\Scramble\RuleTransformers;
+namespace AliAslani\Apilex\RuleTransformers;
 
-use AliAslani\Scramble\Contracts\AllRulesSchemasTransformer;
-use AliAslani\Scramble\Support\RuleTransforming\NormalizedRule;
-use AliAslani\Scramble\Support\RuleTransforming\RuleTransformerContext;
-use AliAslani\Scramble\Support\RuleTransforming\SchemaBag;
+use AliAslani\Apilex\Contracts\AllRulesSchemasTransformer;
+use AliAslani\Apilex\Support\RuleTransforming\NormalizedRule;
+use AliAslani\Apilex\Support\RuleTransforming\RuleTransformerContext;
+use AliAslani\Apilex\Support\RuleTransforming\SchemaBag;
 
 class ConfirmedRule implements AllRulesSchemasTransformer
 {

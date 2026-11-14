@@ -1,21 +1,21 @@
 <?php
 
-namespace AliAslani\Scramble\Support\TypeToSchemaExtensions;
+namespace AliAslani\Apilex\Support\TypeToSchemaExtensions;
 
-use AliAslani\Scramble\Extensions\TypeToSchemaExtension;
-use AliAslani\Scramble\Infer;
-use AliAslani\Scramble\Infer\Scope\GlobalScope;
-use AliAslani\Scramble\Infer\Services\ReferenceTypeResolver;
-use AliAslani\Scramble\OpenApiContext;
-use AliAslani\Scramble\Support\Generator\ClassBasedReference;
-use AliAslani\Scramble\Support\Generator\Components;
-use AliAslani\Scramble\Support\Generator\TypeTransformer;
-use AliAslani\Scramble\Support\Type\ArrayType;
-use AliAslani\Scramble\Support\Type\Generic;
-use AliAslani\Scramble\Support\Type\KeyedArrayType;
-use AliAslani\Scramble\Support\Type\ObjectType;
-use AliAslani\Scramble\Support\Type\Reference\MethodCallReferenceType;
-use AliAslani\Scramble\Support\Type\Type;
+use AliAslani\Apilex\Extensions\TypeToSchemaExtension;
+use AliAslani\Apilex\Infer;
+use AliAslani\Apilex\Infer\Scope\GlobalScope;
+use AliAslani\Apilex\Infer\Services\ReferenceTypeResolver;
+use AliAslani\Apilex\OpenApiContext;
+use AliAslani\Apilex\Support\Generator\ClassBasedReference;
+use AliAslani\Apilex\Support\Generator\Components;
+use AliAslani\Apilex\Support\Generator\TypeTransformer;
+use AliAslani\Apilex\Support\Type\ArrayType;
+use AliAslani\Apilex\Support\Type\Generic;
+use AliAslani\Apilex\Support\Type\KeyedArrayType;
+use AliAslani\Apilex\Support\Type\ObjectType;
+use AliAslani\Apilex\Support\Type\Reference\MethodCallReferenceType;
+use AliAslani\Apilex\Support\Type\Type;
 use Illuminate\Http\Resources\Json\JsonResource;
 use Illuminate\Http\Resources\Json\ResourceCollection;
 use Illuminate\Http\Resources\Json\ResourceResponse;
@@ -80,7 +80,7 @@ class JsonResourceTypeToSchema extends TypeToSchemaExtension
 
     protected function normalizeType(ObjectType $type): Generic
     {
-        return $type instanceof Generic ? $type : new Generic($type->name, [new \AliAslani\Scramble\Support\Type\UnknownType]);
+        return $type instanceof Generic ? $type : new Generic($type->name, [new \AliAslani\Apilex\Support\Type\UnknownType]);
     }
 
     protected function getResponseType(ObjectType $type): Type

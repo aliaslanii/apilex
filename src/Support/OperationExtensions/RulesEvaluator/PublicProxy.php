@@ -1,6 +1,6 @@
 <?php
 
-namespace AliAslani\Scramble\Support\OperationExtensions\RulesEvaluator;
+namespace AliAslani\Apilex\Support\OperationExtensions\RulesEvaluator;
 
 /**
  * @internal

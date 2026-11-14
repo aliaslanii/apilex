@@ -1,11 +1,11 @@
 <?php
 
-namespace AliAslani\Scramble\Support\InferExtensions;
+namespace AliAslani\Apilex\Support\InferExtensions;
 
-use AliAslani\Scramble\Infer\Extensions\Event\MethodCallEvent;
-use AliAslani\Scramble\Infer\Extensions\MethodReturnTypeExtension;
-use AliAslani\Scramble\Support\Type\ObjectType;
-use AliAslani\Scramble\Support\Type\Type;
+use AliAslani\Apilex\Infer\Extensions\Event\MethodCallEvent;
+use AliAslani\Apilex\Infer\Extensions\MethodReturnTypeExtension;
+use AliAslani\Apilex\Support\Type\ObjectType;
+use AliAslani\Apilex\Support\Type\Type;
 use Illuminate\Http\Request;
 
 class RequestExtension implements MethodReturnTypeExtension

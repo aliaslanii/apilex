@@ -1,9 +1,9 @@
 <?php
 
-namespace AliAslani\Scramble\Attributes;
+namespace AliAslani\Apilex\Attributes;
 
-use AliAslani\Scramble\Support\Generator\Example as OpenApiExample;
-use AliAslani\Scramble\Support\Generator\MissingValue as OpenApiMissingValue;
+use AliAslani\Apilex\Support\Generator\Example as OpenApiExample;
+use AliAslani\Apilex\Support\Generator\MissingValue as OpenApiMissingValue;
 
 class Example
 {

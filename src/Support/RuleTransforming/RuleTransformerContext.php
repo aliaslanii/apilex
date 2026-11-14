@@ -1,11 +1,11 @@
 <?php
 
-namespace AliAslani\Scramble\Support\RuleTransforming;
+namespace AliAslani\Apilex\Support\RuleTransforming;
 
-use AliAslani\Scramble\GeneratorConfig;
-use AliAslani\Scramble\OpenApiContext;
-use AliAslani\Scramble\Support\ContainerUtils;
-use AliAslani\Scramble\Support\Generator\OpenApi;
+use AliAslani\Apilex\GeneratorConfig;
+use AliAslani\Apilex\OpenApiContext;
+use AliAslani\Apilex\Support\ContainerUtils;
+use AliAslani\Apilex\Support\Generator\OpenApi;
 use Illuminate\Support\Collection;
 
 class RuleTransformerContext

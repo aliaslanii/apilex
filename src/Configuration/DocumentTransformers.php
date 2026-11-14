@@ -1,8 +1,8 @@
 <?php
 
-namespace AliAslani\Scramble\Configuration;
+namespace AliAslani\Apilex\Configuration;
 
-use AliAslani\Scramble\Contracts\DocumentTransformer;
+use AliAslani\Apilex\Contracts\DocumentTransformer;
 use Illuminate\Support\Arr;
 
 class DocumentTransformers

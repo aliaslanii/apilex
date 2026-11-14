@@ -1,18 +1,18 @@
 <?php
 
-namespace AliAslani\Scramble\Infer\DefinitionBuilders;
+namespace AliAslani\Apilex\Infer\DefinitionBuilders;
 
-use AliAslani\Scramble\Infer\Contracts\ClassDefinitionBuilder;
-use AliAslani\Scramble\Infer\Contracts\Index as IndexContract;
-use AliAslani\Scramble\Infer\Definition\AttributeDefinition;
-use AliAslani\Scramble\Infer\Definition\ClassDefinition;
-use AliAslani\Scramble\Infer\Definition\ClassPropertyDefinition;
-use AliAslani\Scramble\Infer\Definition\LazyShallowClassDefinition;
-use AliAslani\Scramble\Infer\Definition\PendingDocComment;
-use AliAslani\Scramble\Infer\Definition\PropertyVisibility;
-use AliAslani\Scramble\Support\Type\TemplateType;
-use AliAslani\Scramble\Support\Type\TypeHelper;
-use AliAslani\Scramble\Support\Type\UnknownType;
+use AliAslani\Apilex\Infer\Contracts\ClassDefinitionBuilder;
+use AliAslani\Apilex\Infer\Contracts\Index as IndexContract;
+use AliAslani\Apilex\Infer\Definition\AttributeDefinition;
+use AliAslani\Apilex\Infer\Definition\ClassDefinition;
+use AliAslani\Apilex\Infer\Definition\ClassPropertyDefinition;
+use AliAslani\Apilex\Infer\Definition\LazyShallowClassDefinition;
+use AliAslani\Apilex\Infer\Definition\PendingDocComment;
+use AliAslani\Apilex\Infer\Definition\PropertyVisibility;
+use AliAslani\Apilex\Support\Type\TemplateType;
+use AliAslani\Apilex\Support\Type\TypeHelper;
+use AliAslani\Apilex\Support\Type\UnknownType;
 use Illuminate\Support\Str;
 use ReflectionClass;
 

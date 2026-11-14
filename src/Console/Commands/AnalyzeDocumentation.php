@@ -1,12 +1,12 @@
 <?php
 
-namespace AliAslani\Scramble\Console\Commands;
+namespace AliAslani\Apilex\Console\Commands;
 
-use AliAslani\Scramble\Console\Commands\Components\TermsOfContentItem;
-use AliAslani\Scramble\Exceptions\ConsoleRenderable;
-use AliAslani\Scramble\Exceptions\RouteAware;
-use AliAslani\Scramble\Generator;
-use AliAslani\Scramble\Scramble;
+use AliAslani\Apilex\Apilex;
+use AliAslani\Apilex\Console\Commands\Components\TermsOfContentItem;
+use AliAslani\Apilex\Exceptions\ConsoleRenderable;
+use AliAslani\Apilex\Exceptions\RouteAware;
+use AliAslani\Apilex\Generator;
 use Illuminate\Console\Command;
 use Illuminate\Routing\Route;
 use Illuminate\Support\Collection;
@@ -15,7 +15,7 @@ use Throwable;
 
 class AnalyzeDocumentation extends Command
 {
-    protected $signature = 'scramble:analyze
+    protected $signature = 'apilex:analyze
         {--api=default : The API to analyze}
     ';
 
@@ -25,7 +25,7 @@ class AnalyzeDocumentation extends Command
     {
         $generator->setThrowExceptions(false);
 
-        $generator(Scramble::getGeneratorConfig($this->option('api')));
+        $generator(Apilex::getGeneratorConfig($this->option('api')));
 
         $i = 1;
         $this->groupExceptions($generator->exceptions)->each(function (Collection $exceptions, string $group) use (&$i) {
@@ -130,7 +130,7 @@ class AnalyzeDocumentation extends Command
 
     private function renderException(Throwable $exception, int $i): void
     {
-        $message = Str::replace('AliAslani\Scramble\Support\Generator\Types\\', '', property_exists($exception, 'originalMessage') ? $exception->originalMessage : $exception->getMessage()); // @phpstan-ignore argument.templateType
+        $message = Str::replace('AliAslani\Apilex\Support\Generator\Types\\', '', property_exists($exception, 'originalMessage') ? $exception->originalMessage : $exception->getMessage()); // @phpstan-ignore argument.templateType
 
         $this->output->writeln("<options=bold>$i. {$message}</>");
 

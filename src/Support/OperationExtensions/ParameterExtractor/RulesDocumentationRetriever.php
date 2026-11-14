@@ -1,6 +1,6 @@
 <?php
 
-namespace AliAslani\Scramble\Support\OperationExtensions\ParameterExtractor;
+namespace AliAslani\Apilex\Support\OperationExtensions\ParameterExtractor;
 
 use PHPStan\PhpDocParser\Ast\PhpDoc\PhpDocNode;
 

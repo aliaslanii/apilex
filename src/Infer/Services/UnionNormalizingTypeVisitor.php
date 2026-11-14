@@ -1,11 +1,11 @@
 <?php
 
-namespace AliAslani\Scramble\Infer\Services;
+namespace AliAslani\Apilex\Infer\Services;
 
-use AliAslani\Scramble\Support\Type\AbstractTypeVisitor;
-use AliAslani\Scramble\Support\Type\Type;
-use AliAslani\Scramble\Support\Type\TypeHelper;
-use AliAslani\Scramble\Support\Type\Union;
+use AliAslani\Apilex\Support\Type\AbstractTypeVisitor;
+use AliAslani\Apilex\Support\Type\Type;
+use AliAslani\Apilex\Support\Type\TypeHelper;
+use AliAslani\Apilex\Support\Type\Union;
 
 class UnionNormalizingTypeVisitor extends AbstractTypeVisitor
 {

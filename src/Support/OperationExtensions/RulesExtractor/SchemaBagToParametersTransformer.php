@@ -1,13 +1,13 @@
 <?php
 
-namespace AliAslani\Scramble\Support\OperationExtensions\RulesExtractor;
+namespace AliAslani\Apilex\Support\OperationExtensions\RulesExtractor;
 
-use AliAslani\Scramble\Support\Generator\MissingValue;
-use AliAslani\Scramble\Support\Generator\Parameter;
-use AliAslani\Scramble\Support\Generator\Schema;
-use AliAslani\Scramble\Support\Generator\Types\Type as OpenApiSchema;
-use AliAslani\Scramble\Support\Generator\TypeTransformer;
-use AliAslani\Scramble\Support\RuleTransforming\SchemaBag;
+use AliAslani\Apilex\Support\Generator\MissingValue;
+use AliAslani\Apilex\Support\Generator\Parameter;
+use AliAslani\Apilex\Support\Generator\Schema;
+use AliAslani\Apilex\Support\Generator\Types\Type as OpenApiSchema;
+use AliAslani\Apilex\Support\Generator\TypeTransformer;
+use AliAslani\Apilex\Support\RuleTransforming\SchemaBag;
 use PHPStan\PhpDocParser\Ast\PhpDoc\PhpDocNode;
 
 /**

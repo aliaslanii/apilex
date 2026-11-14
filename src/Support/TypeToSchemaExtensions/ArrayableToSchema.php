@@ -1,19 +1,19 @@
 <?php
 
-namespace AliAslani\Scramble\Support\TypeToSchemaExtensions;
+namespace AliAslani\Apilex\Support\TypeToSchemaExtensions;
 
-use AliAslani\Scramble\Extensions\TypeToSchemaExtension;
-use AliAslani\Scramble\Infer;
-use AliAslani\Scramble\OpenApiContext;
-use AliAslani\Scramble\Support\Generator\ClassBasedReference;
-use AliAslani\Scramble\Support\Generator\Components;
-use AliAslani\Scramble\Support\Generator\Reference;
-use AliAslani\Scramble\Support\Generator\Response;
-use AliAslani\Scramble\Support\Generator\Schema;
-use AliAslani\Scramble\Support\Generator\Types\Type as OpenApiSchema;
-use AliAslani\Scramble\Support\Generator\TypeTransformer;
-use AliAslani\Scramble\Support\Type\ObjectType;
-use AliAslani\Scramble\Support\Type\Type;
+use AliAslani\Apilex\Extensions\TypeToSchemaExtension;
+use AliAslani\Apilex\Infer;
+use AliAslani\Apilex\OpenApiContext;
+use AliAslani\Apilex\Support\Generator\ClassBasedReference;
+use AliAslani\Apilex\Support\Generator\Components;
+use AliAslani\Apilex\Support\Generator\Reference;
+use AliAslani\Apilex\Support\Generator\Response;
+use AliAslani\Apilex\Support\Generator\Schema;
+use AliAslani\Apilex\Support\Generator\Types\Type as OpenApiSchema;
+use AliAslani\Apilex\Support\Generator\TypeTransformer;
+use AliAslani\Apilex\Support\Type\ObjectType;
+use AliAslani\Apilex\Support\Type\Type;
 use Illuminate\Contracts\Support\Arrayable;
 use Illuminate\Support\Collection;
 

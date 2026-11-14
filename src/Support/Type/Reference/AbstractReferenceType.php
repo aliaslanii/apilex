@@ -1,9 +1,9 @@
 <?php
 
-namespace AliAslani\Scramble\Support\Type\Reference;
+namespace AliAslani\Apilex\Support\Type\Reference;
 
-use AliAslani\Scramble\Support\Type\AbstractType;
-use AliAslani\Scramble\Support\Type\Type;
+use AliAslani\Apilex\Support\Type\AbstractType;
+use AliAslani\Apilex\Support\Type\Type;
 
 abstract class AbstractReferenceType extends AbstractType
 {

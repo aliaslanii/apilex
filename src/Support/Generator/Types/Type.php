@@ -1,10 +1,10 @@
 <?php
 
-namespace AliAslani\Scramble\Support\Generator\Types;
+namespace AliAslani\Apilex\Support\Generator\Types;
 
-use AliAslani\Scramble\Support\Generator\MissingValue;
-use AliAslani\Scramble\Support\Generator\WithAttributes;
-use AliAslani\Scramble\Support\Generator\WithExtensions;
+use AliAslani\Apilex\Support\Generator\MissingValue;
+use AliAslani\Apilex\Support\Generator\WithAttributes;
+use AliAslani\Apilex\Support\Generator\WithExtensions;
 
 abstract class Type
 {

@@ -1,22 +1,22 @@
 <?php
 
-namespace AliAslani\Scramble\Support\OperationExtensions;
+namespace AliAslani\Apilex\Support\OperationExtensions;
 
-use AliAslani\Scramble\Attributes\IgnoreResponse;
-use AliAslani\Scramble\Attributes\Response as ResponseAttribute;
-use AliAslani\Scramble\Extensions\OperationExtension;
-use AliAslani\Scramble\Infer\Services\FileNameResolver;
-use AliAslani\Scramble\Support\Generator\Combined\AnyOf;
-use AliAslani\Scramble\Support\Generator\Header;
-use AliAslani\Scramble\Support\Generator\Link;
-use AliAslani\Scramble\Support\Generator\Operation;
-use AliAslani\Scramble\Support\Generator\Reference;
-use AliAslani\Scramble\Support\Generator\Response;
-use AliAslani\Scramble\Support\Generator\Schema;
-use AliAslani\Scramble\Support\Generator\Types as OpenApiTypes;
-use AliAslani\Scramble\Support\RouteInfo;
-use AliAslani\Scramble\Support\Type\Type;
-use AliAslani\Scramble\Support\Type\Union;
+use AliAslani\Apilex\Attributes\IgnoreResponse;
+use AliAslani\Apilex\Attributes\Response as ResponseAttribute;
+use AliAslani\Apilex\Extensions\OperationExtension;
+use AliAslani\Apilex\Infer\Services\FileNameResolver;
+use AliAslani\Apilex\Support\Generator\Combined\AnyOf;
+use AliAslani\Apilex\Support\Generator\Header;
+use AliAslani\Apilex\Support\Generator\Link;
+use AliAslani\Apilex\Support\Generator\Operation;
+use AliAslani\Apilex\Support\Generator\Reference;
+use AliAslani\Apilex\Support\Generator\Response;
+use AliAslani\Apilex\Support\Generator\Schema;
+use AliAslani\Apilex\Support\Generator\Types as OpenApiTypes;
+use AliAslani\Apilex\Support\RouteInfo;
+use AliAslani\Apilex\Support\Type\Type;
+use AliAslani\Apilex\Support\Type\Union;
 use Illuminate\Support\Collection;
 use ReflectionAttribute;
 

@@ -1,13 +1,13 @@
 <?php
 
-namespace AliAslani\Scramble\Infer\Flow;
+namespace AliAslani\Apilex\Infer\Flow;
 
-use AliAslani\Scramble\Support\Type\Reference\MethodCallReferenceType;
-use AliAslani\Scramble\Support\Type\Reference\PotentialMethodMutatingCallType;
-use AliAslani\Scramble\Support\Type\Type;
-use AliAslani\Scramble\Support\Type\Union;
-use AliAslani\Scramble\Support\Type\UnknownType;
-use AliAslani\Scramble\Support\Type\VoidType;
+use AliAslani\Apilex\Support\Type\Reference\MethodCallReferenceType;
+use AliAslani\Apilex\Support\Type\Reference\PotentialMethodMutatingCallType;
+use AliAslani\Apilex\Support\Type\Type;
+use AliAslani\Apilex\Support\Type\Union;
+use AliAslani\Apilex\Support\Type\UnknownType;
+use AliAslani\Apilex\Support\Type\VoidType;
 use Closure;
 use PhpParser\Node\Expr;
 use PhpParser\Node\Expr\Variable;

@@ -1,6 +1,6 @@
 <?php
 
-namespace AliAslani\Scramble\Support;
+namespace AliAslani\Apilex\Support;
 
 use ReflectionClass;
 use ReflectionNamedType;

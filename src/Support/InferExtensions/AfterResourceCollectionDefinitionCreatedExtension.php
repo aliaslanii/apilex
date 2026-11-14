@@ -1,19 +1,19 @@
 <?php
 
-namespace AliAslani\Scramble\Support\InferExtensions;
+namespace AliAslani\Apilex\Support\InferExtensions;
 
-use AliAslani\Scramble\Infer\Definition\ClassPropertyDefinition;
-use AliAslani\Scramble\Infer\Extensions\AfterClassDefinitionCreatedExtension;
-use AliAslani\Scramble\Infer\Extensions\Event\ClassDefinitionCreatedEvent;
-use AliAslani\Scramble\Infer\Scope\Index;
-use AliAslani\Scramble\Support\Type\ArrayType;
-use AliAslani\Scramble\Support\Type\FunctionType;
-use AliAslani\Scramble\Support\Type\Generic;
-use AliAslani\Scramble\Support\Type\GenericClassStringType;
-use AliAslani\Scramble\Support\Type\IntegerType;
-use AliAslani\Scramble\Support\Type\MixedType;
-use AliAslani\Scramble\Support\Type\TemplateType;
-use AliAslani\Scramble\Support\Type\UnknownType;
+use AliAslani\Apilex\Infer\Definition\ClassPropertyDefinition;
+use AliAslani\Apilex\Infer\Extensions\AfterClassDefinitionCreatedExtension;
+use AliAslani\Apilex\Infer\Extensions\Event\ClassDefinitionCreatedEvent;
+use AliAslani\Apilex\Infer\Scope\Index;
+use AliAslani\Apilex\Support\Type\ArrayType;
+use AliAslani\Apilex\Support\Type\FunctionType;
+use AliAslani\Apilex\Support\Type\Generic;
+use AliAslani\Apilex\Support\Type\GenericClassStringType;
+use AliAslani\Apilex\Support\Type\IntegerType;
+use AliAslani\Apilex\Support\Type\MixedType;
+use AliAslani\Apilex\Support\Type\TemplateType;
+use AliAslani\Apilex\Support\Type\UnknownType;
 use Illuminate\Http\Resources\Json\ResourceCollection;
 use Illuminate\Support\Collection;
 

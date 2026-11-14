@@ -1,13 +1,13 @@
 <?php
 
-namespace AliAslani\Scramble\Support\RuleTransforming;
+namespace AliAslani\Apilex\Support\RuleTransforming;
 
-use AliAslani\Scramble\Configuration\RuleTransformers;
-use AliAslani\Scramble\Contracts\RuleTransformer;
-use AliAslani\Scramble\Support\Generator\Types\Type as OpenApiType;
-use AliAslani\Scramble\Support\Generator\Types\UnknownType;
-use AliAslani\Scramble\Support\Generator\TypeTransformer;
-use AliAslani\Scramble\Support\OperationExtensions\RulesExtractor\RulesMapper;
+use AliAslani\Apilex\Configuration\RuleTransformers;
+use AliAslani\Apilex\Contracts\RuleTransformer;
+use AliAslani\Apilex\Support\Generator\Types\Type as OpenApiType;
+use AliAslani\Apilex\Support\Generator\Types\UnknownType;
+use AliAslani\Apilex\Support\Generator\TypeTransformer;
+use AliAslani\Apilex\Support\OperationExtensions\RulesExtractor\RulesMapper;
 use Illuminate\Support\Arr;
 use Illuminate\Support\Collection;
 use Illuminate\Support\Str;

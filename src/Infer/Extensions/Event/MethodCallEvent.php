@@ -1,11 +1,11 @@
 <?php
 
-namespace AliAslani\Scramble\Infer\Extensions\Event;
+namespace AliAslani\Apilex\Infer\Extensions\Event;
 
-use AliAslani\Scramble\Infer\Contracts\ArgumentTypeBag;
-use AliAslani\Scramble\Infer\Extensions\Event\Concerns\ArgumentTypesAware;
-use AliAslani\Scramble\Infer\Scope\Scope;
-use AliAslani\Scramble\Support\Type\ObjectType;
+use AliAslani\Apilex\Infer\Contracts\ArgumentTypeBag;
+use AliAslani\Apilex\Infer\Extensions\Event\Concerns\ArgumentTypesAware;
+use AliAslani\Apilex\Infer\Scope\Scope;
+use AliAslani\Apilex\Support\Type\ObjectType;
 
 class MethodCallEvent
 {

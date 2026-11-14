@@ -1,13 +1,13 @@
 <?php
 
-namespace AliAslani\Scramble\Infer\Definition;
+namespace AliAslani\Apilex\Infer\Definition;
 
-use AliAslani\Scramble\Infer\Flow\Nodes;
-use AliAslani\Scramble\Infer\FlowBuilder;
-use AliAslani\Scramble\Infer\Scope\Scope;
-use AliAslani\Scramble\Support\Type\TemplateType;
-use AliAslani\Scramble\Support\Type\Type;
-use AliAslani\Scramble\Support\Type\UnknownType;
+use AliAslani\Apilex\Infer\Flow\Nodes;
+use AliAslani\Apilex\Infer\FlowBuilder;
+use AliAslani\Apilex\Infer\Scope\Scope;
+use AliAslani\Apilex\Support\Type\TemplateType;
+use AliAslani\Apilex\Support\Type\Type;
+use AliAslani\Apilex\Support\Type\UnknownType;
 use PhpParser\Node\FunctionLike;
 use PhpParser\NodeTraverser;
 
@@ -44,7 +44,7 @@ class FunctionLikeAstDefinition extends FunctionLikeDefinition
     {
         if (! $this->astNode) {
             /**
-             * @see \AliAslani\Scramble\Infer\DefinitionBuilders\FunctionLikeAstDefinitionBuilder
+             * @see \AliAslani\Apilex\Infer\DefinitionBuilders\FunctionLikeAstDefinitionBuilder
              */
             throw new \LogicException('AST node must be set before accessing it on FunctionLikeAstDefinition');
         }
@@ -63,7 +63,7 @@ class FunctionLikeAstDefinition extends FunctionLikeDefinition
     {
         if (! $this->scope) {
             /**
-             * @see \AliAslani\Scramble\Infer\DefinitionBuilders\FunctionLikeAstDefinitionBuilder
+             * @see \AliAslani\Apilex\Infer\DefinitionBuilders\FunctionLikeAstDefinitionBuilder
              */
             throw new \LogicException('Scope must be set before accessing it on FunctionLikeAstDefinition');
         }
@@ -98,7 +98,7 @@ class FunctionLikeAstDefinition extends FunctionLikeDefinition
     {
         $inferredReturnType = $this->type->getReturnType();
 
-        if ($inferredReturnType->getAttribute('fromScrambleReturn') === true) {
+        if ($inferredReturnType->getAttribute('fromApilexReturn') === true) {
             return $inferredReturnType;
         }
 

@@ -1,12 +1,12 @@
 <?php
 
-namespace AliAslani\Scramble\Infer;
+namespace AliAslani\Apilex\Infer;
 
-use AliAslani\Scramble\Infer\Contracts\ArgumentTypeBag;
-use AliAslani\Scramble\Infer\Scope\Scope;
-use AliAslani\Scramble\Infer\Services\ReferenceTypeResolver;
-use AliAslani\Scramble\Support\Type\Type;
-use AliAslani\Scramble\Support\Type\UnknownType;
+use AliAslani\Apilex\Infer\Contracts\ArgumentTypeBag;
+use AliAslani\Apilex\Infer\Scope\Scope;
+use AliAslani\Apilex\Infer\Services\ReferenceTypeResolver;
+use AliAslani\Apilex\Support\Type\Type;
+use AliAslani\Apilex\Support\Type\UnknownType;
 
 class AutoResolvingArgumentTypeBag implements ArgumentTypeBag
 {

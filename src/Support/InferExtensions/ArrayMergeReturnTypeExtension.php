@@ -1,11 +1,11 @@
 <?php
 
-namespace AliAslani\Scramble\Support\InferExtensions;
+namespace AliAslani\Apilex\Support\InferExtensions;
 
-use AliAslani\Scramble\Infer\Extensions\Event\FunctionCallEvent;
-use AliAslani\Scramble\Infer\Extensions\FunctionReturnTypeExtension;
-use AliAslani\Scramble\Support\Type\KeyedArrayType;
-use AliAslani\Scramble\Support\Type\Type;
+use AliAslani\Apilex\Infer\Extensions\Event\FunctionCallEvent;
+use AliAslani\Apilex\Infer\Extensions\FunctionReturnTypeExtension;
+use AliAslani\Apilex\Support\Type\KeyedArrayType;
+use AliAslani\Apilex\Support\Type\Type;
 use Illuminate\Support\Collection;
 
 class ArrayMergeReturnTypeExtension implements FunctionReturnTypeExtension

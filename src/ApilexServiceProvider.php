@@ -1,90 +1,90 @@
 <?php
 
-namespace AliAslani\Scramble;
+namespace AliAslani\Apilex;
 
-use AliAslani\Scramble\Configuration\GeneratorConfigCollection;
-use AliAslani\Scramble\Configuration\OperationTransformers;
-use AliAslani\Scramble\Console\Commands\AnalyzeDocumentation;
-use AliAslani\Scramble\Console\Commands\CacheDocumentation;
-use AliAslani\Scramble\Console\Commands\ClearDocumentationCache;
-use AliAslani\Scramble\Console\Commands\ExportDocumentation;
-use AliAslani\Scramble\DocumentTransformers\AddDocumentTags;
-use AliAslani\Scramble\DocumentTransformers\CleanupUnusedResponseReferencesTransformer;
-use AliAslani\Scramble\Extensions\ExceptionToResponseExtension;
-use AliAslani\Scramble\Extensions\OperationExtension;
-use AliAslani\Scramble\Extensions\TypeToSchemaExtension;
-use AliAslani\Scramble\Http\Controllers\LoginController;
-use AliAslani\Scramble\Http\Middleware\RestrictedDocsAccess;
-use AliAslani\Scramble\Infer\Definition\FunctionLikeDefinition;
-use AliAslani\Scramble\Infer\Extensions\ExtensionsBroker;
-use AliAslani\Scramble\Infer\Extensions\IndexBuildingBroker;
-use AliAslani\Scramble\Infer\Extensions\InferExtension;
-use AliAslani\Scramble\Infer\Scope\Index;
-use AliAslani\Scramble\Infer\Scope\LazyShallowReflectionIndex;
-use AliAslani\Scramble\Infer\Services\FileParser;
-use AliAslani\Scramble\Support\ExceptionToResponseExtensions\AuthenticationExceptionToResponseExtension;
-use AliAslani\Scramble\Support\ExceptionToResponseExtensions\AuthorizationExceptionToResponseExtension;
-use AliAslani\Scramble\Support\ExceptionToResponseExtensions\HttpExceptionToResponseExtension;
-use AliAslani\Scramble\Support\ExceptionToResponseExtensions\NotFoundExceptionToResponseExtension;
-use AliAslani\Scramble\Support\ExceptionToResponseExtensions\ValidationExceptionToResponseExtension;
-use AliAslani\Scramble\Support\Generator\TypeTransformer;
-use AliAslani\Scramble\Support\IndexBuilders\IndexBuilder;
-use AliAslani\Scramble\Support\IndexBuilders\PaginatorsCandidatesBuilder;
-use AliAslani\Scramble\Support\InferExtensions\AbortHelpersExceptionInfer;
-use AliAslani\Scramble\Support\InferExtensions\AfterAnonymousResourceCollectionDefinitionCreatedExtension;
-use AliAslani\Scramble\Support\InferExtensions\AfterCursorPaginatorDefinitionCreatedExtension;
-use AliAslani\Scramble\Support\InferExtensions\AfterEloquentCollectionDefinitionCreatedExtension;
-use AliAslani\Scramble\Support\InferExtensions\AfterJsonApiResourceDefinitionCreatedExtension;
-use AliAslani\Scramble\Support\InferExtensions\AfterJsonResourceDefinitionCreatedExtension;
-use AliAslani\Scramble\Support\InferExtensions\AfterLengthAwarePaginatorDefinitionCreatedExtension;
-use AliAslani\Scramble\Support\InferExtensions\AfterPaginatorDefinitionCreatedExtension;
-use AliAslani\Scramble\Support\InferExtensions\AfterResourceCollectionDefinitionCreatedExtension;
-use AliAslani\Scramble\Support\InferExtensions\AfterResponseDefinitionCreatedExtension;
-use AliAslani\Scramble\Support\InferExtensions\ArrayMergeReturnTypeExtension;
-use AliAslani\Scramble\Support\InferExtensions\ArrStaticMethodReturnTypeExtension;
-use AliAslani\Scramble\Support\InferExtensions\EloquentBuilderExtension;
-use AliAslani\Scramble\Support\InferExtensions\FacadeStaticMethodReturnTypeExtension;
-use AliAslani\Scramble\Support\InferExtensions\JsonApiResourceCollectionMethodReturnTypeExtension;
-use AliAslani\Scramble\Support\InferExtensions\JsonApiResourceMethodReturnTypeExtension;
-use AliAslani\Scramble\Support\InferExtensions\JsonResourceExtension;
-use AliAslani\Scramble\Support\InferExtensions\JsonResponseMethodReturnTypeExtension;
-use AliAslani\Scramble\Support\InferExtensions\ModelExtension;
-use AliAslani\Scramble\Support\InferExtensions\PaginateMethodsReturnTypeExtension;
-use AliAslani\Scramble\Support\InferExtensions\PossibleExceptionInfer;
-use AliAslani\Scramble\Support\InferExtensions\RequestExtension;
-use AliAslani\Scramble\Support\InferExtensions\ResourceCollectionTypeInfer;
-use AliAslani\Scramble\Support\InferExtensions\ResourceResponseMethodReturnTypeExtension;
-use AliAslani\Scramble\Support\InferExtensions\ResponseFactoryTypeInfer;
-use AliAslani\Scramble\Support\InferExtensions\ShallowFunctionDefinition;
-use AliAslani\Scramble\Support\InferExtensions\TransformsToResourceCollectionExtension;
-use AliAslani\Scramble\Support\InferExtensions\TranslationReturnTypeExtension;
-use AliAslani\Scramble\Support\InferExtensions\TypeTraceInfer;
-use AliAslani\Scramble\Support\InferExtensions\ValidatorTypeInfer;
-use AliAslani\Scramble\Support\Type\FunctionType;
-use AliAslani\Scramble\Support\Type\TemplateType;
-use AliAslani\Scramble\Support\Type\VoidType;
-use AliAslani\Scramble\Support\TypeToSchemaExtensions\ArrayableToSchema;
-use AliAslani\Scramble\Support\TypeToSchemaExtensions\BinaryFileResponseToSchema;
-use AliAslani\Scramble\Support\TypeToSchemaExtensions\CarbonInterfaceToSchema;
-use AliAslani\Scramble\Support\TypeToSchemaExtensions\CollectionToSchema;
-use AliAslani\Scramble\Support\TypeToSchemaExtensions\CursorPaginatorTypeToSchema;
-use AliAslani\Scramble\Support\TypeToSchemaExtensions\EloquentCollectionToSchema;
-use AliAslani\Scramble\Support\TypeToSchemaExtensions\EnumToSchema;
-use AliAslani\Scramble\Support\TypeToSchemaExtensions\JsonApiAnonymousCollectionTypeToSchema;
-use AliAslani\Scramble\Support\TypeToSchemaExtensions\JsonApiPaginatedResourceResponseToSchemaExtension;
-use AliAslani\Scramble\Support\TypeToSchemaExtensions\JsonApiResourceResponseToSchemaExtension;
-use AliAslani\Scramble\Support\TypeToSchemaExtensions\JsonApiResourceTypeToSchema;
-use AliAslani\Scramble\Support\TypeToSchemaExtensions\JsonResourceTypeToSchema;
-use AliAslani\Scramble\Support\TypeToSchemaExtensions\LengthAwarePaginatorTypeToSchema;
-use AliAslani\Scramble\Support\TypeToSchemaExtensions\PaginatedResourceResponseTypeToSchema;
-use AliAslani\Scramble\Support\TypeToSchemaExtensions\PaginatorTypeToSchema;
-use AliAslani\Scramble\Support\TypeToSchemaExtensions\PlainObjectToSchema;
-use AliAslani\Scramble\Support\TypeToSchemaExtensions\ResourceCollectionTypeToSchema;
-use AliAslani\Scramble\Support\TypeToSchemaExtensions\ResourceResponseTypeToSchema;
-use AliAslani\Scramble\Support\TypeToSchemaExtensions\ResponsableTypeToSchema;
-use AliAslani\Scramble\Support\TypeToSchemaExtensions\ResponseTypeToSchema;
-use AliAslani\Scramble\Support\TypeToSchemaExtensions\StreamedResponseToSchema;
-use AliAslani\Scramble\Support\TypeToSchemaExtensions\VoidTypeToSchema;
+use AliAslani\Apilex\Configuration\GeneratorConfigCollection;
+use AliAslani\Apilex\Configuration\OperationTransformers;
+use AliAslani\Apilex\Console\Commands\AnalyzeDocumentation;
+use AliAslani\Apilex\Console\Commands\CacheDocumentation;
+use AliAslani\Apilex\Console\Commands\ClearDocumentationCache;
+use AliAslani\Apilex\Console\Commands\ExportDocumentation;
+use AliAslani\Apilex\DocumentTransformers\AddDocumentTags;
+use AliAslani\Apilex\DocumentTransformers\CleanupUnusedResponseReferencesTransformer;
+use AliAslani\Apilex\Extensions\ExceptionToResponseExtension;
+use AliAslani\Apilex\Extensions\OperationExtension;
+use AliAslani\Apilex\Extensions\TypeToSchemaExtension;
+use AliAslani\Apilex\Http\Controllers\LoginController;
+use AliAslani\Apilex\Http\Middleware\RestrictedDocsAccess;
+use AliAslani\Apilex\Infer\Definition\FunctionLikeDefinition;
+use AliAslani\Apilex\Infer\Extensions\ExtensionsBroker;
+use AliAslani\Apilex\Infer\Extensions\IndexBuildingBroker;
+use AliAslani\Apilex\Infer\Extensions\InferExtension;
+use AliAslani\Apilex\Infer\Scope\Index;
+use AliAslani\Apilex\Infer\Scope\LazyShallowReflectionIndex;
+use AliAslani\Apilex\Infer\Services\FileParser;
+use AliAslani\Apilex\Support\ExceptionToResponseExtensions\AuthenticationExceptionToResponseExtension;
+use AliAslani\Apilex\Support\ExceptionToResponseExtensions\AuthorizationExceptionToResponseExtension;
+use AliAslani\Apilex\Support\ExceptionToResponseExtensions\HttpExceptionToResponseExtension;
+use AliAslani\Apilex\Support\ExceptionToResponseExtensions\NotFoundExceptionToResponseExtension;
+use AliAslani\Apilex\Support\ExceptionToResponseExtensions\ValidationExceptionToResponseExtension;
+use AliAslani\Apilex\Support\Generator\TypeTransformer;
+use AliAslani\Apilex\Support\IndexBuilders\IndexBuilder;
+use AliAslani\Apilex\Support\IndexBuilders\PaginatorsCandidatesBuilder;
+use AliAslani\Apilex\Support\InferExtensions\AbortHelpersExceptionInfer;
+use AliAslani\Apilex\Support\InferExtensions\AfterAnonymousResourceCollectionDefinitionCreatedExtension;
+use AliAslani\Apilex\Support\InferExtensions\AfterCursorPaginatorDefinitionCreatedExtension;
+use AliAslani\Apilex\Support\InferExtensions\AfterEloquentCollectionDefinitionCreatedExtension;
+use AliAslani\Apilex\Support\InferExtensions\AfterJsonApiResourceDefinitionCreatedExtension;
+use AliAslani\Apilex\Support\InferExtensions\AfterJsonResourceDefinitionCreatedExtension;
+use AliAslani\Apilex\Support\InferExtensions\AfterLengthAwarePaginatorDefinitionCreatedExtension;
+use AliAslani\Apilex\Support\InferExtensions\AfterPaginatorDefinitionCreatedExtension;
+use AliAslani\Apilex\Support\InferExtensions\AfterResourceCollectionDefinitionCreatedExtension;
+use AliAslani\Apilex\Support\InferExtensions\AfterResponseDefinitionCreatedExtension;
+use AliAslani\Apilex\Support\InferExtensions\ArrayMergeReturnTypeExtension;
+use AliAslani\Apilex\Support\InferExtensions\ArrStaticMethodReturnTypeExtension;
+use AliAslani\Apilex\Support\InferExtensions\EloquentBuilderExtension;
+use AliAslani\Apilex\Support\InferExtensions\FacadeStaticMethodReturnTypeExtension;
+use AliAslani\Apilex\Support\InferExtensions\JsonApiResourceCollectionMethodReturnTypeExtension;
+use AliAslani\Apilex\Support\InferExtensions\JsonApiResourceMethodReturnTypeExtension;
+use AliAslani\Apilex\Support\InferExtensions\JsonResourceExtension;
+use AliAslani\Apilex\Support\InferExtensions\JsonResponseMethodReturnTypeExtension;
+use AliAslani\Apilex\Support\InferExtensions\ModelExtension;
+use AliAslani\Apilex\Support\InferExtensions\PaginateMethodsReturnTypeExtension;
+use AliAslani\Apilex\Support\InferExtensions\PossibleExceptionInfer;
+use AliAslani\Apilex\Support\InferExtensions\RequestExtension;
+use AliAslani\Apilex\Support\InferExtensions\ResourceCollectionTypeInfer;
+use AliAslani\Apilex\Support\InferExtensions\ResourceResponseMethodReturnTypeExtension;
+use AliAslani\Apilex\Support\InferExtensions\ResponseFactoryTypeInfer;
+use AliAslani\Apilex\Support\InferExtensions\ShallowFunctionDefinition;
+use AliAslani\Apilex\Support\InferExtensions\TransformsToResourceCollectionExtension;
+use AliAslani\Apilex\Support\InferExtensions\TranslationReturnTypeExtension;
+use AliAslani\Apilex\Support\InferExtensions\TypeTraceInfer;
+use AliAslani\Apilex\Support\InferExtensions\ValidatorTypeInfer;
+use AliAslani\Apilex\Support\Type\FunctionType;
+use AliAslani\Apilex\Support\Type\TemplateType;
+use AliAslani\Apilex\Support\Type\VoidType;
+use AliAslani\Apilex\Support\TypeToSchemaExtensions\ArrayableToSchema;
+use AliAslani\Apilex\Support\TypeToSchemaExtensions\BinaryFileResponseToSchema;
+use AliAslani\Apilex\Support\TypeToSchemaExtensions\CarbonInterfaceToSchema;
+use AliAslani\Apilex\Support\TypeToSchemaExtensions\CollectionToSchema;
+use AliAslani\Apilex\Support\TypeToSchemaExtensions\CursorPaginatorTypeToSchema;
+use AliAslani\Apilex\Support\TypeToSchemaExtensions\EloquentCollectionToSchema;
+use AliAslani\Apilex\Support\TypeToSchemaExtensions\EnumToSchema;
+use AliAslani\Apilex\Support\TypeToSchemaExtensions\JsonApiAnonymousCollectionTypeToSchema;
+use AliAslani\Apilex\Support\TypeToSchemaExtensions\JsonApiPaginatedResourceResponseToSchemaExtension;
+use AliAslani\Apilex\Support\TypeToSchemaExtensions\JsonApiResourceResponseToSchemaExtension;
+use AliAslani\Apilex\Support\TypeToSchemaExtensions\JsonApiResourceTypeToSchema;
+use AliAslani\Apilex\Support\TypeToSchemaExtensions\JsonResourceTypeToSchema;
+use AliAslani\Apilex\Support\TypeToSchemaExtensions\LengthAwarePaginatorTypeToSchema;
+use AliAslani\Apilex\Support\TypeToSchemaExtensions\PaginatedResourceResponseTypeToSchema;
+use AliAslani\Apilex\Support\TypeToSchemaExtensions\PaginatorTypeToSchema;
+use AliAslani\Apilex\Support\TypeToSchemaExtensions\PlainObjectToSchema;
+use AliAslani\Apilex\Support\TypeToSchemaExtensions\ResourceCollectionTypeToSchema;
+use AliAslani\Apilex\Support\TypeToSchemaExtensions\ResourceResponseTypeToSchema;
+use AliAslani\Apilex\Support\TypeToSchemaExtensions\ResponsableTypeToSchema;
+use AliAslani\Apilex\Support\TypeToSchemaExtensions\ResponseTypeToSchema;
+use AliAslani\Apilex\Support\TypeToSchemaExtensions\StreamedResponseToSchema;
+use AliAslani\Apilex\Support\TypeToSchemaExtensions\VoidTypeToSchema;
 use Illuminate\Contracts\Foundation\Application;
 use Illuminate\Routing\Router;
 use PhpParser\ParserFactory;
@@ -92,7 +92,7 @@ use PhpParser\PrettyPrinter;
 use Spatie\LaravelPackageTools\Package;
 use Spatie\LaravelPackageTools\PackageServiceProvider;
 
-class ScrambleServiceProvider extends PackageServiceProvider
+class ApilexServiceProvider extends PackageServiceProvider
 {
     public $singletons = [
         PrettyPrinter::class => PrettyPrinter\Standard::class,
@@ -158,7 +158,7 @@ class ScrambleServiceProvider extends PackageServiceProvider
         $this->app->when(ExtensionsBroker::class)
             ->needs('$extensions')
             ->give(function ($app) {
-                $extensions = array_merge(config('api-docs.extensions', []), Scramble::$extensions);
+                $extensions = array_merge(config('api-docs.extensions', []), Apilex::$extensions);
 
                 $inferExtensionsClasses = array_values(array_filter(
                     $extensions,
@@ -214,7 +214,7 @@ class ScrambleServiceProvider extends PackageServiceProvider
         $this->app->when(IndexBuildingBroker::class)
             ->needs('$indexBuilders')
             ->give(function () {
-                $extensions = array_merge(config('api-docs.extensions', []), Scramble::$extensions);
+                $extensions = array_merge(config('api-docs.extensions', []), Apilex::$extensions);
 
                 $indexBuilders = array_values(array_filter(
                     $extensions,
@@ -227,7 +227,7 @@ class ScrambleServiceProvider extends PackageServiceProvider
             });
 
         $this->app->bind(TypeTransformer::class, function (Application $application, array $parameters) {
-            $extensions = array_merge(config('api-docs.extensions', []), Scramble::$extensions);
+            $extensions = array_merge(config('api-docs.extensions', []), Apilex::$extensions);
 
             $typesToSchemaExtensions = array_values(array_filter(
                 $extensions,
@@ -279,10 +279,10 @@ class ScrambleServiceProvider extends PackageServiceProvider
 
     public function bootingPackage()
     {
-        Scramble::configure()
+        Apilex::configure()
             ->useConfig(config('api-docs'))
             ->withOperationTransformers(function (OperationTransformers $transformers) {
-                $extensions = array_merge(config('api-docs.extensions', []), Scramble::$extensions);
+                $extensions = array_merge(config('api-docs.extensions', []), Apilex::$extensions);
 
                 $operationExtensions = array_values(array_filter(
                     $extensions,
@@ -296,8 +296,8 @@ class ScrambleServiceProvider extends PackageServiceProvider
                 CleanupUnusedResponseReferencesTransformer::class,
             ]);
 
-        if (Scramble::$defaultRoutesIgnored) {
-            Scramble::configure()->expose(false);
+        if (Apilex::$defaultRoutesIgnored) {
+            Apilex::configure()->expose(false);
         }
 
         $this->app->booted(function () {
@@ -310,26 +310,30 @@ class ScrambleServiceProvider extends PackageServiceProvider
         /** @var Router $router */
         $router = $this->app->get(Router::class);
 
+        if (! Apilex::$defaultRoutesIgnored && ! $this->app->routesAreCached()) {
+            $this->loadRoutesFrom(__DIR__.'/../routes/web.php');
+        }
+
         $router->get('docs/login', [LoginController::class, 'showLoginForm'])
             ->middleware(['web'])
             ->name('api-docs.login');
 
         $router->post('docs/login', [LoginController::class, 'login'])
-            ->middleware(['web'])
+            ->middleware(['web', 'throttle:'.config()->integer('api-docs.auth.max_attempts', 5).',1'])
             ->name('api-docs.login.submit');
 
         $router->post('docs/logout', [LoginController::class, 'logout'])
             ->middleware(['web'])
             ->name('api-docs.logout');
 
-        foreach (Scramble::getConfigurationsInstance()->all() as $api => $generatorConfig) {
+        foreach (Apilex::getConfigurationsInstance()->all() as $api => $generatorConfig) {
             if ($generatorConfig->uiRoute) {
                 $cb = is_callable($generatorConfig->uiRoute)
                     ? $generatorConfig->uiRoute
                     : fn ($router, $action) => $router->get($generatorConfig->uiRoute, $action);
 
                 $cb($router, function (CacheableGenerator $generator) use ($api) {
-                    $config = Scramble::getGeneratorConfig($api);
+                    $config = Apilex::getGeneratorConfig($api);
 
                     return view($config->renderer()->view, [
                         'spec' => $generator($config),
@@ -344,7 +348,7 @@ class ScrambleServiceProvider extends PackageServiceProvider
                     : fn ($router, $action) => $router->get($generatorConfig->documentRoute, $action);
 
                 $cb($router, function (CacheableGenerator $generator) use ($api) {
-                    $config = Scramble::getGeneratorConfig($api);
+                    $config = Apilex::getGeneratorConfig($api);
 
                     return response()->json($generator($config), options: JSON_PRETTY_PRINT);
                 })->middleware($generatorConfig->get('middleware', [RestrictedDocsAccess::class]));

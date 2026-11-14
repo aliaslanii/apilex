@@ -1,18 +1,18 @@
 <?php
 
-namespace AliAslani\Scramble\Support\OperationExtensions\RulesExtractor;
+namespace AliAslani\Apilex\Support\OperationExtensions\RulesExtractor;
 
-use AliAslani\Scramble\Support\Generator\Combined\AnyOf;
-use AliAslani\Scramble\Support\Generator\Types\ArrayType;
-use AliAslani\Scramble\Support\Generator\Types\BooleanType;
-use AliAslani\Scramble\Support\Generator\Types\IntegerType;
-use AliAslani\Scramble\Support\Generator\Types\NumberType;
-use AliAslani\Scramble\Support\Generator\Types\StringType;
-use AliAslani\Scramble\Support\Generator\Types\Type;
-use AliAslani\Scramble\Support\Generator\Types\UnknownType;
-use AliAslani\Scramble\Support\Generator\TypeTransformer;
-use AliAslani\Scramble\Support\RuleTransforming\RuleSetToSchemaTransformer;
-use AliAslani\Scramble\Support\RuleTransforming\RuleTransformerContext;
+use AliAslani\Apilex\Support\Generator\Combined\AnyOf;
+use AliAslani\Apilex\Support\Generator\Types\ArrayType;
+use AliAslani\Apilex\Support\Generator\Types\BooleanType;
+use AliAslani\Apilex\Support\Generator\Types\IntegerType;
+use AliAslani\Apilex\Support\Generator\Types\NumberType;
+use AliAslani\Apilex\Support\Generator\Types\StringType;
+use AliAslani\Apilex\Support\Generator\Types\Type;
+use AliAslani\Apilex\Support\Generator\Types\UnknownType;
+use AliAslani\Apilex\Support\Generator\TypeTransformer;
+use AliAslani\Apilex\Support\RuleTransforming\RuleSetToSchemaTransformer;
+use AliAslani\Apilex\Support\RuleTransforming\RuleTransformerContext;
 use Illuminate\Validation\ConditionalRules;
 
 class RulesMapper
@@ -60,7 +60,7 @@ class RulesMapper
     public function array(Type $_, $params)
     {
         if (count($params)) {
-            $object = (new \AliAslani\Scramble\Support\Generator\Types\ObjectType)
+            $object = (new \AliAslani\Apilex\Support\Generator\Types\ObjectType)
                 ->setRequired($params);
 
             foreach ($params as $param) {

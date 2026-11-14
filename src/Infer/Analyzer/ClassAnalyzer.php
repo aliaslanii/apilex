@@ -1,20 +1,20 @@
 <?php
 
-namespace AliAslani\Scramble\Infer\Analyzer;
+namespace AliAslani\Apilex\Infer\Analyzer;
 
-use AliAslani\Scramble\Infer\Context;
-use AliAslani\Scramble\Infer\Definition\AttributeDefinition;
-use AliAslani\Scramble\Infer\Definition\ClassDefinition;
-use AliAslani\Scramble\Infer\Definition\ClassPropertyDefinition;
-use AliAslani\Scramble\Infer\Definition\PendingDocComment;
-use AliAslani\Scramble\Infer\Definition\PropertyVisibility;
-use AliAslani\Scramble\Infer\DefinitionBuilders\BuildsPropertyType;
-use AliAslani\Scramble\Infer\DefinitionBuilders\ReflectionPropertyPhpDocTypeExtractor;
-use AliAslani\Scramble\Infer\Extensions\Event\ClassDefinitionCreatedEvent;
-use AliAslani\Scramble\Infer\Scope\Index;
-use AliAslani\Scramble\Support\Type\TemplateType;
-use AliAslani\Scramble\Support\Type\TypeHelper;
-use AliAslani\Scramble\Support\Type\UnknownType;
+use AliAslani\Apilex\Infer\Context;
+use AliAslani\Apilex\Infer\Definition\AttributeDefinition;
+use AliAslani\Apilex\Infer\Definition\ClassDefinition;
+use AliAslani\Apilex\Infer\Definition\ClassPropertyDefinition;
+use AliAslani\Apilex\Infer\Definition\PendingDocComment;
+use AliAslani\Apilex\Infer\Definition\PropertyVisibility;
+use AliAslani\Apilex\Infer\DefinitionBuilders\BuildsPropertyType;
+use AliAslani\Apilex\Infer\DefinitionBuilders\ReflectionPropertyPhpDocTypeExtractor;
+use AliAslani\Apilex\Infer\Extensions\Event\ClassDefinitionCreatedEvent;
+use AliAslani\Apilex\Infer\Scope\Index;
+use AliAslani\Apilex\Support\Type\TemplateType;
+use AliAslani\Apilex\Support\Type\TypeHelper;
+use AliAslani\Apilex\Support\Type\UnknownType;
 use Illuminate\Support\Str;
 use ReflectionClass;
 

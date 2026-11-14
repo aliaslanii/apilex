@@ -1,9 +1,9 @@
 <?php
 
-namespace AliAslani\Scramble;
+namespace AliAslani\Apilex;
 
-use AliAslani\Scramble\Exceptions\InvalidSchema;
-use AliAslani\Scramble\Support\Generator\Types\Type as OpenApiType;
+use AliAslani\Apilex\Exceptions\InvalidSchema;
+use AliAslani\Apilex\Support\Generator\Types\Type as OpenApiType;
 use Illuminate\Support\Str;
 
 class SchemaValidator

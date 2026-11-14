@@ -1,12 +1,12 @@
 <?php
 
-namespace AliAslani\Scramble\DocumentTransformers;
+namespace AliAslani\Apilex\DocumentTransformers;
 
-use AliAslani\Scramble\Attributes\Group;
-use AliAslani\Scramble\Contracts\DocumentTransformer;
-use AliAslani\Scramble\OpenApiContext;
-use AliAslani\Scramble\Support\Generator\OpenApi;
-use AliAslani\Scramble\Support\Generator\Tag;
+use AliAslani\Apilex\Attributes\Group;
+use AliAslani\Apilex\Contracts\DocumentTransformer;
+use AliAslani\Apilex\OpenApiContext;
+use AliAslani\Apilex\Support\Generator\OpenApi;
+use AliAslani\Apilex\Support\Generator\Tag;
 use Illuminate\Support\Collection;
 use ReflectionAttribute;
 

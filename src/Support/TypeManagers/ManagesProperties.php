@@ -1,9 +1,9 @@
 <?php
 
-namespace AliAslani\Scramble\Support\TypeManagers;
+namespace AliAslani\Apilex\Support\TypeManagers;
 
-use AliAslani\Scramble\Support\Type\Generic;
-use AliAslani\Scramble\Support\Type\Type;
+use AliAslani\Apilex\Support\Type\Generic;
+use AliAslani\Apilex\Support\Type\Type;
 
 trait ManagesProperties
 {

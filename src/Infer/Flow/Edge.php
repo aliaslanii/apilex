@@ -1,10 +1,10 @@
 <?php
 
-namespace AliAslani\Scramble\Infer\Flow;
+namespace AliAslani\Apilex\Infer\Flow;
 
-use AliAslani\Scramble\Support\Type\ArrayItemType_;
-use AliAslani\Scramble\Support\Type\KeyedArrayType;
-use AliAslani\Scramble\Support\Type\Type;
+use AliAslani\Apilex\Support\Type\ArrayItemType_;
+use AliAslani\Apilex\Support\Type\KeyedArrayType;
+use AliAslani\Apilex\Support\Type\Type;
 use Illuminate\Support\Str;
 use PhpParser\Node\Expr;
 use PhpParser\Node\Expr\BinaryOp\Identical;

@@ -1,16 +1,16 @@
 <?php
 
-namespace AliAslani\Scramble\Support\OperationExtensions;
+namespace AliAslani\Apilex\Support\OperationExtensions;
 
-use AliAslani\Scramble\Extensions\OperationExtension;
-use AliAslani\Scramble\Support\Generator\Operation;
-use AliAslani\Scramble\Support\Generator\Parameter;
-use AliAslani\Scramble\Support\RouteInfo;
-use AliAslani\Scramble\Support\Type\FunctionType;
-use AliAslani\Scramble\Support\Type\Literal\LiteralBooleanType;
-use AliAslani\Scramble\Support\Type\ObjectType;
-use AliAslani\Scramble\Support\Type\TemplateType;
-use AliAslani\Scramble\Support\Type\Type;
+use AliAslani\Apilex\Extensions\OperationExtension;
+use AliAslani\Apilex\Support\Generator\Operation;
+use AliAslani\Apilex\Support\Generator\Parameter;
+use AliAslani\Apilex\Support\RouteInfo;
+use AliAslani\Apilex\Support\Type\FunctionType;
+use AliAslani\Apilex\Support\Type\Literal\LiteralBooleanType;
+use AliAslani\Apilex\Support\Type\ObjectType;
+use AliAslani\Apilex\Support\Type\TemplateType;
+use AliAslani\Apilex\Support\Type\Type;
 use Illuminate\Auth\Access\AuthorizationException;
 use Illuminate\Auth\AuthenticationException;
 use Illuminate\Auth\Middleware\Authorize;

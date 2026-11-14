@@ -1,8 +1,8 @@
 <?php
 
-namespace AliAslani\Scramble\Support\Type\Contracts;
+namespace AliAslani\Apilex\Support\Type\Contracts;
 
-use AliAslani\Scramble\Support\Type\Type;
+use AliAslani\Apilex\Support\Type\Type;
 
 /**
  * This is the type which resolution is posponed until the internal template type is known.

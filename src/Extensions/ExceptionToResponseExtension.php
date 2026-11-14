@@ -1,11 +1,11 @@
 <?php
 
-namespace AliAslani\Scramble\Extensions;
+namespace AliAslani\Apilex\Extensions;
 
-use AliAslani\Scramble\Infer;
-use AliAslani\Scramble\Support\Generator\Components;
-use AliAslani\Scramble\Support\Generator\TypeTransformer;
-use AliAslani\Scramble\Support\Type\Type;
+use AliAslani\Apilex\Infer;
+use AliAslani\Apilex\Support\Generator\Components;
+use AliAslani\Apilex\Support\Generator\TypeTransformer;
+use AliAslani\Apilex\Support\Type\Type;
 
 abstract class ExceptionToResponseExtension
 {

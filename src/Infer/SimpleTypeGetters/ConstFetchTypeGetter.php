@@ -1,11 +1,11 @@
 <?php
 
-namespace AliAslani\Scramble\Infer\SimpleTypeGetters;
+namespace AliAslani\Apilex\Infer\SimpleTypeGetters;
 
-use AliAslani\Scramble\Support\Type\Literal\LiteralBooleanType;
-use AliAslani\Scramble\Support\Type\NullType;
-use AliAslani\Scramble\Support\Type\Type;
-use AliAslani\Scramble\Support\Type\UnknownType;
+use AliAslani\Apilex\Support\Type\Literal\LiteralBooleanType;
+use AliAslani\Apilex\Support\Type\NullType;
+use AliAslani\Apilex\Support\Type\Type;
+use AliAslani\Apilex\Support\Type\UnknownType;
 use PhpParser\Node;
 
 class ConstFetchTypeGetter

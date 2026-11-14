@@ -1,6 +1,6 @@
 <?php
 
-namespace AliAslani\Scramble\Support\Type\Reference;
+namespace AliAslani\Apilex\Support\Type\Reference;
 
 class ConstFetchReferenceType extends AbstractReferenceType
 {

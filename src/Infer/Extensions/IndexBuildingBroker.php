@@ -1,9 +1,9 @@
 <?php
 
-namespace AliAslani\Scramble\Infer\Extensions;
+namespace AliAslani\Apilex\Infer\Extensions;
 
-use AliAslani\Scramble\Support\IndexBuilders\Bag;
-use AliAslani\Scramble\Support\IndexBuilders\IndexBuilder;
+use AliAslani\Apilex\Support\IndexBuilders\Bag;
+use AliAslani\Apilex\Support\IndexBuilders\IndexBuilder;
 
 class IndexBuildingBroker
 {

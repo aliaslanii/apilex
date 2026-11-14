@@ -1,9 +1,9 @@
 <?php
 
-namespace AliAslani\Scramble;
+namespace AliAslani\Apilex;
 
-use AliAslani\Scramble\Attributes\Group;
-use AliAslani\Scramble\Support\Generator\OpenApi;
+use AliAslani\Apilex\Attributes\Group;
+use AliAslani\Apilex\Support\Generator\OpenApi;
 use Illuminate\Support\Collection;
 use ReflectionAttribute;
 

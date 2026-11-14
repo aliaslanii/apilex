@@ -1,8 +1,8 @@
 <?php
 
-namespace AliAslani\Scramble\Infer\Scope;
+namespace AliAslani\Apilex\Infer\Scope;
 
-use AliAslani\Scramble\Infer\Services\FileNameResolver;
+use AliAslani\Apilex\Infer\Services\FileNameResolver;
 use PhpParser\ErrorHandler\Throwing;
 use PhpParser\NameContext;
 

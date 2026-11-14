@@ -1,8 +1,8 @@
 <?php
 
-namespace AliAslani\Scramble\Infer;
+namespace AliAslani\Apilex\Infer;
 
-use AliAslani\Scramble\Infer\Extensions\ExtensionsBroker;
+use AliAslani\Apilex\Infer\Extensions\ExtensionsBroker;
 
 class Context
 {

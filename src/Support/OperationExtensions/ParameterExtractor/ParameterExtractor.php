@@ -1,9 +1,9 @@
 <?php
 
-namespace AliAslani\Scramble\Support\OperationExtensions\ParameterExtractor;
+namespace AliAslani\Apilex\Support\OperationExtensions\ParameterExtractor;
 
-use AliAslani\Scramble\Support\OperationExtensions\RulesExtractor\ParametersExtractionResult;
-use AliAslani\Scramble\Support\RouteInfo;
+use AliAslani\Apilex\Support\OperationExtensions\RulesExtractor\ParametersExtractionResult;
+use AliAslani\Apilex\Support\RouteInfo;
 
 interface ParameterExtractor
 {

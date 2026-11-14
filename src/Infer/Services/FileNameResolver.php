@@ -1,6 +1,6 @@
 <?php
 
-namespace AliAslani\Scramble\Infer\Services;
+namespace AliAslani\Apilex\Infer\Services;
 
 use Illuminate\Support\Str;
 use PhpParser\NameContext;

@@ -1,9 +1,9 @@
 <?php
 
-namespace AliAslani\Scramble\Infer\Extensions;
+namespace AliAslani\Apilex\Infer\Extensions;
 
-use AliAslani\Scramble\Infer\Extensions\Event\MethodCallEvent;
-use AliAslani\Scramble\Support\Type\ObjectType;
+use AliAslani\Apilex\Infer\Extensions\Event\MethodCallEvent;
+use AliAslani\Apilex\Support\Type\ObjectType;
 
 interface MethodCallExceptionsExtension extends InferExtension
 {

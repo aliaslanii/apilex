@@ -1,9 +1,9 @@
 <?php
 
-namespace AliAslani\Scramble\Infer\Extensions\Event\Concerns;
+namespace AliAslani\Apilex\Infer\Extensions\Event\Concerns;
 
-use AliAslani\Scramble\Support\Type\Type;
-use AliAslani\Scramble\Support\Type\UnknownType;
+use AliAslani\Apilex\Support\Type\Type;
+use AliAslani\Apilex\Support\Type\UnknownType;
 
 trait ArgumentTypesAware
 {

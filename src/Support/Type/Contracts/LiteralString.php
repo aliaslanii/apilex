@@ -1,6 +1,6 @@
 <?php
 
-namespace AliAslani\Scramble\Support\Type\Contracts;
+namespace AliAslani\Apilex\Support\Type\Contracts;
 
 interface LiteralString extends LiteralType
 {

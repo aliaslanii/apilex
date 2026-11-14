@@ -1,10 +1,10 @@
 <?php
 
-namespace AliAslani\Scramble\Infer\Handler;
+namespace AliAslani\Apilex\Infer\Handler;
 
-use AliAslani\Scramble\Infer\Scope\Scope;
-use AliAslani\Scramble\Support\Type\KeyedArrayType;
-use AliAslani\Scramble\Support\Type\TypeHelper;
+use AliAslani\Apilex\Infer\Scope\Scope;
+use AliAslani\Apilex\Support\Type\KeyedArrayType;
+use AliAslani\Apilex\Support\Type\TypeHelper;
 use PhpParser\Node;
 
 class ArrayHandler

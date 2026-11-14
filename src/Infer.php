@@ -1,11 +1,11 @@
 <?php
 
-namespace AliAslani\Scramble;
+namespace AliAslani\Apilex;
 
-use AliAslani\Scramble\Configuration\InferConfig;
-use AliAslani\Scramble\Infer\Analyzer\ClassAnalyzer;
-use AliAslani\Scramble\Infer\Definition\ClassDefinition;
-use AliAslani\Scramble\Infer\Scope\Index;
+use AliAslani\Apilex\Configuration\InferConfig;
+use AliAslani\Apilex\Infer\Analyzer\ClassAnalyzer;
+use AliAslani\Apilex\Infer\Definition\ClassDefinition;
+use AliAslani\Apilex\Infer\Scope\Index;
 
 class Infer
 {

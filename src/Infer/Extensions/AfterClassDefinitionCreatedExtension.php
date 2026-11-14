@@ -1,8 +1,8 @@
 <?php
 
-namespace AliAslani\Scramble\Infer\Extensions;
+namespace AliAslani\Apilex\Infer\Extensions;
 
-use AliAslani\Scramble\Infer\Extensions\Event\ClassDefinitionCreatedEvent;
+use AliAslani\Apilex\Infer\Extensions\Event\ClassDefinitionCreatedEvent;
 
 interface AfterClassDefinitionCreatedExtension extends InferExtension
 {

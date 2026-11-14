@@ -1,16 +1,16 @@
 <?php
 
-namespace AliAslani\Scramble\Support\TypeManagers;
+namespace AliAslani\Apilex\Support\TypeManagers;
 
-use AliAslani\Scramble\Infer\Scope\GlobalScope;
-use AliAslani\Scramble\Infer\Services\ReferenceTypeResolver;
-use AliAslani\Scramble\Support\Type\Generic;
-use AliAslani\Scramble\Support\Type\KeyedArrayType;
-use AliAslani\Scramble\Support\Type\Literal\LiteralBooleanType;
-use AliAslani\Scramble\Support\Type\MixedType;
-use AliAslani\Scramble\Support\Type\ObjectType;
-use AliAslani\Scramble\Support\Type\Reference\NewCallReferenceType;
-use AliAslani\Scramble\Support\Type\Type;
+use AliAslani\Apilex\Infer\Scope\GlobalScope;
+use AliAslani\Apilex\Infer\Services\ReferenceTypeResolver;
+use AliAslani\Apilex\Support\Type\Generic;
+use AliAslani\Apilex\Support\Type\KeyedArrayType;
+use AliAslani\Apilex\Support\Type\Literal\LiteralBooleanType;
+use AliAslani\Apilex\Support\Type\MixedType;
+use AliAslani\Apilex\Support\Type\ObjectType;
+use AliAslani\Apilex\Support\Type\Reference\NewCallReferenceType;
+use AliAslani\Apilex\Support\Type\Type;
 
 class JsonApiResourceTypeManager
 {

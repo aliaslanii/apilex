@@ -1,10 +1,10 @@
 <?php
 
-namespace AliAslani\Scramble\Support\Type\Literal;
+namespace AliAslani\Apilex\Support\Type\Literal;
 
-use AliAslani\Scramble\Support\Type\Contracts\LiteralType;
-use AliAslani\Scramble\Support\Type\IntegerType;
-use AliAslani\Scramble\Support\Type\Type;
+use AliAslani\Apilex\Support\Type\Contracts\LiteralType;
+use AliAslani\Apilex\Support\Type\IntegerType;
+use AliAslani\Apilex\Support\Type\Type;
 
 class LiteralIntegerType extends IntegerType implements LiteralType
 {

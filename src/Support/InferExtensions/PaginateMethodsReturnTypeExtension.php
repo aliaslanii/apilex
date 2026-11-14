@@ -1,17 +1,17 @@
 <?php
 
-namespace AliAslani\Scramble\Support\InferExtensions;
+namespace AliAslani\Apilex\Support\InferExtensions;
 
-use AliAslani\Scramble\Infer\Extensions\AnyMethodReturnTypeExtension;
-use AliAslani\Scramble\Infer\Extensions\Event\AnyMethodCallEvent;
-use AliAslani\Scramble\Infer\Extensions\Event\StaticMethodCallEvent;
-use AliAslani\Scramble\Infer\Extensions\StaticMethodReturnTypeExtension;
-use AliAslani\Scramble\Support\Type\Generic;
-use AliAslani\Scramble\Support\Type\IntegerType;
-use AliAslani\Scramble\Support\Type\ObjectType;
-use AliAslani\Scramble\Support\Type\Type;
-use AliAslani\Scramble\Support\Type\TypeWalker;
-use AliAslani\Scramble\Support\Type\UnknownType;
+use AliAslani\Apilex\Infer\Extensions\AnyMethodReturnTypeExtension;
+use AliAslani\Apilex\Infer\Extensions\Event\AnyMethodCallEvent;
+use AliAslani\Apilex\Infer\Extensions\Event\StaticMethodCallEvent;
+use AliAslani\Apilex\Infer\Extensions\StaticMethodReturnTypeExtension;
+use AliAslani\Apilex\Support\Type\Generic;
+use AliAslani\Apilex\Support\Type\IntegerType;
+use AliAslani\Apilex\Support\Type\ObjectType;
+use AliAslani\Apilex\Support\Type\Type;
+use AliAslani\Apilex\Support\Type\TypeWalker;
+use AliAslani\Apilex\Support\Type\UnknownType;
 use Illuminate\Contracts\Database\Eloquent\Builder as EloquentBuilder;
 use Illuminate\Contracts\Database\Query\Builder as BaseBuilder;
 use Illuminate\Database\Eloquent\Model;

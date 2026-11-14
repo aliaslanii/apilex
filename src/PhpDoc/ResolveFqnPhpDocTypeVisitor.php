@@ -1,8 +1,8 @@
 <?php
 
-namespace AliAslani\Scramble\PhpDoc;
+namespace AliAslani\Apilex\PhpDoc;
 
-use AliAslani\Scramble\Infer\Services\FileNameResolver;
+use AliAslani\Apilex\Infer\Services\FileNameResolver;
 use PHPStan\PhpDocParser\Ast\Node;
 use PHPStan\PhpDocParser\Ast\Type\IdentifierTypeNode;
 use PHPStan\PhpDocParser\Ast\Type\TypeNode;

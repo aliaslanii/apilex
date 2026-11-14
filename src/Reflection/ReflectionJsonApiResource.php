@@ -1,21 +1,21 @@
 <?php
 
-namespace AliAslani\Scramble\Reflection;
+namespace AliAslani\Apilex\Reflection;
 
-use AliAslani\Scramble\Infer;
-use AliAslani\Scramble\Infer\Definition\ClassDefinition;
-use AliAslani\Scramble\Infer\Scope\GlobalScope;
-use AliAslani\Scramble\Infer\Services\ReferenceTypeResolver;
-use AliAslani\Scramble\Support\Helpers\JsonResourceHelper;
-use AliAslani\Scramble\Support\InferExtensions\ModelExtension;
-use AliAslani\Scramble\Support\Type as InferType;
-use AliAslani\Scramble\Support\Type\KeyedArrayType;
-use AliAslani\Scramble\Support\Type\Literal\LiteralStringType;
-use AliAslani\Scramble\Support\Type\ObjectType;
-use AliAslani\Scramble\Support\Type\Reference\MethodCallReferenceType;
-use AliAslani\Scramble\Support\Type\Type;
-use AliAslani\Scramble\Support\TypeManagers\ResourceCollectionTypeManager;
-use AliAslani\Scramble\Support\TypeToSchemaExtensions\FlattensMergeValues;
+use AliAslani\Apilex\Infer;
+use AliAslani\Apilex\Infer\Definition\ClassDefinition;
+use AliAslani\Apilex\Infer\Scope\GlobalScope;
+use AliAslani\Apilex\Infer\Services\ReferenceTypeResolver;
+use AliAslani\Apilex\Support\Helpers\JsonResourceHelper;
+use AliAslani\Apilex\Support\InferExtensions\ModelExtension;
+use AliAslani\Apilex\Support\Type as InferType;
+use AliAslani\Apilex\Support\Type\KeyedArrayType;
+use AliAslani\Apilex\Support\Type\Literal\LiteralStringType;
+use AliAslani\Apilex\Support\Type\ObjectType;
+use AliAslani\Apilex\Support\Type\Reference\MethodCallReferenceType;
+use AliAslani\Apilex\Support\Type\Type;
+use AliAslani\Apilex\Support\TypeManagers\ResourceCollectionTypeManager;
+use AliAslani\Apilex\Support\TypeToSchemaExtensions\FlattensMergeValues;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\Relation;
 use Illuminate\Http\Resources\Json\JsonResource;

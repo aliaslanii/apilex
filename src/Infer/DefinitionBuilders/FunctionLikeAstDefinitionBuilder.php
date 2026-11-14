@@ -1,32 +1,32 @@
 <?php
 
-namespace AliAslani\Scramble\Infer\DefinitionBuilders;
+namespace AliAslani\Apilex\Infer\DefinitionBuilders;
 
-use AliAslani\Scramble\Infer\Context;
-use AliAslani\Scramble\Infer\Contracts\FunctionLikeDefinitionBuilder;
-use AliAslani\Scramble\Infer\Definition\ClassDefinition;
-use AliAslani\Scramble\Infer\Definition\FunctionLikeAstDefinition;
-use AliAslani\Scramble\Infer\Definition\FunctionLikeDefinition;
-use AliAslani\Scramble\Infer\Extensions\Event\MethodCallEvent;
-use AliAslani\Scramble\Infer\Extensions\Event\SideEffectCallEvent;
-use AliAslani\Scramble\Infer\Extensions\ExtensionsBroker;
-use AliAslani\Scramble\Infer\Handler\IndexBuildingHandler;
-use AliAslani\Scramble\Infer\Scope\Index;
-use AliAslani\Scramble\Infer\Scope\LazyShallowReflectionIndex;
-use AliAslani\Scramble\Infer\Scope\NodeTypesResolver;
-use AliAslani\Scramble\Infer\Scope\Scope;
-use AliAslani\Scramble\Infer\Scope\ScopeContext;
-use AliAslani\Scramble\Infer\Services\FileNameResolver;
-use AliAslani\Scramble\Infer\Services\ReferenceTypeResolver;
-use AliAslani\Scramble\Infer\Services\ShallowTypeResolver;
-use AliAslani\Scramble\Infer\TypeInferer;
-use AliAslani\Scramble\Infer\UnresolvableArgumentTypeBag;
-use AliAslani\Scramble\PhpDoc\PhpDocTypeHelper;
-use AliAslani\Scramble\Support\IndexBuilders\IndexBuilder;
-use AliAslani\Scramble\Support\Type\ObjectType;
-use AliAslani\Scramble\Support\Type\TemplateType;
-use AliAslani\Scramble\Support\Type\Type;
-use AliAslani\Scramble\Support\Type\TypeWalker;
+use AliAslani\Apilex\Infer\Context;
+use AliAslani\Apilex\Infer\Contracts\FunctionLikeDefinitionBuilder;
+use AliAslani\Apilex\Infer\Definition\ClassDefinition;
+use AliAslani\Apilex\Infer\Definition\FunctionLikeAstDefinition;
+use AliAslani\Apilex\Infer\Definition\FunctionLikeDefinition;
+use AliAslani\Apilex\Infer\Extensions\Event\MethodCallEvent;
+use AliAslani\Apilex\Infer\Extensions\Event\SideEffectCallEvent;
+use AliAslani\Apilex\Infer\Extensions\ExtensionsBroker;
+use AliAslani\Apilex\Infer\Handler\IndexBuildingHandler;
+use AliAslani\Apilex\Infer\Scope\Index;
+use AliAslani\Apilex\Infer\Scope\LazyShallowReflectionIndex;
+use AliAslani\Apilex\Infer\Scope\NodeTypesResolver;
+use AliAslani\Apilex\Infer\Scope\Scope;
+use AliAslani\Apilex\Infer\Scope\ScopeContext;
+use AliAslani\Apilex\Infer\Services\FileNameResolver;
+use AliAslani\Apilex\Infer\Services\ReferenceTypeResolver;
+use AliAslani\Apilex\Infer\Services\ShallowTypeResolver;
+use AliAslani\Apilex\Infer\TypeInferer;
+use AliAslani\Apilex\Infer\UnresolvableArgumentTypeBag;
+use AliAslani\Apilex\PhpDoc\PhpDocTypeHelper;
+use AliAslani\Apilex\Support\IndexBuilders\IndexBuilder;
+use AliAslani\Apilex\Support\Type\ObjectType;
+use AliAslani\Apilex\Support\Type\TemplateType;
+use AliAslani\Apilex\Support\Type\Type;
+use AliAslani\Apilex\Support\Type\TypeWalker;
 use Illuminate\Support\Arr;
 use LogicException;
 use PhpParser\Node;
@@ -281,7 +281,7 @@ class FunctionLikeAstDefinitionBuilder implements FunctionLikeDefinitionBuilder
 
     private function overrideInferredReturnTypeWithManualAnnotation(FunctionLikeDefinition $definition): void
     {
-        if (! $type = $this->getExplicitScrambleReturnType()) {
+        if (! $type = $this->getExplicitApilexReturnType()) {
             return;
         }
 
@@ -321,24 +321,24 @@ class FunctionLikeAstDefinitionBuilder implements FunctionLikeDefinitionBuilder
         return null;
     }
 
-    private function getExplicitScrambleReturnType(): ?Type
+    private function getExplicitApilexReturnType(): ?Type
     {
         $phpDoc = $this->functionLike->getAttribute('parsedPhpDoc');
         if (! $phpDoc instanceof PhpDocNode) {
             return null;
         }
 
-        if (! $scrambleReturn = Arr::first($phpDoc->getReturnTagValues('@scramble-return'))) {
+        if (! $apilexReturn = Arr::first($phpDoc->getReturnTagValues('@apilex-return'))) {
             return null;
         }
 
-        /** @var ReturnTagValueNode $scrambleReturn */
-        $type = PhpDocTypeHelper::toType($scrambleReturn->type);
+        /** @var ReturnTagValueNode $apilexReturn */
+        $type = PhpDocTypeHelper::toType($apilexReturn->type);
         foreach (($this->classDefinition?->templateTypes ?: []) as $template) {
             $type = (new TypeWalker)->map($type, fn ($t) => $t instanceof ObjectType && $t->name === $template->name ? $template : $t);
         }
 
-        $type->setAttribute('fromScrambleReturn', true);
+        $type->setAttribute('fromApilexReturn', true);
 
         return $type;
     }

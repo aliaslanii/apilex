@@ -1,10 +1,10 @@
 <?php
 
-namespace AliAslani\Scramble\Support\TypeToSchemaExtensions;
+namespace AliAslani\Apilex\Support\TypeToSchemaExtensions;
 
-use AliAslani\Scramble\Extensions\TypeToSchemaExtension;
-use AliAslani\Scramble\Support\Generator\Types\StringType;
-use AliAslani\Scramble\Support\Type\Type;
+use AliAslani\Apilex\Extensions\TypeToSchemaExtension;
+use AliAslani\Apilex\Support\Generator\Types\StringType;
+use AliAslani\Apilex\Support\Type\Type;
 use Carbon\CarbonInterface;
 
 class CarbonInterfaceToSchema extends TypeToSchemaExtension

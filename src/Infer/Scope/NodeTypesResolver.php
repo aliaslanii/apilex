@@ -1,9 +1,9 @@
 <?php
 
-namespace AliAslani\Scramble\Infer\Scope;
+namespace AliAslani\Apilex\Infer\Scope;
 
-use AliAslani\Scramble\Support\Type\Type;
-use AliAslani\Scramble\Support\Type\UnknownType;
+use AliAslani\Apilex\Support\Type\Type;
+use AliAslani\Apilex\Support\Type\UnknownType;
 use PhpParser\Node;
 
 /**

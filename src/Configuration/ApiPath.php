@@ -1,6 +1,6 @@
 <?php
 
-namespace AliAslani\Scramble\Configuration;
+namespace AliAslani\Apilex\Configuration;
 
 use Illuminate\Support\Str;
 use InvalidArgumentException;

@@ -1,8 +1,8 @@
 <?php
 
-namespace AliAslani\Scramble\Support\Generator\SecuritySchemes;
+namespace AliAslani\Apilex\Support\Generator\SecuritySchemes;
 
-use AliAslani\Scramble\Support\Generator\SecurityScheme;
+use AliAslani\Apilex\Support\Generator\SecurityScheme;
 
 class Oauth2SecurityScheme extends SecurityScheme
 {

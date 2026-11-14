@@ -1,9 +1,9 @@
 <?php
 
-namespace AliAslani\Scramble\Configuration;
+namespace AliAslani\Apilex\Configuration;
 
-use AliAslani\Scramble\GeneratorConfig;
-use AliAslani\Scramble\Scramble;
+use AliAslani\Apilex\Apilex;
+use AliAslani\Apilex\GeneratorConfig;
 use Illuminate\Routing\Router;
 use LogicException;
 
@@ -16,22 +16,22 @@ class GeneratorConfigCollection
 
     public function __construct()
     {
-        $this->apis[Scramble::DEFAULT_API] = $this->buildDefaultApiConfiguration();
+        $this->apis[Apilex::DEFAULT_API] = $this->buildDefaultApiConfiguration();
     }
 
     private function buildDefaultApiConfiguration(): GeneratorConfig
     {
-        return (new GeneratorConfig(name: Scramble::DEFAULT_API))
+        return (new GeneratorConfig(name: Apilex::DEFAULT_API))
             ->expose(
-                ui: fn (Router $router, $action) => $router->get('docs/api', $action)->name('scramble.docs.ui'),
-                document: fn (Router $router, $action) => $router->get('docs/api.json', $action)->name('scramble.docs.document'),
+                ui: fn (Router $router, $action) => $router->get('docs/api', $action)->name('apilex.docs.ui'),
+                document: fn (Router $router, $action) => $router->get('docs/api.json', $action)->name('apilex.docs.document'),
             );
     }
 
     public function get(string $name): GeneratorConfig
     {
         if (! array_key_exists($name, $this->apis)) {
-            throw new LogicException("$name API is not registered. Register the API using `Scramble::registerApi` first.");
+            throw new LogicException("$name API is not registered. Register the API using `Apilex::registerApi` first.");
         }
 
         return $this->apis[$name];
@@ -39,9 +39,9 @@ class GeneratorConfigCollection
 
     public function register(string $name, array $config): GeneratorConfig
     {
-        $this->apis[$name] = $generatorConfig = $this->apis[Scramble::DEFAULT_API]
+        $this->apis[$name] = $generatorConfig = $this->apis[Apilex::DEFAULT_API]
             ->cloneWithoutExposing($name)
-            ->useConfig(array_merge(config('scramble') ?: [], $config));
+            ->useConfig(array_merge(config('api-docs') ?: [], $config));
 
         return $generatorConfig;
     }

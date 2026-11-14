@@ -1,13 +1,13 @@
 <?php
 
-namespace AliAslani\Scramble\Support\OperationExtensions\ParameterExtractor;
+namespace AliAslani\Apilex\Support\OperationExtensions\ParameterExtractor;
 
-use AliAslani\Scramble\Infer\Scope\Scope;
-use AliAslani\Scramble\Infer\Services\ReferenceTypeResolver;
-use AliAslani\Scramble\Support\Type\ArrayItemType_;
-use AliAslani\Scramble\Support\Type\Literal\LiteralStringType;
-use AliAslani\Scramble\Support\Type\Type;
-use AliAslani\Scramble\Support\Type\TypeWalker;
+use AliAslani\Apilex\Infer\Scope\Scope;
+use AliAslani\Apilex\Infer\Services\ReferenceTypeResolver;
+use AliAslani\Apilex\Support\Type\ArrayItemType_;
+use AliAslani\Apilex\Support\Type\Literal\LiteralStringType;
+use AliAslani\Apilex\Support\Type\Type;
+use AliAslani\Apilex\Support\Type\TypeWalker;
 use PHPStan\PhpDocParser\Ast\PhpDoc\PhpDocNode;
 
 /**

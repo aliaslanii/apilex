@@ -1,21 +1,21 @@
 <?php
 
-namespace AliAslani\Scramble\Support\InferExtensions;
+namespace AliAslani\Apilex\Support\InferExtensions;
 
-use AliAslani\Scramble\Infer\Extensions\AfterClassDefinitionCreatedExtension;
-use AliAslani\Scramble\Infer\Extensions\Event\ClassDefinitionCreatedEvent;
-use AliAslani\Scramble\Support\Type\ArrayType;
-use AliAslani\Scramble\Support\Type\BooleanType;
-use AliAslani\Scramble\Support\Type\FunctionType;
-use AliAslani\Scramble\Support\Type\Generic;
-use AliAslani\Scramble\Support\Type\KeyedArrayType;
-use AliAslani\Scramble\Support\Type\Literal\LiteralBooleanType;
-use AliAslani\Scramble\Support\Type\ObjectType;
-use AliAslani\Scramble\Support\Type\Reference\StaticReference;
-use AliAslani\Scramble\Support\Type\SelfType;
-use AliAslani\Scramble\Support\Type\TemplatePlaceholderType;
-use AliAslani\Scramble\Support\Type\TemplateType;
-use AliAslani\Scramble\Support\Type\UnknownType;
+use AliAslani\Apilex\Infer\Extensions\AfterClassDefinitionCreatedExtension;
+use AliAslani\Apilex\Infer\Extensions\Event\ClassDefinitionCreatedEvent;
+use AliAslani\Apilex\Support\Type\ArrayType;
+use AliAslani\Apilex\Support\Type\BooleanType;
+use AliAslani\Apilex\Support\Type\FunctionType;
+use AliAslani\Apilex\Support\Type\Generic;
+use AliAslani\Apilex\Support\Type\KeyedArrayType;
+use AliAslani\Apilex\Support\Type\Literal\LiteralBooleanType;
+use AliAslani\Apilex\Support\Type\ObjectType;
+use AliAslani\Apilex\Support\Type\Reference\StaticReference;
+use AliAslani\Apilex\Support\Type\SelfType;
+use AliAslani\Apilex\Support\Type\TemplatePlaceholderType;
+use AliAslani\Apilex\Support\Type\TemplateType;
+use AliAslani\Apilex\Support\Type\UnknownType;
 use Illuminate\Http\Resources\JsonApi\AnonymousResourceCollection;
 use Illuminate\Http\Resources\JsonApi\JsonApiResource;
 

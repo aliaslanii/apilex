@@ -1,9 +1,9 @@
 <?php
 
-namespace AliAslani\Scramble\Reflection;
+namespace AliAslani\Apilex\Reflection;
 
-use AliAslani\Scramble\Infer;
-use AliAslani\Scramble\Infer\Definition\ClassDefinition;
+use AliAslani\Apilex\Infer;
+use AliAslani\Apilex\Infer\Definition\ClassDefinition;
 use Illuminate\Database\Eloquent\Concerns\HasUuids;
 use Illuminate\Database\Eloquent\Concerns\HasVersion4Uuids;
 use Illuminate\Support\Arr;

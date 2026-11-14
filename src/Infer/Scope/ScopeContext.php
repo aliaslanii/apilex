@@ -1,9 +1,9 @@
 <?php
 
-namespace AliAslani\Scramble\Infer\Scope;
+namespace AliAslani\Apilex\Infer\Scope;
 
-use AliAslani\Scramble\Infer\Definition\ClassDefinition;
-use AliAslani\Scramble\Infer\Definition\FunctionLikeDefinition;
+use AliAslani\Apilex\Infer\Definition\ClassDefinition;
+use AliAslani\Apilex\Infer\Definition\FunctionLikeDefinition;
 
 class ScopeContext
 {

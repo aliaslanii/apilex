@@ -1,12 +1,12 @@
 <?php
 
-namespace AliAslani\Scramble\Infer\Handler;
+namespace AliAslani\Apilex\Infer\Handler;
 
-use AliAslani\Scramble\Infer\Scope\Scope;
-use AliAslani\Scramble\Support\Type\ArrayItemType_;
-use AliAslani\Scramble\Support\Type\KeyedArrayType;
-use AliAslani\Scramble\Support\Type\OffsetUnsetType;
-use AliAslani\Scramble\Support\Type\VoidType;
+use AliAslani\Apilex\Infer\Scope\Scope;
+use AliAslani\Apilex\Support\Type\ArrayItemType_;
+use AliAslani\Apilex\Support\Type\KeyedArrayType;
+use AliAslani\Apilex\Support\Type\OffsetUnsetType;
+use AliAslani\Apilex\Support\Type\VoidType;
 use Illuminate\Support\Arr;
 use PhpParser\Node;
 use PhpParser\Node\Expr;

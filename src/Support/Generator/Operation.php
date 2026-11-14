@@ -1,8 +1,8 @@
 <?php
 
-namespace AliAslani\Scramble\Support\Generator;
+namespace AliAslani\Apilex\Support\Generator;
 
-use AliAslani\Scramble\Exceptions\OpenApiReferenceTargetNotFoundException;
+use AliAslani\Apilex\Exceptions\OpenApiReferenceTargetNotFoundException;
 
 class Operation
 {

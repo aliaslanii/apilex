@@ -1,11 +1,11 @@
 <?php
 
-namespace AliAslani\Scramble\Support;
+namespace AliAslani\Apilex\Support;
 
-use AliAslani\Scramble\Infer\Reflector\ClassReflector;
-use AliAslani\Scramble\Infer\Services\FileNameResolver;
-use AliAslani\Scramble\PhpDoc\PhpDocTypeWalker;
-use AliAslani\Scramble\PhpDoc\ResolveFqnPhpDocTypeVisitor;
+use AliAslani\Apilex\Infer\Reflector\ClassReflector;
+use AliAslani\Apilex\Infer\Services\FileNameResolver;
+use AliAslani\Apilex\PhpDoc\PhpDocTypeWalker;
+use AliAslani\Apilex\PhpDoc\ResolveFqnPhpDocTypeVisitor;
 use PhpParser\NameContext;
 use PHPStan\PhpDocParser\Ast\PhpDoc\PhpDocChildNode;
 use PHPStan\PhpDocParser\Ast\PhpDoc\PhpDocNode;

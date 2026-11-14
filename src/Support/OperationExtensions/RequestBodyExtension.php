@@ -1,26 +1,26 @@
 <?php
 
-namespace AliAslani\Scramble\Support\OperationExtensions;
+namespace AliAslani\Apilex\Support\OperationExtensions;
 
-use AliAslani\Scramble\Extensions\OperationExtension;
-use AliAslani\Scramble\GeneratorConfig;
-use AliAslani\Scramble\Scramble;
-use AliAslani\Scramble\Support\ContainerUtils;
-use AliAslani\Scramble\Support\Factories\JsonApiQueryParameterFactory;
-use AliAslani\Scramble\Support\Generator\Combined\AllOf;
-use AliAslani\Scramble\Support\Generator\Operation;
-use AliAslani\Scramble\Support\Generator\Parameter;
-use AliAslani\Scramble\Support\Generator\Reference;
-use AliAslani\Scramble\Support\Generator\RequestBodyObject;
-use AliAslani\Scramble\Support\Generator\Schema;
-use AliAslani\Scramble\Support\Generator\Types\ObjectType;
-use AliAslani\Scramble\Support\Generator\Types\Type;
-use AliAslani\Scramble\Support\Generator\TypeTransformer;
-use AliAslani\Scramble\Support\OperationExtensions\ParameterExtractor\ParameterExtractor;
-use AliAslani\Scramble\Support\OperationExtensions\RulesExtractor\DeepParametersMerger;
-use AliAslani\Scramble\Support\OperationExtensions\RulesExtractor\ParametersExtractionResult;
-use AliAslani\Scramble\Support\OperationExtensions\RulesExtractor\QueryParametersConverter;
-use AliAslani\Scramble\Support\RouteInfo;
+use AliAslani\Apilex\Apilex;
+use AliAslani\Apilex\Extensions\OperationExtension;
+use AliAslani\Apilex\GeneratorConfig;
+use AliAslani\Apilex\Support\ContainerUtils;
+use AliAslani\Apilex\Support\Factories\JsonApiQueryParameterFactory;
+use AliAslani\Apilex\Support\Generator\Combined\AllOf;
+use AliAslani\Apilex\Support\Generator\Operation;
+use AliAslani\Apilex\Support\Generator\Parameter;
+use AliAslani\Apilex\Support\Generator\Reference;
+use AliAslani\Apilex\Support\Generator\RequestBodyObject;
+use AliAslani\Apilex\Support\Generator\Schema;
+use AliAslani\Apilex\Support\Generator\Types\ObjectType;
+use AliAslani\Apilex\Support\Generator\Types\Type;
+use AliAslani\Apilex\Support\Generator\TypeTransformer;
+use AliAslani\Apilex\Support\OperationExtensions\ParameterExtractor\ParameterExtractor;
+use AliAslani\Apilex\Support\OperationExtensions\RulesExtractor\DeepParametersMerger;
+use AliAslani\Apilex\Support\OperationExtensions\RulesExtractor\ParametersExtractionResult;
+use AliAslani\Apilex\Support\OperationExtensions\RulesExtractor\QueryParametersConverter;
+use AliAslani\Apilex\Support\RouteInfo;
 use Illuminate\Support\Arr;
 use Illuminate\Support\Collection;
 use Illuminate\Support\Str;
@@ -40,7 +40,7 @@ class RequestBodyExtension extends OperationExtension
         try {
             $rulesResults = collect($this->extractParameters($operation, $routeInfo));
         } catch (Throwable $exception) {
-            if (Scramble::shouldThrowOnError()) {
+            if (Apilex::shouldThrowOnError()) {
                 throw $exception;
             }
             $description = $description->append('⚠️ Cannot generate request documentation: '.$exception->getMessage());
@@ -167,7 +167,7 @@ class RequestBodyExtension extends OperationExtension
             return;
         }
 
-        if (! ($type->example instanceof \AliAslani\Scramble\Support\Generator\MissingValue)) {
+        if (! ($type->example instanceof \AliAslani\Apilex\Support\Generator\MissingValue)) {
             return;
         }
 

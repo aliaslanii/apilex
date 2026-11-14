@@ -1,10 +1,10 @@
 <?php
 
-namespace AliAslani\Scramble\Support\Type;
+namespace AliAslani\Apilex\Support\Type;
 
-use AliAslani\Scramble\Support\Type\Contracts\LateResolvingType;
-use AliAslani\Scramble\Support\Type\Contracts\LiteralString;
-use AliAslani\Scramble\Support\Type\Literal\LiteralIntegerType;
+use AliAslani\Apilex\Support\Type\Contracts\LateResolvingType;
+use AliAslani\Apilex\Support\Type\Contracts\LiteralString;
+use AliAslani\Apilex\Support\Type\Literal\LiteralIntegerType;
 use Illuminate\Support\Arr;
 
 class OffsetSetType extends AbstractType implements LateResolvingType

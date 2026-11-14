@@ -1,15 +1,15 @@
 <?php
 
-namespace AliAslani\Scramble\Support\InferExtensions\Concerns;
+namespace AliAslani\Apilex\Support\InferExtensions\Concerns;
 
-use AliAslani\Scramble\Infer\Extensions\Event\MethodCallEvent;
-use AliAslani\Scramble\Infer\Extensions\Event\StaticMethodCallEvent;
-use AliAslani\Scramble\Support\Type\ArrayItemType_;
-use AliAslani\Scramble\Support\Type\Contracts\LiteralString;
-use AliAslani\Scramble\Support\Type\KeyedArrayType;
-use AliAslani\Scramble\Support\Type\Literal\LiteralIntegerType;
-use AliAslani\Scramble\Support\Type\OffsetUnsetType;
-use AliAslani\Scramble\Support\Type\Type;
+use AliAslani\Apilex\Infer\Extensions\Event\MethodCallEvent;
+use AliAslani\Apilex\Infer\Extensions\Event\StaticMethodCallEvent;
+use AliAslani\Apilex\Support\Type\ArrayItemType_;
+use AliAslani\Apilex\Support\Type\Contracts\LiteralString;
+use AliAslani\Apilex\Support\Type\KeyedArrayType;
+use AliAslani\Apilex\Support\Type\Literal\LiteralIntegerType;
+use AliAslani\Apilex\Support\Type\OffsetUnsetType;
+use AliAslani\Apilex\Support\Type\Type;
 
 trait ExtractsLiteralArrayKeys
 {

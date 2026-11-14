@@ -1,33 +1,33 @@
 <?php
 
-namespace AliAslani\Scramble\Support\Generator;
+namespace AliAslani\Apilex\Support\Generator;
 
-use AliAslani\Scramble\Extensions\ExceptionToResponseExtension;
-use AliAslani\Scramble\Extensions\TypeToSchemaExtension;
-use AliAslani\Scramble\Infer;
-use AliAslani\Scramble\OpenApiContext;
-use AliAslani\Scramble\PhpDoc\PhpDocTypeHelper;
-use AliAslani\Scramble\Support\Generator\Combined\AllOf;
-use AliAslani\Scramble\Support\Generator\Combined\AnyOf;
-use AliAslani\Scramble\Support\Generator\Types\ArrayType;
-use AliAslani\Scramble\Support\Generator\Types\BooleanType;
-use AliAslani\Scramble\Support\Generator\Types\IntegerType;
-use AliAslani\Scramble\Support\Generator\Types\MixedType;
-use AliAslani\Scramble\Support\Generator\Types\NullType;
-use AliAslani\Scramble\Support\Generator\Types\NumberType;
-use AliAslani\Scramble\Support\Generator\Types\ObjectType;
-use AliAslani\Scramble\Support\Generator\Types\StringType;
-use AliAslani\Scramble\Support\Generator\Types\Type as OpenApiType;
-use AliAslani\Scramble\Support\Generator\Types\UnknownType;
-use AliAslani\Scramble\Support\Helpers\ExamplesExtractor;
-use AliAslani\Scramble\Support\PhpDoc;
-use AliAslani\Scramble\Support\Type\ArrayItemType_;
-use AliAslani\Scramble\Support\Type\Literal\LiteralFloatType;
-use AliAslani\Scramble\Support\Type\Literal\LiteralIntegerType;
-use AliAslani\Scramble\Support\Type\Literal\LiteralStringType;
-use AliAslani\Scramble\Support\Type\TemplateType;
-use AliAslani\Scramble\Support\Type\Type;
-use AliAslani\Scramble\Support\Type\Union;
+use AliAslani\Apilex\Extensions\ExceptionToResponseExtension;
+use AliAslani\Apilex\Extensions\TypeToSchemaExtension;
+use AliAslani\Apilex\Infer;
+use AliAslani\Apilex\OpenApiContext;
+use AliAslani\Apilex\PhpDoc\PhpDocTypeHelper;
+use AliAslani\Apilex\Support\Generator\Combined\AllOf;
+use AliAslani\Apilex\Support\Generator\Combined\AnyOf;
+use AliAslani\Apilex\Support\Generator\Types\ArrayType;
+use AliAslani\Apilex\Support\Generator\Types\BooleanType;
+use AliAslani\Apilex\Support\Generator\Types\IntegerType;
+use AliAslani\Apilex\Support\Generator\Types\MixedType;
+use AliAslani\Apilex\Support\Generator\Types\NullType;
+use AliAslani\Apilex\Support\Generator\Types\NumberType;
+use AliAslani\Apilex\Support\Generator\Types\ObjectType;
+use AliAslani\Apilex\Support\Generator\Types\StringType;
+use AliAslani\Apilex\Support\Generator\Types\Type as OpenApiType;
+use AliAslani\Apilex\Support\Generator\Types\UnknownType;
+use AliAslani\Apilex\Support\Helpers\ExamplesExtractor;
+use AliAslani\Apilex\Support\PhpDoc;
+use AliAslani\Apilex\Support\Type\ArrayItemType_;
+use AliAslani\Apilex\Support\Type\Literal\LiteralFloatType;
+use AliAslani\Apilex\Support\Type\Literal\LiteralIntegerType;
+use AliAslani\Apilex\Support\Type\Literal\LiteralStringType;
+use AliAslani\Apilex\Support\Type\TemplateType;
+use AliAslani\Apilex\Support\Type\Type;
+use AliAslani\Apilex\Support\Type\Union;
 use Illuminate\Support\Str;
 use PHPStan\PhpDocParser\Ast\PhpDoc\DeprecatedTagValueNode;
 use PHPStan\PhpDocParser\Ast\PhpDoc\PhpDocNode;
@@ -104,10 +104,10 @@ class TypeTransformer
 
         return ! array_diff_key($type->attributes(), $attributesHandledAfterCache)
             && ! $type instanceof ArrayItemType_
-            && ! $type instanceof \AliAslani\Scramble\Support\Type\KeyedArrayType
-            && ! $type instanceof \AliAslani\Scramble\Support\Type\ArrayType
+            && ! $type instanceof \AliAslani\Apilex\Support\Type\KeyedArrayType
+            && ! $type instanceof \AliAslani\Apilex\Support\Type\ArrayType
             && ! $type instanceof Union
-            && ! $type instanceof \AliAslani\Scramble\Support\Type\IntersectionType;
+            && ! $type instanceof \AliAslani\Apilex\Support\Type\IntersectionType;
     }
 
     private function transformCached(Type $type): OpenApiType
@@ -179,7 +179,7 @@ class TypeTransformer
         $openApiType = new UnknownType;
 
         if (
-            $type instanceof \AliAslani\Scramble\Support\Type\KeyedArrayType
+            $type instanceof \AliAslani\Apilex\Support\Type\KeyedArrayType
             && $type->isList
         ) {
             $visibleItems = collect($type->items)->reject(fn (ArrayItemType_ $item) => $this->isHiddenArrayItem($item))->values()->all();
@@ -194,7 +194,7 @@ class TypeTransformer
                     )
                 )
                 ->setAdditionalItems(false);
-        } elseif ($type instanceof \AliAslani\Scramble\Support\Type\KeyedArrayType) {
+        } elseif ($type instanceof \AliAslani\Apilex\Support\Type\KeyedArrayType) {
             $openApiType = new ObjectType;
             $requiredKeys = [];
 
@@ -214,7 +214,7 @@ class TypeTransformer
 
             $openApiType->setRequired($requiredKeys);
         } elseif (
-            $type instanceof \AliAslani\Scramble\Support\Type\ArrayType
+            $type instanceof \AliAslani\Apilex\Support\Type\ArrayType
         ) {
             $keyType = $this->transform($type->key);
 
@@ -287,8 +287,8 @@ class TypeTransformer
                 }
             }
         } elseif ($type instanceof Union) {
-            if (count($type->types) === 2 && collect($type->types)->contains(fn ($t) => $t instanceof \AliAslani\Scramble\Support\Type\NullType)) {
-                $notNullType = collect($type->types)->first(fn ($t) => ! ($t instanceof \AliAslani\Scramble\Support\Type\NullType));
+            if (count($type->types) === 2 && collect($type->types)->contains(fn ($t) => $t instanceof \AliAslani\Apilex\Support\Type\NullType)) {
+                $notNullType = collect($type->types)->first(fn ($t) => ! ($t instanceof \AliAslani\Apilex\Support\Type\NullType));
                 if ($notNullType) {
                     $openApiType = $this->transform($notNullType)->nullable(true);
                 } else {
@@ -319,7 +319,7 @@ class TypeTransformer
                 }
 
                 // In case $otherTypes consist just of null and there is string or integer literals, make type nullable
-                $otherTypesIsNullable = count($otherTypes) === 1 && collect($otherTypes)->contains(fn ($t) => $t instanceof \AliAslani\Scramble\Support\Type\NullType);
+                $otherTypesIsNullable = count($otherTypes) === 1 && collect($otherTypes)->contains(fn ($t) => $t instanceof \AliAslani\Apilex\Support\Type\NullType);
                 if ($otherTypesIsNullable && ($stringLiterals->count() || $integerLiterals->count())) {
                     $items = array_map(fn ($s) => $s->nullable(true), $literalSchemas);
                 }
@@ -334,11 +334,11 @@ class TypeTransformer
             $openApiType = (new IntegerType)->const($type->value);
         } elseif ($type instanceof LiteralFloatType) {
             $openApiType = (new NumberType)->const($type->value);
-        } elseif ($type instanceof \AliAslani\Scramble\Support\Type\StringType) {
+        } elseif ($type instanceof \AliAslani\Apilex\Support\Type\StringType) {
             $openApiType = new StringType;
-        } elseif ($type instanceof \AliAslani\Scramble\Support\Type\FloatType) {
+        } elseif ($type instanceof \AliAslani\Apilex\Support\Type\FloatType) {
             $openApiType = new NumberType;
-        } elseif ($type instanceof \AliAslani\Scramble\Support\Type\IntegerRangeType) {
+        } elseif ($type instanceof \AliAslani\Apilex\Support\Type\IntegerRangeType) {
             $openApiType = new IntegerType;
 
             if ($type->min !== null) {
@@ -348,17 +348,17 @@ class TypeTransformer
             if ($type->max !== null) {
                 $openApiType->setMax($type->max);
             }
-        } elseif ($type instanceof \AliAslani\Scramble\Support\Type\IntegerType) {
+        } elseif ($type instanceof \AliAslani\Apilex\Support\Type\IntegerType) {
             $openApiType = new IntegerType;
-        } elseif ($type instanceof \AliAslani\Scramble\Support\Type\BooleanType) {
+        } elseif ($type instanceof \AliAslani\Apilex\Support\Type\BooleanType) {
             $openApiType = new BooleanType;
-        } elseif ($type instanceof \AliAslani\Scramble\Support\Type\NullType) {
+        } elseif ($type instanceof \AliAslani\Apilex\Support\Type\NullType) {
             $openApiType = new NullType;
-        } elseif ($type instanceof \AliAslani\Scramble\Support\Type\MixedType) {
+        } elseif ($type instanceof \AliAslani\Apilex\Support\Type\MixedType) {
             $openApiType = new MixedType;
-        } elseif ($type instanceof \AliAslani\Scramble\Support\Type\ObjectType) {
+        } elseif ($type instanceof \AliAslani\Apilex\Support\Type\ObjectType) {
             $openApiType = new ObjectType;
-        } elseif ($type instanceof \AliAslani\Scramble\Support\Type\IntersectionType) {
+        } elseif ($type instanceof \AliAslani\Apilex\Support\Type\IntersectionType) {
             $openApiType = (new AllOf)->setItems(array_map(
                 fn ($t) => $this->transform($t),
                 $type->types,

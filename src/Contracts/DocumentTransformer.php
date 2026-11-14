@@ -1,9 +1,9 @@
 <?php
 
-namespace AliAslani\Scramble\Contracts;
+namespace AliAslani\Apilex\Contracts;
 
-use AliAslani\Scramble\OpenApiContext;
-use AliAslani\Scramble\Support\Generator\OpenApi;
+use AliAslani\Apilex\OpenApiContext;
+use AliAslani\Apilex\Support\Generator\OpenApi;
 
 interface DocumentTransformer
 {

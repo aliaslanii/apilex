@@ -1,20 +1,20 @@
 <?php
 
-namespace AliAslani\Scramble\Support\OperationExtensions\ParameterExtractor;
+namespace AliAslani\Apilex\Support\OperationExtensions\ParameterExtractor;
 
-use AliAslani\Scramble\Attributes\Example;
-use AliAslani\Scramble\Attributes\IgnoreParam;
-use AliAslani\Scramble\Attributes\MissingValue;
-use AliAslani\Scramble\Attributes\Parameter as ParameterAttribute;
-use AliAslani\Scramble\PhpDoc\PhpDocTypeHelper;
-use AliAslani\Scramble\Support\Generator\MissingValue as OpenApiMissingValue;
-use AliAslani\Scramble\Support\Generator\Parameter;
-use AliAslani\Scramble\Support\Generator\Schema;
-use AliAslani\Scramble\Support\Generator\Types\MixedType;
-use AliAslani\Scramble\Support\Generator\TypeTransformer;
-use AliAslani\Scramble\Support\OperationExtensions\RulesExtractor\ParametersExtractionResult;
-use AliAslani\Scramble\Support\PhpDoc;
-use AliAslani\Scramble\Support\RouteInfo;
+use AliAslani\Apilex\Attributes\Example;
+use AliAslani\Apilex\Attributes\IgnoreParam;
+use AliAslani\Apilex\Attributes\MissingValue;
+use AliAslani\Apilex\Attributes\Parameter as ParameterAttribute;
+use AliAslani\Apilex\PhpDoc\PhpDocTypeHelper;
+use AliAslani\Apilex\Support\Generator\MissingValue as OpenApiMissingValue;
+use AliAslani\Apilex\Support\Generator\Parameter;
+use AliAslani\Apilex\Support\Generator\Schema;
+use AliAslani\Apilex\Support\Generator\Types\MixedType;
+use AliAslani\Apilex\Support\Generator\TypeTransformer;
+use AliAslani\Apilex\Support\OperationExtensions\RulesExtractor\ParametersExtractionResult;
+use AliAslani\Apilex\Support\PhpDoc;
+use AliAslani\Apilex\Support\RouteInfo;
 use PHPStan\PhpDocParser\Ast\Type\IdentifierTypeNode;
 use ReflectionAttribute;
 use ReflectionClass;

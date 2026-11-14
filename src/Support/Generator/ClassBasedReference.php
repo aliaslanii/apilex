@@ -1,8 +1,8 @@
 <?php
 
-namespace AliAslani\Scramble\Support\Generator;
+namespace AliAslani\Apilex\Support\Generator;
 
-use AliAslani\Scramble\Attributes\SchemaName;
+use AliAslani\Apilex\Attributes\SchemaName;
 use ReflectionClass;
 
 class ClassBasedReference

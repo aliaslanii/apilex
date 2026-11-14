@@ -1,16 +1,16 @@
 <?php
 
-namespace AliAslani\Scramble\Infer\Services;
+namespace AliAslani\Apilex\Infer\Services;
 
-use AliAslani\Scramble\Infer\Contracts\ArgumentTypeBag;
-use AliAslani\Scramble\Support\Type\ArrayItemType_;
-use AliAslani\Scramble\Support\Type\KeyedArrayType;
-use AliAslani\Scramble\Support\Type\RecursiveTemplateSolver;
-use AliAslani\Scramble\Support\Type\TemplateType;
-use AliAslani\Scramble\Support\Type\Type;
-use AliAslani\Scramble\Support\Type\TypeWalker;
-use AliAslani\Scramble\Support\Type\Union;
-use AliAslani\Scramble\Support\Type\UnknownType;
+use AliAslani\Apilex\Infer\Contracts\ArgumentTypeBag;
+use AliAslani\Apilex\Support\Type\ArrayItemType_;
+use AliAslani\Apilex\Support\Type\KeyedArrayType;
+use AliAslani\Apilex\Support\Type\RecursiveTemplateSolver;
+use AliAslani\Apilex\Support\Type\TemplateType;
+use AliAslani\Apilex\Support\Type\Type;
+use AliAslani\Apilex\Support\Type\TypeWalker;
+use AliAslani\Apilex\Support\Type\Union;
+use AliAslani\Apilex\Support\Type\UnknownType;
 
 class TemplatesMap
 {

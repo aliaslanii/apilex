@@ -1,9 +1,9 @@
 <?php
 
-namespace AliAslani\Scramble\Contracts;
+namespace AliAslani\Apilex\Contracts;
 
-use AliAslani\Scramble\Support\Generator\Operation;
-use AliAslani\Scramble\Support\RouteInfo;
+use AliAslani\Apilex\Support\Generator\Operation;
+use AliAslani\Apilex\Support\RouteInfo;
 
 interface OperationTransformer
 {

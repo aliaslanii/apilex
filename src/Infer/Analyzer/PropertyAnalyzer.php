@@ -1,18 +1,18 @@
 <?php
 
-namespace AliAslani\Scramble\Infer\Analyzer;
+namespace AliAslani\Apilex\Infer\Analyzer;
 
-use AliAslani\Scramble\Infer\Context;
-use AliAslani\Scramble\Infer\Definition\ClassDefinition;
-use AliAslani\Scramble\Infer\Reflector\PropertyReflector;
-use AliAslani\Scramble\Infer\Scope\Index;
-use AliAslani\Scramble\Infer\Scope\NodeTypesResolver;
-use AliAslani\Scramble\Infer\Scope\Scope;
-use AliAslani\Scramble\Infer\Scope\ScopeContext;
-use AliAslani\Scramble\Infer\Services\FileNameResolver;
-use AliAslani\Scramble\Infer\TypeInferer;
-use AliAslani\Scramble\Support\Type\Type;
-use AliAslani\Scramble\Support\Type\TypeHelper;
+use AliAslani\Apilex\Infer\Context;
+use AliAslani\Apilex\Infer\Definition\ClassDefinition;
+use AliAslani\Apilex\Infer\Reflector\PropertyReflector;
+use AliAslani\Apilex\Infer\Scope\Index;
+use AliAslani\Apilex\Infer\Scope\NodeTypesResolver;
+use AliAslani\Apilex\Infer\Scope\Scope;
+use AliAslani\Apilex\Infer\Scope\ScopeContext;
+use AliAslani\Apilex\Infer\Services\FileNameResolver;
+use AliAslani\Apilex\Infer\TypeInferer;
+use AliAslani\Apilex\Support\Type\Type;
+use AliAslani\Apilex\Support\Type\TypeHelper;
 use Illuminate\Support\Arr;
 use PhpParser\Node\PropertyItem;
 use PhpParser\NodeTraverser;

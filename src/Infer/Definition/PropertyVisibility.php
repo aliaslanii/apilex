@@ -1,6 +1,6 @@
 <?php
 
-namespace AliAslani\Scramble\Infer\Definition;
+namespace AliAslani\Apilex\Infer\Definition;
 
 use ReflectionProperty;
 

@@ -1,8 +1,8 @@
 <?php
 
-namespace AliAslani\Scramble\Support\Type;
+namespace AliAslani\Apilex\Support\Type;
 
-use AliAslani\Scramble\Infer\Services\RecursionGuard;
+use AliAslani\Apilex\Infer\Services\RecursionGuard;
 use WeakMap;
 
 class TypeWalker

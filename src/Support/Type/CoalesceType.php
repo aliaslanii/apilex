@@ -1,8 +1,8 @@
 <?php
 
-namespace AliAslani\Scramble\Support\Type;
+namespace AliAslani\Apilex\Support\Type;
 
-use AliAslani\Scramble\Support\Type\Contracts\LateResolvingType;
+use AliAslani\Apilex\Support\Type\Contracts\LateResolvingType;
 
 class CoalesceType extends AbstractType implements LateResolvingType
 {

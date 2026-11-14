@@ -1,15 +1,15 @@
 <?php
 
-namespace AliAslani\Scramble\Support\InferExtensions;
+namespace AliAslani\Apilex\Support\InferExtensions;
 
-use AliAslani\Scramble\Infer\AutoResolvingArgumentTypeBag;
-use AliAslani\Scramble\Infer\Extensions\Event\StaticMethodCallEvent;
-use AliAslani\Scramble\Infer\Extensions\StaticMethodReturnTypeExtension;
-use AliAslani\Scramble\Infer\Services\ReferenceTypeResolver;
-use AliAslani\Scramble\Support\SchemaClassDocReflector;
-use AliAslani\Scramble\Support\Type\ObjectType;
-use AliAslani\Scramble\Support\Type\Reference\MethodCallReferenceType;
-use AliAslani\Scramble\Support\Type\Type;
+use AliAslani\Apilex\Infer\AutoResolvingArgumentTypeBag;
+use AliAslani\Apilex\Infer\Extensions\Event\StaticMethodCallEvent;
+use AliAslani\Apilex\Infer\Extensions\StaticMethodReturnTypeExtension;
+use AliAslani\Apilex\Infer\Services\ReferenceTypeResolver;
+use AliAslani\Apilex\Support\SchemaClassDocReflector;
+use AliAslani\Apilex\Support\Type\ObjectType;
+use AliAslani\Apilex\Support\Type\Reference\MethodCallReferenceType;
+use AliAslani\Apilex\Support\Type\Type;
 use Illuminate\Support\Facades\Facade;
 
 class FacadeStaticMethodReturnTypeExtension implements StaticMethodReturnTypeExtension

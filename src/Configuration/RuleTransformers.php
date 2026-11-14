@@ -1,17 +1,17 @@
 <?php
 
-namespace AliAslani\Scramble\Configuration;
+namespace AliAslani\Apilex\Configuration;
 
-use AliAslani\Scramble\Contracts\AllRulesSchemasTransformer;
-use AliAslani\Scramble\Contracts\RuleTransformer;
-use AliAslani\Scramble\RuleTransformers\AcceptedRule;
-use AliAslani\Scramble\RuleTransformers\ConfirmedRule;
-use AliAslani\Scramble\RuleTransformers\EnumRule;
-use AliAslani\Scramble\RuleTransformers\ExistsRule;
-use AliAslani\Scramble\RuleTransformers\FileRule;
-use AliAslani\Scramble\RuleTransformers\InRule;
-use AliAslani\Scramble\RuleTransformers\RegexRule;
-use AliAslani\Scramble\Support\ContainerUtils;
+use AliAslani\Apilex\Contracts\AllRulesSchemasTransformer;
+use AliAslani\Apilex\Contracts\RuleTransformer;
+use AliAslani\Apilex\RuleTransformers\AcceptedRule;
+use AliAslani\Apilex\RuleTransformers\ConfirmedRule;
+use AliAslani\Apilex\RuleTransformers\EnumRule;
+use AliAslani\Apilex\RuleTransformers\ExistsRule;
+use AliAslani\Apilex\RuleTransformers\FileRule;
+use AliAslani\Apilex\RuleTransformers\InRule;
+use AliAslani\Apilex\RuleTransformers\RegexRule;
+use AliAslani\Apilex\Support\ContainerUtils;
 use Illuminate\Support\Arr;
 use Illuminate\Support\Collection;
 

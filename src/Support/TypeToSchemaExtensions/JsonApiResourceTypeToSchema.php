@@ -1,23 +1,23 @@
 <?php
 
-namespace AliAslani\Scramble\Support\TypeToSchemaExtensions;
+namespace AliAslani\Apilex\Support\TypeToSchemaExtensions;
 
-use AliAslani\Scramble\Infer\Scope\GlobalScope;
-use AliAslani\Scramble\Infer\Services\ReferenceTypeResolver;
-use AliAslani\Scramble\Reflection\ReflectionJsonApiResource;
-use AliAslani\Scramble\Support\Generator\ClassBasedReference;
-use AliAslani\Scramble\Support\Generator\Reference;
-use AliAslani\Scramble\Support\Generator\Types as OpenApiType;
-use AliAslani\Scramble\Support\InferExtensions\JsonApiResourceMethodReturnTypeExtension;
-use AliAslani\Scramble\Support\Type\ArrayItemType_;
-use AliAslani\Scramble\Support\Type\ArrayType;
-use AliAslani\Scramble\Support\Type\FunctionType;
-use AliAslani\Scramble\Support\Type\Generic;
-use AliAslani\Scramble\Support\Type\KeyedArrayType;
-use AliAslani\Scramble\Support\Type\ObjectType;
-use AliAslani\Scramble\Support\Type\Reference\MethodCallReferenceType;
-use AliAslani\Scramble\Support\Type\Type;
-use AliAslani\Scramble\Support\TypeManagers\JsonApiResourceTypeManager;
+use AliAslani\Apilex\Infer\Scope\GlobalScope;
+use AliAslani\Apilex\Infer\Services\ReferenceTypeResolver;
+use AliAslani\Apilex\Reflection\ReflectionJsonApiResource;
+use AliAslani\Apilex\Support\Generator\ClassBasedReference;
+use AliAslani\Apilex\Support\Generator\Reference;
+use AliAslani\Apilex\Support\Generator\Types as OpenApiType;
+use AliAslani\Apilex\Support\InferExtensions\JsonApiResourceMethodReturnTypeExtension;
+use AliAslani\Apilex\Support\Type\ArrayItemType_;
+use AliAslani\Apilex\Support\Type\ArrayType;
+use AliAslani\Apilex\Support\Type\FunctionType;
+use AliAslani\Apilex\Support\Type\Generic;
+use AliAslani\Apilex\Support\Type\KeyedArrayType;
+use AliAslani\Apilex\Support\Type\ObjectType;
+use AliAslani\Apilex\Support\Type\Reference\MethodCallReferenceType;
+use AliAslani\Apilex\Support\Type\Type;
+use AliAslani\Apilex\Support\TypeManagers\JsonApiResourceTypeManager;
 use Illuminate\Http\Resources\JsonApi\JsonApiResource;
 
 class JsonApiResourceTypeToSchema extends JsonResourceTypeToSchema

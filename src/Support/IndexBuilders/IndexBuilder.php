@@ -1,8 +1,8 @@
 <?php
 
-namespace AliAslani\Scramble\Support\IndexBuilders;
+namespace AliAslani\Apilex\Support\IndexBuilders;
 
-use AliAslani\Scramble\Infer\Scope\Scope;
+use AliAslani\Apilex\Infer\Scope\Scope;
 use PhpParser\Node;
 
 /**

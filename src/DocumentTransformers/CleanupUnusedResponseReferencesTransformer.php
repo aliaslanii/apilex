@@ -1,10 +1,10 @@
 <?php
 
-namespace AliAslani\Scramble\DocumentTransformers;
+namespace AliAslani\Apilex\DocumentTransformers;
 
-use AliAslani\Scramble\Contracts\DocumentTransformer;
-use AliAslani\Scramble\OpenApiContext;
-use AliAslani\Scramble\Support\Generator\OpenApi;
+use AliAslani\Apilex\Contracts\DocumentTransformer;
+use AliAslani\Apilex\OpenApiContext;
+use AliAslani\Apilex\Support\Generator\OpenApi;
 use Illuminate\Support\Str;
 
 class CleanupUnusedResponseReferencesTransformer implements DocumentTransformer

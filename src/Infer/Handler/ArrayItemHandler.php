@@ -1,10 +1,10 @@
 <?php
 
-namespace AliAslani\Scramble\Infer\Handler;
+namespace AliAslani\Apilex\Infer\Handler;
 
-use AliAslani\Scramble\Infer\Scope\Scope;
-use AliAslani\Scramble\Support\OperationExtensions\RulesEvaluator\ConstFetchEvaluator;
-use AliAslani\Scramble\Support\Type\ArrayItemType_;
+use AliAslani\Apilex\Infer\Scope\Scope;
+use AliAslani\Apilex\Support\OperationExtensions\RulesEvaluator\ConstFetchEvaluator;
+use AliAslani\Apilex\Support\Type\ArrayItemType_;
 use PhpParser\ConstExprEvaluationException;
 use PhpParser\ConstExprEvaluator;
 use PhpParser\Node;

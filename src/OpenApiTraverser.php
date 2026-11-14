@@ -1,6 +1,6 @@
 <?php
 
-namespace AliAslani\Scramble;
+namespace AliAslani\Apilex;
 
 use Illuminate\Support\Str;
 

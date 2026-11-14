@@ -1,6 +1,6 @@
 <?php
 
-namespace AliAslani\Scramble\Infer\Contracts;
+namespace AliAslani\Apilex\Infer\Contracts;
 
 interface ClassDefinitionBuilder
 {

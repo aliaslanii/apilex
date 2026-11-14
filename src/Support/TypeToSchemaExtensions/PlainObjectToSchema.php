@@ -1,24 +1,24 @@
 <?php
 
-namespace AliAslani\Scramble\Support\TypeToSchemaExtensions;
+namespace AliAslani\Apilex\Support\TypeToSchemaExtensions;
 
-use AliAslani\Scramble\Attributes\Hidden;
-use AliAslani\Scramble\Extensions\TypeToSchemaExtension;
-use AliAslani\Scramble\Infer;
-use AliAslani\Scramble\Infer\Contracts\ClassDefinition;
-use AliAslani\Scramble\Infer\Definition\AttributeDefinition;
-use AliAslani\Scramble\Infer\Definition\PropertyVisibility;
-use AliAslani\Scramble\Infer\Scope\GlobalScope;
-use AliAslani\Scramble\Infer\Services\ReferenceTypeResolver;
-use AliAslani\Scramble\Support\Generator\ClassBasedReference;
-use AliAslani\Scramble\Support\Generator\Reference;
-use AliAslani\Scramble\Support\Generator\Types\Type as OpenApiType;
-use AliAslani\Scramble\Support\Type\ArrayItemType_;
-use AliAslani\Scramble\Support\Type\KeyedArrayType;
-use AliAslani\Scramble\Support\Type\ObjectType;
-use AliAslani\Scramble\Support\Type\Reference\MethodCallReferenceType;
-use AliAslani\Scramble\Support\Type\Reference\PropertyFetchReferenceType;
-use AliAslani\Scramble\Support\Type\Type;
+use AliAslani\Apilex\Attributes\Hidden;
+use AliAslani\Apilex\Extensions\TypeToSchemaExtension;
+use AliAslani\Apilex\Infer;
+use AliAslani\Apilex\Infer\Contracts\ClassDefinition;
+use AliAslani\Apilex\Infer\Definition\AttributeDefinition;
+use AliAslani\Apilex\Infer\Definition\PropertyVisibility;
+use AliAslani\Apilex\Infer\Scope\GlobalScope;
+use AliAslani\Apilex\Infer\Services\ReferenceTypeResolver;
+use AliAslani\Apilex\Support\Generator\ClassBasedReference;
+use AliAslani\Apilex\Support\Generator\Reference;
+use AliAslani\Apilex\Support\Generator\Types\Type as OpenApiType;
+use AliAslani\Apilex\Support\Type\ArrayItemType_;
+use AliAslani\Apilex\Support\Type\KeyedArrayType;
+use AliAslani\Apilex\Support\Type\ObjectType;
+use AliAslani\Apilex\Support\Type\Reference\MethodCallReferenceType;
+use AliAslani\Apilex\Support\Type\Reference\PropertyFetchReferenceType;
+use AliAslani\Apilex\Support\Type\Type;
 use ReflectionClass;
 use stdClass;
 use Symfony\Component\HttpFoundation\Response;

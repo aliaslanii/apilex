@@ -1,6 +1,6 @@
 <?php
 
-namespace AliAslani\Scramble\Support\RuleTransforming;
+namespace AliAslani\Apilex\Support\RuleTransforming;
 
 /**
  * @template-covariant TRule of string|object = string|object

@@ -1,6 +1,6 @@
 <?php
 
-namespace AliAslani\Scramble\Attributes;
+namespace AliAslani\Apilex\Attributes;
 
 use Attribute;
 

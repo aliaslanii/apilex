@@ -1,12 +1,12 @@
 <?php
 
-namespace AliAslani\Scramble\Infer\Extensions;
+namespace AliAslani\Apilex\Infer\Extensions;
 
-use AliAslani\Scramble\Infer\Extensions\Event\AnyMethodCallEvent;
-use AliAslani\Scramble\Infer\Extensions\Event\ReferenceResolutionEvent;
-use AliAslani\Scramble\Infer\Extensions\Event\SideEffectCallEvent;
-use AliAslani\Scramble\Support\Type\ObjectType;
-use AliAslani\Scramble\Support\Type\Type;
+use AliAslani\Apilex\Infer\Extensions\Event\AnyMethodCallEvent;
+use AliAslani\Apilex\Infer\Extensions\Event\ReferenceResolutionEvent;
+use AliAslani\Apilex\Infer\Extensions\Event\SideEffectCallEvent;
+use AliAslani\Apilex\Support\Type\ObjectType;
+use AliAslani\Apilex\Support\Type\Type;
 
 class ExtensionsBroker
 {

@@ -1,8 +1,8 @@
 <?php
 
-namespace AliAslani\Scramble\Configuration;
+namespace AliAslani\Apilex\Configuration;
 
-use AliAslani\Scramble\Enums\JsonApiArraySerialization;
+use AliAslani\Apilex\Enums\JsonApiArraySerialization;
 use Illuminate\Http\Resources\JsonApi\JsonApiResource;
 
 class JsonApiConfig

@@ -1,15 +1,15 @@
 <?php
 
-namespace AliAslani\Scramble\Infer\Handler;
+namespace AliAslani\Apilex\Infer\Handler;
 
-use AliAslani\Scramble\Infer\Definition\FunctionLikeAstDefinition;
-use AliAslani\Scramble\Infer\Definition\FunctionLikeDefinition;
-use AliAslani\Scramble\Infer\DefinitionBuilders\FunctionLikeDeclarationAstDefinitionBuilder;
-use AliAslani\Scramble\Infer\DefinitionBuilders\FunctionLikeDeclarationPhpDocDefinitionBuilder;
-use AliAslani\Scramble\Infer\Scope\Scope;
-use AliAslani\Scramble\Support\Type\FunctionType;
-use AliAslani\Scramble\Support\Type\TemplateType;
-use AliAslani\Scramble\Support\Type\TypeHelper;
+use AliAslani\Apilex\Infer\Definition\FunctionLikeAstDefinition;
+use AliAslani\Apilex\Infer\Definition\FunctionLikeDefinition;
+use AliAslani\Apilex\Infer\DefinitionBuilders\FunctionLikeDeclarationAstDefinitionBuilder;
+use AliAslani\Apilex\Infer\DefinitionBuilders\FunctionLikeDeclarationPhpDocDefinitionBuilder;
+use AliAslani\Apilex\Infer\Scope\Scope;
+use AliAslani\Apilex\Support\Type\FunctionType;
+use AliAslani\Apilex\Support\Type\TemplateType;
+use AliAslani\Apilex\Support\Type\TypeHelper;
 use Illuminate\Support\Str;
 use PhpParser\Node;
 use PhpParser\Node\FunctionLike;

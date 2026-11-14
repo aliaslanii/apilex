@@ -1,11 +1,11 @@
 <?php
 
-namespace AliAslani\Scramble\Support\OperationExtensions\ParameterExtractor;
+namespace AliAslani\Apilex\Support\OperationExtensions\ParameterExtractor;
 
-use AliAslani\Scramble\Support\Generator\TypeTransformer;
-use AliAslani\Scramble\Support\OperationExtensions\RequestBodyExtension;
-use AliAslani\Scramble\Support\OperationExtensions\RulesExtractor\ParametersExtractionResult;
-use AliAslani\Scramble\Support\RouteInfo;
+use AliAslani\Apilex\Support\Generator\TypeTransformer;
+use AliAslani\Apilex\Support\OperationExtensions\RequestBodyExtension;
+use AliAslani\Apilex\Support\OperationExtensions\RulesExtractor\ParametersExtractionResult;
+use AliAslani\Apilex\Support\RouteInfo;
 
 class MethodCallsParametersExtractor implements ParameterExtractor
 {

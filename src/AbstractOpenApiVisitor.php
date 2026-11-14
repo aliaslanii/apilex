@@ -1,6 +1,6 @@
 <?php
 
-namespace AliAslani\Scramble;
+namespace AliAslani\Apilex;
 
 class AbstractOpenApiVisitor implements OpenApiVisitor
 {

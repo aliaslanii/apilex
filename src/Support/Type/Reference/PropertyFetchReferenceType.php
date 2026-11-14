@@ -1,8 +1,8 @@
 <?php
 
-namespace AliAslani\Scramble\Support\Type\Reference;
+namespace AliAslani\Apilex\Support\Type\Reference;
 
-use AliAslani\Scramble\Support\Type\Type;
+use AliAslani\Apilex\Support\Type\Type;
 
 class PropertyFetchReferenceType extends AbstractReferenceType
 {

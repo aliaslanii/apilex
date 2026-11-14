@@ -1,12 +1,12 @@
 <?php
 
-namespace AliAslani\Scramble\Support\TypeToSchemaExtensions;
+namespace AliAslani\Apilex\Support\TypeToSchemaExtensions;
 
-use AliAslani\Scramble\Extensions\TypeToSchemaExtension;
-use AliAslani\Scramble\Support\Generator\Response;
-use AliAslani\Scramble\Support\Type\Generic;
-use AliAslani\Scramble\Support\Type\Type;
-use AliAslani\Scramble\Support\Type\VoidType;
+use AliAslani\Apilex\Extensions\TypeToSchemaExtension;
+use AliAslani\Apilex\Support\Generator\Response;
+use AliAslani\Apilex\Support\Type\Generic;
+use AliAslani\Apilex\Support\Type\Type;
+use AliAslani\Apilex\Support\Type\VoidType;
 
 class VoidTypeToSchema extends TypeToSchemaExtension
 {

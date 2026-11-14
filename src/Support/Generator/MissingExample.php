@@ -1,6 +1,6 @@
 <?php
 
-namespace AliAslani\Scramble\Support\Generator;
+namespace AliAslani\Apilex\Support\Generator;
 
 /**
  * @deprecated Use MissingValue instead

@@ -1,18 +1,18 @@
 <?php
 
-namespace AliAslani\Scramble\Infer\SimpleTypeGetters;
+namespace AliAslani\Apilex\Infer\SimpleTypeGetters;
 
-use AliAslani\Scramble\Infer\Scope\Scope;
-use AliAslani\Scramble\Support\Type\GenericClassStringType;
-use AliAslani\Scramble\Support\Type\Literal\LiteralStringType;
-use AliAslani\Scramble\Support\Type\ObjectType;
-use AliAslani\Scramble\Support\Type\Reference\ConstFetchReferenceType;
-use AliAslani\Scramble\Support\Type\Reference\NewCallReferenceType;
-use AliAslani\Scramble\Support\Type\Reference\StaticReference;
-use AliAslani\Scramble\Support\Type\StringType;
-use AliAslani\Scramble\Support\Type\TemplateType;
-use AliAslani\Scramble\Support\Type\Type;
-use AliAslani\Scramble\Support\Type\UnknownType;
+use AliAslani\Apilex\Infer\Scope\Scope;
+use AliAslani\Apilex\Support\Type\GenericClassStringType;
+use AliAslani\Apilex\Support\Type\Literal\LiteralStringType;
+use AliAslani\Apilex\Support\Type\ObjectType;
+use AliAslani\Apilex\Support\Type\Reference\ConstFetchReferenceType;
+use AliAslani\Apilex\Support\Type\Reference\NewCallReferenceType;
+use AliAslani\Apilex\Support\Type\Reference\StaticReference;
+use AliAslani\Apilex\Support\Type\StringType;
+use AliAslani\Apilex\Support\Type\TemplateType;
+use AliAslani\Apilex\Support\Type\Type;
+use AliAslani\Apilex\Support\Type\UnknownType;
 use PhpParser\Node;
 
 class ClassConstFetchTypeGetter

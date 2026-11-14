@@ -1,13 +1,13 @@
 <?php
 
-namespace AliAslani\Scramble\Support\OperationExtensions\RulesEvaluator;
+namespace AliAslani\Apilex\Support\OperationExtensions\RulesEvaluator;
 
-use AliAslani\Scramble\Exceptions\RulesEvaluationException;
-use AliAslani\Scramble\Infer\Scope\Scope;
-use AliAslani\Scramble\Infer\Services\ReferenceTypeResolver;
-use AliAslani\Scramble\Support\Type\ArrayType;
-use AliAslani\Scramble\Support\Type\KeyedArrayType;
-use AliAslani\Scramble\Support\Type\Type;
+use AliAslani\Apilex\Exceptions\RulesEvaluationException;
+use AliAslani\Apilex\Infer\Scope\Scope;
+use AliAslani\Apilex\Infer\Services\ReferenceTypeResolver;
+use AliAslani\Apilex\Support\Type\ArrayType;
+use AliAslani\Apilex\Support\Type\KeyedArrayType;
+use AliAslani\Apilex\Support\Type\Type;
 use Illuminate\Http\Request;
 use Illuminate\Support\Optional;
 use Illuminate\Support\Str;
@@ -218,18 +218,18 @@ class NodeRulesEvaluator implements RulesEvaluator
      */
     private function evaluateWithScopedVariables(string $code, array $variables): mixed
     {
-        $runner = static function ($__scramble_code, $__scramble_vars) {
+        $runner = static function ($__apilex_code, $__apilex_vars) {
             $varsMap = [];
 
-            foreach ($__scramble_vars as $varName => $variable) {
+            foreach ($__apilex_vars as $varName => $variable) {
                 $varsMap['$'.$varName] = '$'.($newName = $varName.'__');
                 ${$newName} = $variable;
             }
 
-            /** @var string $__scramble_code */
-            $__scramble_code = Str::replace(array_keys($varsMap), array_values($varsMap), $__scramble_code); // @phpstan-ignore argument.templateType
+            /** @var string $__apilex_code */
+            $__apilex_code = Str::replace(array_keys($varsMap), array_values($varsMap), $__apilex_code); // @phpstan-ignore argument.templateType
 
-            return eval("return $__scramble_code;");
+            return eval("return $__apilex_code;");
         };
 
         return $runner($code, $variables);

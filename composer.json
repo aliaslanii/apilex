@@ -41,13 +41,12 @@
     },
     "autoload": {
         "psr-4": {
-            "AliAslani\\Scramble\\": "src",
-            "AliAslani\\Scramble\\Database\\Factories\\": "database/factories"
+            "AliAslani\\Apilex\\": "src"
         }
     },
     "autoload-dev": {
         "psr-4": {
-            "AliAslani\\Scramble\\Tests\\": "tests"
+            "AliAslani\\Apilex\\Tests\\": "tests"
         }
     },
     "scripts": {
@@ -66,7 +65,7 @@
     "extra": {
         "laravel": {
             "providers": [
-                "AliAslani\\Scramble\\ScrambleServiceProvider"
+                "AliAslani\\Apilex\\ApilexServiceProvider"
             ]
         }
     },

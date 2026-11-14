@@ -1,10 +1,10 @@
 <?php
 
-namespace AliAslani\Scramble\Infer\Definition;
+namespace AliAslani\Apilex\Infer\Definition;
 
-use AliAslani\Scramble\Infer\Contracts\ClassDefinition as ClassDefinitionContract;
-use AliAslani\Scramble\Infer\Definition\ClassDefinition as ClassDefinitionData;
-use AliAslani\Scramble\Infer\DefinitionBuilders\FunctionLikeReflectionDefinitionBuilder;
+use AliAslani\Apilex\Infer\Contracts\ClassDefinition as ClassDefinitionContract;
+use AliAslani\Apilex\Infer\Definition\ClassDefinition as ClassDefinitionData;
+use AliAslani\Apilex\Infer\DefinitionBuilders\FunctionLikeReflectionDefinitionBuilder;
 use ReflectionClass;
 use ReflectionException;
 

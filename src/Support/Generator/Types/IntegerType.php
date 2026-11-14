@@ -1,6 +1,6 @@
 <?php
 
-namespace AliAslani\Scramble\Support\Generator\Types;
+namespace AliAslani\Apilex\Support\Generator\Types;
 
 class IntegerType extends NumberType
 {

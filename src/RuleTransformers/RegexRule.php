@@ -1,11 +1,11 @@
 <?php
 
-namespace AliAslani\Scramble\RuleTransformers;
+namespace AliAslani\Apilex\RuleTransformers;
 
-use AliAslani\Scramble\Contracts\RuleTransformer;
-use AliAslani\Scramble\Support\Generator\Types\Type;
-use AliAslani\Scramble\Support\RuleTransforming\NormalizedRule;
-use AliAslani\Scramble\Support\RuleTransforming\RuleTransformerContext;
+use AliAslani\Apilex\Contracts\RuleTransformer;
+use AliAslani\Apilex\Support\Generator\Types\Type;
+use AliAslani\Apilex\Support\RuleTransforming\NormalizedRule;
+use AliAslani\Apilex\Support\RuleTransforming\RuleTransformerContext;
 
 class RegexRule implements RuleTransformer
 {

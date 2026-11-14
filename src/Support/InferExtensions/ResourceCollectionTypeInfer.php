@@ -1,16 +1,16 @@
 <?php
 
-namespace AliAslani\Scramble\Support\InferExtensions;
+namespace AliAslani\Apilex\Support\InferExtensions;
 
-use AliAslani\Scramble\Infer\Extensions\Event\MethodCallEvent;
-use AliAslani\Scramble\Infer\Extensions\MethodReturnTypeExtension;
-use AliAslani\Scramble\Infer\Scope\Index;
-use AliAslani\Scramble\Support\Type\ArrayType;
-use AliAslani\Scramble\Support\Type\Generic;
-use AliAslani\Scramble\Support\Type\ObjectType;
-use AliAslani\Scramble\Support\Type\Type;
-use AliAslani\Scramble\Support\Type\UnknownType;
-use AliAslani\Scramble\Support\TypeManagers\ResourceCollectionTypeManager;
+use AliAslani\Apilex\Infer\Extensions\Event\MethodCallEvent;
+use AliAslani\Apilex\Infer\Extensions\MethodReturnTypeExtension;
+use AliAslani\Apilex\Infer\Scope\Index;
+use AliAslani\Apilex\Support\Type\ArrayType;
+use AliAslani\Apilex\Support\Type\Generic;
+use AliAslani\Apilex\Support\Type\ObjectType;
+use AliAslani\Apilex\Support\Type\Type;
+use AliAslani\Apilex\Support\Type\UnknownType;
+use AliAslani\Apilex\Support\TypeManagers\ResourceCollectionTypeManager;
 use Illuminate\Http\Resources\Json\ResourceCollection;
 
 class ResourceCollectionTypeInfer implements MethodReturnTypeExtension

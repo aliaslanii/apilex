@@ -1,11 +1,11 @@
 <?php
 
-namespace AliAslani\Scramble\Support;
+namespace AliAslani\Apilex\Support;
 
-use AliAslani\Scramble\Infer\Services\FileNameResolver;
-use AliAslani\Scramble\PhpDoc\PhpDocParser;
-use AliAslani\Scramble\PhpDoc\PhpDocTypeWalker;
-use AliAslani\Scramble\PhpDoc\ResolveFqnPhpDocTypeVisitor;
+use AliAslani\Apilex\Infer\Services\FileNameResolver;
+use AliAslani\Apilex\PhpDoc\PhpDocParser;
+use AliAslani\Apilex\PhpDoc\PhpDocTypeWalker;
+use AliAslani\Apilex\PhpDoc\ResolveFqnPhpDocTypeVisitor;
 use Illuminate\Support\Str;
 use PHPStan\PhpDocParser\Ast\PhpDoc\PhpDocNode;
 use PHPStan\PhpDocParser\Ast\PhpDoc\PhpDocTextNode;
@@ -56,7 +56,7 @@ class PhpDoc
                 ...$node->getUsesTagValues(),
                 ...$node->getReturnTagValues(),
                 ...$node->getReturnTagValues('@response'),
-                ...$node->getReturnTagValues('@scramble-return'),
+                ...$node->getReturnTagValues('@apilex-return'),
                 ...$node->getVarTagValues(),
                 ...$node->getThrowsTagValues(),
                 ...$node->getPropertyTagValues(),

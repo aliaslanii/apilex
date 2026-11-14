@@ -1,19 +1,19 @@
 <?php
 
-namespace AliAslani\Scramble\Support\InferExtensions;
+namespace AliAslani\Apilex\Support\InferExtensions;
 
-use AliAslani\Scramble\Infer\Extensions\AfterClassDefinitionCreatedExtension;
-use AliAslani\Scramble\Infer\Extensions\Event\ClassDefinitionCreatedEvent;
-use AliAslani\Scramble\Support\PhpDoc;
-use AliAslani\Scramble\Support\Type\ArrayItemType_;
-use AliAslani\Scramble\Support\Type\ArrayType;
-use AliAslani\Scramble\Support\Type\FunctionType;
-use AliAslani\Scramble\Support\Type\IntegerRangeType;
-use AliAslani\Scramble\Support\Type\KeyedArrayType;
-use AliAslani\Scramble\Support\Type\NullType;
-use AliAslani\Scramble\Support\Type\StringType;
-use AliAslani\Scramble\Support\Type\TemplateType;
-use AliAslani\Scramble\Support\Type\Union;
+use AliAslani\Apilex\Infer\Extensions\AfterClassDefinitionCreatedExtension;
+use AliAslani\Apilex\Infer\Extensions\Event\ClassDefinitionCreatedEvent;
+use AliAslani\Apilex\Support\PhpDoc;
+use AliAslani\Apilex\Support\Type\ArrayItemType_;
+use AliAslani\Apilex\Support\Type\ArrayType;
+use AliAslani\Apilex\Support\Type\FunctionType;
+use AliAslani\Apilex\Support\Type\IntegerRangeType;
+use AliAslani\Apilex\Support\Type\KeyedArrayType;
+use AliAslani\Apilex\Support\Type\NullType;
+use AliAslani\Apilex\Support\Type\StringType;
+use AliAslani\Apilex\Support\Type\TemplateType;
+use AliAslani\Apilex\Support\Type\Union;
 use Illuminate\Pagination\Paginator;
 
 class AfterPaginatorDefinitionCreatedExtension implements AfterClassDefinitionCreatedExtension

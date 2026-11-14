@@ -1,28 +1,28 @@
 <?php
 
-namespace AliAslani\Scramble;
+namespace AliAslani\Apilex;
 
-use AliAslani\Scramble\Attributes\Api;
-use AliAslani\Scramble\Attributes\ExcludeAllRoutesFromDocs;
-use AliAslani\Scramble\Attributes\ExcludeRouteFromDocs;
-use AliAslani\Scramble\Configuration\SecurityDocumentationContext;
-use AliAslani\Scramble\Contracts\DocumentTransformer;
-use AliAslani\Scramble\Exceptions\RouteAware;
-use AliAslani\Scramble\OpenApiVisitor\SchemaEnforceVisitor;
-use AliAslani\Scramble\Support\ContainerUtils;
-use AliAslani\Scramble\Support\Generator\Components;
-use AliAslani\Scramble\Support\Generator\InfoObject;
-use AliAslani\Scramble\Support\Generator\OpenApi;
-use AliAslani\Scramble\Support\Generator\Operation;
-use AliAslani\Scramble\Support\Generator\Path;
-use AliAslani\Scramble\Support\Generator\Reference;
-use AliAslani\Scramble\Support\Generator\Server;
-use AliAslani\Scramble\Support\Generator\TypeTransformer;
-use AliAslani\Scramble\Support\Generator\UniqueNameOptions;
-use AliAslani\Scramble\Support\Generator\UniqueNamesOptionsCollection;
-use AliAslani\Scramble\Support\OperationBuilder;
-use AliAslani\Scramble\Support\RouteInfo;
-use AliAslani\Scramble\Support\ServerFactory;
+use AliAslani\Apilex\Attributes\Api;
+use AliAslani\Apilex\Attributes\ExcludeAllRoutesFromDocs;
+use AliAslani\Apilex\Attributes\ExcludeRouteFromDocs;
+use AliAslani\Apilex\Configuration\SecurityDocumentationContext;
+use AliAslani\Apilex\Contracts\DocumentTransformer;
+use AliAslani\Apilex\Exceptions\RouteAware;
+use AliAslani\Apilex\OpenApiVisitor\SchemaEnforceVisitor;
+use AliAslani\Apilex\Support\ContainerUtils;
+use AliAslani\Apilex\Support\Generator\Components;
+use AliAslani\Apilex\Support\Generator\InfoObject;
+use AliAslani\Apilex\Support\Generator\OpenApi;
+use AliAslani\Apilex\Support\Generator\Operation;
+use AliAslani\Apilex\Support\Generator\Path;
+use AliAslani\Apilex\Support\Generator\Reference;
+use AliAslani\Apilex\Support\Generator\Server;
+use AliAslani\Apilex\Support\Generator\TypeTransformer;
+use AliAslani\Apilex\Support\Generator\UniqueNameOptions;
+use AliAslani\Apilex\Support\Generator\UniqueNamesOptionsCollection;
+use AliAslani\Apilex\Support\OperationBuilder;
+use AliAslani\Apilex\Support\RouteInfo;
+use AliAslani\Apilex\Support\ServerFactory;
 use Closure;
 use Illuminate\Routing\Route;
 use Illuminate\Support\Arr;
@@ -54,7 +54,7 @@ class Generator
 
     public function __invoke(?GeneratorConfig $config = null)
     {
-        $config ??= Scramble::getGeneratorConfig(Scramble::DEFAULT_API);
+        $config ??= Apilex::getGeneratorConfig(Apilex::DEFAULT_API);
 
         $routes = $this->getRoutes($config);
         $config = $this->configureSecurityStrategy($routes, $config);
@@ -233,7 +233,7 @@ class Generator
                 return $onlyRoutes->count() ? $onlyRoutes : $c;
             })
             ->filter(function (Route $route) {
-                return ! ($name = $route->getAction('as')) || ! Str::startsWith($name, 'scramble');
+                return ! ($name = $route->getAction('as')) || ! Str::startsWith($name, 'apilex');
             })
             ->filter($config->routes())
             ->filter(function (Route $route) use ($config) {
@@ -296,11 +296,11 @@ class Generator
      */
     private function ensureRegisteredApiNames(array $apiNames): void
     {
-        $registeredApis = array_keys(Scramble::getConfigurationsInstance()->all());
+        $registeredApis = array_keys(Apilex::getConfigurationsInstance()->all());
 
         foreach ($apiNames as $apiName) {
             if (! in_array($apiName, $registeredApis, true)) {
-                throw new LogicException("$apiName API is not registered. Register the API using `Scramble::registerApi` first.");
+                throw new LogicException("$apiName API is not registered. Register the API using `Apilex::registerApi` first.");
             }
         }
     }
@@ -333,7 +333,7 @@ class Generator
 
     private function ensureSchemaTypes(Route $route, Operation $operation): void
     {
-        if (! Scramble::getSchemaValidator()->hasRules()) {
+        if (! Apilex::getSchemaValidator()->hasRules()) {
             return;
         }
 

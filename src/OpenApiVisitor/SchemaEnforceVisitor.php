@@ -1,14 +1,14 @@
 <?php
 
-namespace AliAslani\Scramble\OpenApiVisitor;
+namespace AliAslani\Apilex\OpenApiVisitor;
 
-use AliAslani\Scramble\AbstractOpenApiVisitor;
-use AliAslani\Scramble\Exceptions\InvalidSchema;
-use AliAslani\Scramble\Exceptions\RouteAware;
-use AliAslani\Scramble\OpenApiTraverser;
-use AliAslani\Scramble\Scramble;
-use AliAslani\Scramble\Support\Generator\Reference;
-use AliAslani\Scramble\Support\Generator\Types\Type;
+use AliAslani\Apilex\AbstractOpenApiVisitor;
+use AliAslani\Apilex\Apilex;
+use AliAslani\Apilex\Exceptions\InvalidSchema;
+use AliAslani\Apilex\Exceptions\RouteAware;
+use AliAslani\Apilex\OpenApiTraverser;
+use AliAslani\Apilex\Support\Generator\Reference;
+use AliAslani\Apilex\Support\Generator\Types\Type;
 use Illuminate\Routing\Route;
 
 class SchemaEnforceVisitor extends AbstractOpenApiVisitor
@@ -47,7 +47,7 @@ class SchemaEnforceVisitor extends AbstractOpenApiVisitor
     {
         $exceptions = [];
         try {
-            $exceptions = Scramble::getSchemaValidator()->validate(
+            $exceptions = Apilex::getSchemaValidator()->validate(
                 $object,
                 implode('/', array_map(OpenApiTraverser::normalizeJsonPointerReferenceToken(...), $path)),
             );

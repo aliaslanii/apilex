@@ -1,14 +1,14 @@
 <?php
 
-namespace AliAslani\Scramble\Configuration;
+namespace AliAslani\Apilex\Configuration;
 
-use AliAslani\Scramble\Contracts\OperationTransformer;
-use AliAslani\Scramble\Support\OperationExtensions\DeprecationExtension;
-use AliAslani\Scramble\Support\OperationExtensions\ErrorResponsesExtension;
-use AliAslani\Scramble\Support\OperationExtensions\RequestBodyExtension;
-use AliAslani\Scramble\Support\OperationExtensions\RequestEssentialsExtension;
-use AliAslani\Scramble\Support\OperationExtensions\ResponseExtension;
-use AliAslani\Scramble\Support\OperationExtensions\ResponseHeadersExtension;
+use AliAslani\Apilex\Contracts\OperationTransformer;
+use AliAslani\Apilex\Support\OperationExtensions\DeprecationExtension;
+use AliAslani\Apilex\Support\OperationExtensions\ErrorResponsesExtension;
+use AliAslani\Apilex\Support\OperationExtensions\RequestBodyExtension;
+use AliAslani\Apilex\Support\OperationExtensions\RequestEssentialsExtension;
+use AliAslani\Apilex\Support\OperationExtensions\ResponseExtension;
+use AliAslani\Apilex\Support\OperationExtensions\ResponseHeadersExtension;
 use Illuminate\Support\Arr;
 
 class OperationTransformers

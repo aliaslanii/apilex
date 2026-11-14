@@ -1,12 +1,12 @@
 <?php
 
-namespace AliAslani\Scramble\Infer\Services;
+namespace AliAslani\Apilex\Infer\Services;
 
-use AliAslani\Scramble\Infer\Context;
-use AliAslani\Scramble\Infer\Extensions\Event\ReferenceResolutionEvent;
-use AliAslani\Scramble\Support\Type\AbstractTypeVisitor;
-use AliAslani\Scramble\Support\Type\Contracts\LateResolvingType;
-use AliAslani\Scramble\Support\Type\Type;
+use AliAslani\Apilex\Infer\Context;
+use AliAslani\Apilex\Infer\Extensions\Event\ReferenceResolutionEvent;
+use AliAslani\Apilex\Support\Type\AbstractTypeVisitor;
+use AliAslani\Apilex\Support\Type\Contracts\LateResolvingType;
+use AliAslani\Apilex\Support\Type\Type;
 
 class LateTypeResolvingTypeVisitor extends AbstractTypeVisitor
 {

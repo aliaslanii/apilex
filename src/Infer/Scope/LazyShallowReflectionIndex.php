@@ -1,12 +1,12 @@
 <?php
 
-namespace AliAslani\Scramble\Infer\Scope;
+namespace AliAslani\Apilex\Infer\Scope;
 
-use AliAslani\Scramble\Infer\Contracts\ClassDefinition as ClassDefinitionContract;
-use AliAslani\Scramble\Infer\Contracts\Index as IndexContract;
-use AliAslani\Scramble\Infer\Definition\FunctionLikeDefinition;
-use AliAslani\Scramble\Infer\DefinitionBuilders\FunctionLikeReflectionDefinitionBuilder;
-use AliAslani\Scramble\Infer\DefinitionBuilders\LazyClassReflectionDefinitionBuilder;
+use AliAslani\Apilex\Infer\Contracts\ClassDefinition as ClassDefinitionContract;
+use AliAslani\Apilex\Infer\Contracts\Index as IndexContract;
+use AliAslani\Apilex\Infer\Definition\FunctionLikeDefinition;
+use AliAslani\Apilex\Infer\DefinitionBuilders\FunctionLikeReflectionDefinitionBuilder;
+use AliAslani\Apilex\Infer\DefinitionBuilders\LazyClassReflectionDefinitionBuilder;
 use ReflectionClass;
 use ReflectionException;
 use ReflectionFunction;

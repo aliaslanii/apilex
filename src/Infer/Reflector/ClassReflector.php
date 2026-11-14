@@ -1,9 +1,9 @@
 <?php
 
-namespace AliAslani\Scramble\Infer\Reflector;
+namespace AliAslani\Apilex\Infer\Reflector;
 
-use AliAslani\Scramble\Infer\Services\FileNameResolver;
-use AliAslani\Scramble\Infer\Services\FileParser;
+use AliAslani\Apilex\Infer\Services\FileNameResolver;
+use AliAslani\Apilex\Infer\Services\FileParser;
 use PhpParser\NameContext;
 use ReflectionClass;
 use RuntimeException;

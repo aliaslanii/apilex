@@ -1,8 +1,8 @@
 <?php
 
-namespace AliAslani\Scramble\Support\RuleTransforming;
+namespace AliAslani\Apilex\Support\RuleTransforming;
 
-use AliAslani\Scramble\Support\Generator\Types\Type;
+use AliAslani\Apilex\Support\Generator\Types\Type;
 use OutOfBoundsException;
 
 class SchemaBag

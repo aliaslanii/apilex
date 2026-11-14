@@ -1,23 +1,23 @@
 <?php
 
-namespace AliAslani\Scramble\Support\OperationExtensions;
+namespace AliAslani\Apilex\Support\OperationExtensions;
 
-use AliAslani\Scramble\Attributes\Endpoint;
-use AliAslani\Scramble\Attributes\Group;
-use AliAslani\Scramble\Extensions\OperationExtension;
-use AliAslani\Scramble\GeneratorConfig;
-use AliAslani\Scramble\Infer;
-use AliAslani\Scramble\OpenApiContext;
-use AliAslani\Scramble\Reflection\ReflectionRoute;
-use AliAslani\Scramble\Scramble;
-use AliAslani\Scramble\Support\Generator\OpenApi;
-use AliAslani\Scramble\Support\Generator\Operation;
-use AliAslani\Scramble\Support\Generator\Server;
-use AliAslani\Scramble\Support\Generator\TypeTransformer;
-use AliAslani\Scramble\Support\Generator\UniqueNameOptions;
-use AliAslani\Scramble\Support\PhpDoc;
-use AliAslani\Scramble\Support\RouteInfo;
-use AliAslani\Scramble\Support\ServerFactory;
+use AliAslani\Apilex\Apilex;
+use AliAslani\Apilex\Attributes\Endpoint;
+use AliAslani\Apilex\Attributes\Group;
+use AliAslani\Apilex\Extensions\OperationExtension;
+use AliAslani\Apilex\GeneratorConfig;
+use AliAslani\Apilex\Infer;
+use AliAslani\Apilex\OpenApiContext;
+use AliAslani\Apilex\Reflection\ReflectionRoute;
+use AliAslani\Apilex\Support\Generator\OpenApi;
+use AliAslani\Apilex\Support\Generator\Operation;
+use AliAslani\Apilex\Support\Generator\Server;
+use AliAslani\Apilex\Support\Generator\TypeTransformer;
+use AliAslani\Apilex\Support\Generator\UniqueNameOptions;
+use AliAslani\Apilex\Support\PhpDoc;
+use AliAslani\Apilex\Support\RouteInfo;
+use AliAslani\Apilex\Support\ServerFactory;
 use Illuminate\Routing\Route;
 use Illuminate\Support\Arr;
 use Illuminate\Support\Collection;
@@ -99,7 +99,7 @@ class RequestEssentialsExtension extends OperationExtension
 
         $pathAliases = ReflectionRoute::createFromRoute($routeInfo->route)->getSignatureParametersMap();
 
-        $tagResolver = Scramble::$tagResolver ?? fn () => $this->getDefaultTags($operation, $routeInfo);
+        $tagResolver = Apilex::$tagResolver ?? fn () => $this->getDefaultTags($operation, $routeInfo);
 
         $uriWithoutOptionalParams = Str::replace('?}', '}', $routeInfo->route->uri);
 

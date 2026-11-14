@@ -1,22 +1,22 @@
 <?php
 
-namespace AliAslani\Scramble\Support\OperationExtensions\ParameterExtractor;
+namespace AliAslani\Apilex\Support\OperationExtensions\ParameterExtractor;
 
-use AliAslani\Scramble\PhpDoc\PhpDocTypeHelper;
-use AliAslani\Scramble\Reflection\ReflectionRoute;
-use AliAslani\Scramble\Support\Generator\Parameter;
-use AliAslani\Scramble\Support\Generator\Schema;
-use AliAslani\Scramble\Support\Generator\Types\StringType;
-use AliAslani\Scramble\Support\Generator\Types\Type;
-use AliAslani\Scramble\Support\Generator\TypeTransformer;
-use AliAslani\Scramble\Support\OperationExtensions\RulesExtractor\ParametersExtractionResult;
-use AliAslani\Scramble\Support\RouteInfo;
-use AliAslani\Scramble\Support\Type\IntegerType;
-use AliAslani\Scramble\Support\Type\ObjectType;
-use AliAslani\Scramble\Support\Type\Type as InferType;
-use AliAslani\Scramble\Support\Type\TypeHelper;
-use AliAslani\Scramble\Support\Type\Union;
-use AliAslani\Scramble\Support\Type\UnknownType;
+use AliAslani\Apilex\PhpDoc\PhpDocTypeHelper;
+use AliAslani\Apilex\Reflection\ReflectionRoute;
+use AliAslani\Apilex\Support\Generator\Parameter;
+use AliAslani\Apilex\Support\Generator\Schema;
+use AliAslani\Apilex\Support\Generator\Types\StringType;
+use AliAslani\Apilex\Support\Generator\Types\Type;
+use AliAslani\Apilex\Support\Generator\TypeTransformer;
+use AliAslani\Apilex\Support\OperationExtensions\RulesExtractor\ParametersExtractionResult;
+use AliAslani\Apilex\Support\RouteInfo;
+use AliAslani\Apilex\Support\Type\IntegerType;
+use AliAslani\Apilex\Support\Type\ObjectType;
+use AliAslani\Apilex\Support\Type\Type as InferType;
+use AliAslani\Apilex\Support\Type\TypeHelper;
+use AliAslani\Apilex\Support\Type\Union;
+use AliAslani\Apilex\Support\Type\UnknownType;
 use Illuminate\Contracts\Container\BindingResolutionException;
 use Illuminate\Database\Eloquent\Concerns\HasUuids;
 use Illuminate\Database\Eloquent\Concerns\HasVersion4Uuids;
@@ -110,7 +110,7 @@ class PathParametersExtractor implements ParameterExtractor
 
         $simplifiedType = Union::wrap(array_map(
             fn (InferType $t) => $t instanceof ObjectType
-                ? (enum_exists($t->name) ? $t : new \AliAslani\Scramble\Support\Type\StringType)
+                ? (enum_exists($t->name) ? $t : new \AliAslani\Apilex\Support\Type\StringType)
                 : $t,
             $type instanceof Union ? $type->types : [$type],
         ));
@@ -123,7 +123,7 @@ class PathParametersExtractor implements ParameterExtractor
             $schemaType->setAttribute('isModelId', true);
         }
 
-        if ($schemaType instanceof \AliAslani\Scramble\Support\Generator\Types\UnknownType) {
+        if ($schemaType instanceof \AliAslani\Apilex\Support\Generator\Types\UnknownType) {
             $schemaType = (new StringType)->mergeAttributes($schemaType->attributes());
         }
 

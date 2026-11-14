@@ -1,14 +1,14 @@
 <?php
 
-namespace AliAslani\Scramble\Infer;
+namespace AliAslani\Apilex\Infer;
 
-use AliAslani\Scramble\Infer\Flow\ExpressionTypeInferrer;
-use AliAslani\Scramble\Infer\Flow\Nodes;
-use AliAslani\Scramble\Infer\Flow\StatementNode;
-use AliAslani\Scramble\Infer\Flow\TerminateNode;
-use AliAslani\Scramble\Infer\Flow\TerminationKind;
-use AliAslani\Scramble\Infer\Scope\Scope;
-use AliAslani\Scramble\Support\Type\Type;
+use AliAslani\Apilex\Infer\Flow\ExpressionTypeInferrer;
+use AliAslani\Apilex\Infer\Flow\Nodes;
+use AliAslani\Apilex\Infer\Flow\StatementNode;
+use AliAslani\Apilex\Infer\Flow\TerminateNode;
+use AliAslani\Apilex\Infer\Flow\TerminationKind;
+use AliAslani\Apilex\Infer\Scope\Scope;
+use AliAslani\Apilex\Support\Type\Type;
 use PhpParser\Node;
 use PhpParser\Node\Expr;
 use PhpParser\Node\Expr\Match_;

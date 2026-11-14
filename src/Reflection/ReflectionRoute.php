@@ -1,6 +1,6 @@
 <?php
 
-namespace AliAslani\Scramble\Reflection;
+namespace AliAslani\Apilex\Reflection;
 
 use Illuminate\Contracts\Routing\UrlRoutable;
 use Illuminate\Routing\Route;

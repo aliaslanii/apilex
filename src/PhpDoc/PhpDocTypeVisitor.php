@@ -1,6 +1,6 @@
 <?php
 
-namespace AliAslani\Scramble\PhpDoc;
+namespace AliAslani\Apilex\PhpDoc;
 
 use PHPStan\PhpDocParser\Ast\Type\TypeNode;
 

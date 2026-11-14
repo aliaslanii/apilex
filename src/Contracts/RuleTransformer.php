@@ -1,10 +1,10 @@
 <?php
 
-namespace AliAslani\Scramble\Contracts;
+namespace AliAslani\Apilex\Contracts;
 
-use AliAslani\Scramble\Support\Generator\Types\Type;
-use AliAslani\Scramble\Support\RuleTransforming\NormalizedRule;
-use AliAslani\Scramble\Support\RuleTransforming\RuleTransformerContext;
+use AliAslani\Apilex\Support\Generator\Types\Type;
+use AliAslani\Apilex\Support\RuleTransforming\NormalizedRule;
+use AliAslani\Apilex\Support\RuleTransforming\RuleTransformerContext;
 
 interface RuleTransformer
 {

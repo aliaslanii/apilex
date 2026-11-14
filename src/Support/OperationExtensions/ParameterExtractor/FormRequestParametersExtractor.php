@@ -1,18 +1,18 @@
 <?php
 
-namespace AliAslani\Scramble\Support\OperationExtensions\ParameterExtractor;
+namespace AliAslani\Apilex\Support\OperationExtensions\ParameterExtractor;
 
-use AliAslani\Scramble\Attributes\SchemaName;
-use AliAslani\Scramble\Infer;
-use AliAslani\Scramble\Support\Generator\TypeTransformer;
-use AliAslani\Scramble\Support\OperationExtensions\RequestBodyExtension;
-use AliAslani\Scramble\Support\OperationExtensions\RulesEvaluator\ComposedFormRequestRulesEvaluator;
-use AliAslani\Scramble\Support\OperationExtensions\RulesExtractor\GeneratesParametersFromRules;
-use AliAslani\Scramble\Support\OperationExtensions\RulesExtractor\ParametersExtractionResult;
-use AliAslani\Scramble\Support\RouteInfo;
-use AliAslani\Scramble\Support\SchemaClassDocReflector;
-use AliAslani\Scramble\Support\Type\ObjectType;
-use AliAslani\Scramble\Support\Type\Reference\MethodCallReferenceType;
+use AliAslani\Apilex\Attributes\SchemaName;
+use AliAslani\Apilex\Infer;
+use AliAslani\Apilex\Support\Generator\TypeTransformer;
+use AliAslani\Apilex\Support\OperationExtensions\RequestBodyExtension;
+use AliAslani\Apilex\Support\OperationExtensions\RulesEvaluator\ComposedFormRequestRulesEvaluator;
+use AliAslani\Apilex\Support\OperationExtensions\RulesExtractor\GeneratesParametersFromRules;
+use AliAslani\Apilex\Support\OperationExtensions\RulesExtractor\ParametersExtractionResult;
+use AliAslani\Apilex\Support\RouteInfo;
+use AliAslani\Apilex\Support\SchemaClassDocReflector;
+use AliAslani\Apilex\Support\Type\ObjectType;
+use AliAslani\Apilex\Support\Type\Reference\MethodCallReferenceType;
 use Illuminate\Support\Arr;
 use PhpParser\PrettyPrinter;
 use ReflectionClass;

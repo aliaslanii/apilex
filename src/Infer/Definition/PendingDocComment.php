@@ -1,9 +1,9 @@
 <?php
 
-namespace AliAslani\Scramble\Infer\Definition;
+namespace AliAslani\Apilex\Infer\Definition;
 
-use AliAslani\Scramble\Infer\Services\FileNameResolver;
-use AliAslani\Scramble\Support\PhpDoc;
+use AliAslani\Apilex\Infer\Services\FileNameResolver;
+use AliAslani\Apilex\Support\PhpDoc;
 use PHPStan\PhpDocParser\Ast\PhpDoc\PhpDocNode;
 
 class PendingDocComment

@@ -1,16 +1,16 @@
 <?php
 
-namespace AliAslani\Scramble\Attributes;
+namespace AliAslani\Apilex\Attributes;
 
-use AliAslani\Scramble\PhpDoc\PhpDocTypeHelper;
-use AliAslani\Scramble\Support\Generator\Header as OpenApiHeader;
-use AliAslani\Scramble\Support\Generator\MissingValue as OpenApiMissingValue;
-use AliAslani\Scramble\Support\Generator\Schema;
-use AliAslani\Scramble\Support\Generator\Types\MixedType;
-use AliAslani\Scramble\Support\Generator\Types\StringType;
-use AliAslani\Scramble\Support\Generator\Types\Type as OpenApiType;
-use AliAslani\Scramble\Support\Generator\TypeTransformer;
-use AliAslani\Scramble\Support\PhpDoc;
+use AliAslani\Apilex\PhpDoc\PhpDocTypeHelper;
+use AliAslani\Apilex\Support\Generator\Header as OpenApiHeader;
+use AliAslani\Apilex\Support\Generator\MissingValue as OpenApiMissingValue;
+use AliAslani\Apilex\Support\Generator\Schema;
+use AliAslani\Apilex\Support\Generator\Types\MixedType;
+use AliAslani\Apilex\Support\Generator\Types\StringType;
+use AliAslani\Apilex\Support\Generator\Types\Type as OpenApiType;
+use AliAslani\Apilex\Support\Generator\TypeTransformer;
+use AliAslani\Apilex\Support\PhpDoc;
 use Attribute;
 use PHPStan\PhpDocParser\Ast\Type\IdentifierTypeNode;
 

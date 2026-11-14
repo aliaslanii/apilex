@@ -1,9 +1,9 @@
 <?php
 
-namespace AliAslani\Scramble\Exceptions;
+namespace AliAslani\Apilex\Exceptions;
 
-use AliAslani\Scramble\Console\Commands\Components\Code;
-use AliAslani\Scramble\Support\Generator\Types\Type;
+use AliAslani\Apilex\Console\Commands\Components\Code;
+use AliAslani\Apilex\Support\Generator\Types\Type;
 use Exception;
 use Illuminate\Console\OutputStyle;
 use Illuminate\Routing\Route;

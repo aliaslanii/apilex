@@ -1,11 +1,11 @@
 <?php
 
-namespace AliAslani\Scramble\Support\Generator;
+namespace AliAslani\Apilex\Support\Generator;
 
-use AliAslani\Scramble\Support\Generator\SecuritySchemes\ApiKeySecurityScheme;
-use AliAslani\Scramble\Support\Generator\SecuritySchemes\HttpSecurityScheme;
-use AliAslani\Scramble\Support\Generator\SecuritySchemes\Oauth2SecurityScheme;
-use AliAslani\Scramble\Support\Generator\SecuritySchemes\OpenIdConnectUrlSecurityScheme;
+use AliAslani\Apilex\Support\Generator\SecuritySchemes\ApiKeySecurityScheme;
+use AliAslani\Apilex\Support\Generator\SecuritySchemes\HttpSecurityScheme;
+use AliAslani\Apilex\Support\Generator\SecuritySchemes\Oauth2SecurityScheme;
+use AliAslani\Apilex\Support\Generator\SecuritySchemes\OpenIdConnectUrlSecurityScheme;
 
 class SecurityScheme
 {

@@ -1,15 +1,15 @@
 <?php
 
-namespace AliAslani\Scramble\Support;
+namespace AliAslani\Apilex\Support;
 
-use AliAslani\Scramble\Infer;
-use AliAslani\Scramble\Infer\Reflector\ClosureReflector;
-use AliAslani\Scramble\Infer\Reflector\MethodReflector;
-use AliAslani\Scramble\Support\IndexBuilders\Bag;
-use AliAslani\Scramble\Support\IndexBuilders\RequestParametersBuilder;
-use AliAslani\Scramble\Support\IndexBuilders\ScopeCollector;
-use AliAslani\Scramble\Support\OperationExtensions\ParameterExtractor\InferredParameter;
-use AliAslani\Scramble\Support\Type\FunctionType;
+use AliAslani\Apilex\Infer;
+use AliAslani\Apilex\Infer\Reflector\ClosureReflector;
+use AliAslani\Apilex\Infer\Reflector\MethodReflector;
+use AliAslani\Apilex\Support\IndexBuilders\Bag;
+use AliAslani\Apilex\Support\IndexBuilders\RequestParametersBuilder;
+use AliAslani\Apilex\Support\IndexBuilders\ScopeCollector;
+use AliAslani\Apilex\Support\OperationExtensions\ParameterExtractor\InferredParameter;
+use AliAslani\Apilex\Support\Type\FunctionType;
 use Closure;
 use Illuminate\Routing\Route;
 use Laravel\SerializableClosure\Support\ReflectionClosure;

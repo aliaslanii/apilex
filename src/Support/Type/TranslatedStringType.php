@@ -1,9 +1,9 @@
 <?php
 
-namespace AliAslani\Scramble\Support\Type;
+namespace AliAslani\Apilex\Support\Type;
 
-use AliAslani\Scramble\Support\Type\Contracts\LateResolvingType;
-use AliAslani\Scramble\Support\Type\Literal\LiteralStringType;
+use AliAslani\Apilex\Support\Type\Contracts\LateResolvingType;
+use AliAslani\Apilex\Support\Type\Literal\LiteralStringType;
 use Illuminate\Translation\Translator;
 
 class TranslatedStringType extends StringType implements LateResolvingType

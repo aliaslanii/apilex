@@ -1,10 +1,10 @@
 <?php
 
-namespace AliAslani\Scramble\Support\Type\Literal;
+namespace AliAslani\Apilex\Support\Type\Literal;
 
-use AliAslani\Scramble\Support\Type\Contracts\LiteralType;
-use AliAslani\Scramble\Support\Type\FloatType;
-use AliAslani\Scramble\Support\Type\Type;
+use AliAslani\Apilex\Support\Type\Contracts\LiteralType;
+use AliAslani\Apilex\Support\Type\FloatType;
+use AliAslani\Apilex\Support\Type\Type;
 
 class LiteralFloatType extends FloatType implements LiteralType
 {

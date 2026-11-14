@@ -1,15 +1,15 @@
 <?php
 
-namespace AliAslani\Scramble\Console\Commands;
+namespace AliAslani\Apilex\Console\Commands;
 
-use AliAslani\Scramble\Generator;
-use AliAslani\Scramble\Scramble;
+use AliAslani\Apilex\Apilex;
+use AliAslani\Apilex\Generator;
 use Illuminate\Console\Command;
 use Illuminate\Support\Facades\File;
 
 class ExportDocumentation extends Command
 {
-    protected $signature = 'scramble:export
+    protected $signature = 'apilex:export
         {--path= : The path to save the exported JSON file}
         {--api=default : The API to export a documentation for}
     ';
@@ -21,7 +21,7 @@ class ExportDocumentation extends Command
         $api = $this->option('api');
         $path = $this->option('path');
 
-        $config = Scramble::getGeneratorConfig($api);
+        $config = Apilex::getGeneratorConfig($api);
 
         $specification = json_encode($generator($config), JSON_PRETTY_PRINT | JSON_UNESCAPED_SLASHES);
 

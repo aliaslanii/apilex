@@ -1,8 +1,8 @@
 <?php
 
-namespace AliAslani\Scramble\Support\TypeToSchemaExtensions;
+namespace AliAslani\Apilex\Support\TypeToSchemaExtensions;
 
-use AliAslani\Scramble\Support\Generator\Types as OpenApiTypes;
+use AliAslani\Apilex\Support\Generator\Types as OpenApiTypes;
 
 trait MergesOpenApiObjects
 {

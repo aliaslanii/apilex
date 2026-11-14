@@ -1,8 +1,8 @@
 <?php
 
-namespace AliAslani\Scramble\Configuration;
+namespace AliAslani\Apilex\Configuration;
 
-use AliAslani\Scramble\Support\Generator\ServerVariable;
+use AliAslani\Apilex\Support\Generator\ServerVariable;
 
 class ServerVariables
 {

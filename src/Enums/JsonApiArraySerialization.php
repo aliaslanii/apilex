@@ -1,6 +1,6 @@
 <?php
 
-namespace AliAslani\Scramble\Enums;
+namespace AliAslani\Apilex\Enums;
 
 enum JsonApiArraySerialization
 {

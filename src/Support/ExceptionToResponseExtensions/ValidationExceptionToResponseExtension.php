@@ -1,14 +1,14 @@
 <?php
 
-namespace AliAslani\Scramble\Support\ExceptionToResponseExtensions;
+namespace AliAslani\Apilex\Support\ExceptionToResponseExtensions;
 
-use AliAslani\Scramble\Extensions\ExceptionToResponseExtension;
-use AliAslani\Scramble\Support\Generator\Reference;
-use AliAslani\Scramble\Support\Generator\Response;
-use AliAslani\Scramble\Support\Generator\Schema;
-use AliAslani\Scramble\Support\Generator\Types as OpenApiTypes;
-use AliAslani\Scramble\Support\Type\ObjectType;
-use AliAslani\Scramble\Support\Type\Type;
+use AliAslani\Apilex\Extensions\ExceptionToResponseExtension;
+use AliAslani\Apilex\Support\Generator\Reference;
+use AliAslani\Apilex\Support\Generator\Response;
+use AliAslani\Apilex\Support\Generator\Schema;
+use AliAslani\Apilex\Support\Generator\Types as OpenApiTypes;
+use AliAslani\Apilex\Support\Type\ObjectType;
+use AliAslani\Apilex\Support\Type\Type;
 use Illuminate\Support\Str;
 use Illuminate\Validation\ValidationException;
 

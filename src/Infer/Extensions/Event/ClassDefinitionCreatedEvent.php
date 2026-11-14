@@ -1,8 +1,8 @@
 <?php
 
-namespace AliAslani\Scramble\Infer\Extensions\Event;
+namespace AliAslani\Apilex\Infer\Extensions\Event;
 
-use AliAslani\Scramble\Infer\Definition\ClassDefinition;
+use AliAslani\Apilex\Infer\Definition\ClassDefinition;
 
 class ClassDefinitionCreatedEvent
 {

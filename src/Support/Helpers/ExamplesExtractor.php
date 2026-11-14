@@ -1,8 +1,8 @@
 <?php
 
-namespace AliAslani\Scramble\Support\Helpers;
+namespace AliAslani\Apilex\Support\Helpers;
 
-use AliAslani\Scramble\Support\Generator\MissingValue;
+use AliAslani\Apilex\Support\Generator\MissingValue;
 use PHPStan\PhpDocParser\Ast\PhpDoc\PhpDocNode;
 
 /**

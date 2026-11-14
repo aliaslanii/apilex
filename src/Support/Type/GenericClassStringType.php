@@ -1,9 +1,9 @@
 <?php
 
-namespace AliAslani\Scramble\Support\Type;
+namespace AliAslani\Apilex\Support\Type;
 
-use AliAslani\Scramble\Support\Type\Contracts\Generic;
-use AliAslani\Scramble\Support\Type\Contracts\LiteralString;
+use AliAslani\Apilex\Support\Type\Contracts\Generic;
+use AliAslani\Apilex\Support\Type\Contracts\LiteralString;
 
 class GenericClassStringType extends AbstractType implements Generic, LiteralString
 {

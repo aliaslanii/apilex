@@ -1,5 +1,5 @@
 <?php
 
-namespace AliAslani\Scramble\Attributes;
+namespace AliAslani\Apilex\Attributes;
 
 class MissingValue {}

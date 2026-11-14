@@ -1,9 +1,9 @@
 <?php
 
-namespace AliAslani\Scramble\Infer\Handler;
+namespace AliAslani\Apilex\Infer\Handler;
 
-use AliAslani\Scramble\Infer\Extensions\ExpressionExceptionExtension;
-use AliAslani\Scramble\Infer\Scope\Scope;
+use AliAslani\Apilex\Infer\Extensions\ExpressionExceptionExtension;
+use AliAslani\Apilex\Infer\Scope\Scope;
 use PhpParser\Node;
 
 class ExceptionInferringExtensions

@@ -1,21 +1,21 @@
 <?php
 
-namespace AliAslani\Scramble\Support\OperationExtensions\ParameterExtractor;
+namespace AliAslani\Apilex\Support\OperationExtensions\ParameterExtractor;
 
-use AliAslani\Scramble\GeneratorConfig;
-use AliAslani\Scramble\Reflection\ReflectionJsonApiResource;
-use AliAslani\Scramble\Support\Factories\JsonApiQueryParameterFactory;
-use AliAslani\Scramble\Support\Generator\Parameter;
-use AliAslani\Scramble\Support\OperationExtensions\RulesExtractor\ParametersExtractionResult;
-use AliAslani\Scramble\Support\RouteInfo;
-use AliAslani\Scramble\Support\Type\Contracts\LiteralString;
-use AliAslani\Scramble\Support\Type\Generic;
-use AliAslani\Scramble\Support\Type\Literal\LiteralBooleanType;
-use AliAslani\Scramble\Support\Type\ObjectType;
-use AliAslani\Scramble\Support\Type\TemplateType;
-use AliAslani\Scramble\Support\Type\Type;
-use AliAslani\Scramble\Support\Type\TypeWalker;
-use AliAslani\Scramble\Support\TypeManagers\JsonApiResourceTypeManager;
+use AliAslani\Apilex\GeneratorConfig;
+use AliAslani\Apilex\Reflection\ReflectionJsonApiResource;
+use AliAslani\Apilex\Support\Factories\JsonApiQueryParameterFactory;
+use AliAslani\Apilex\Support\Generator\Parameter;
+use AliAslani\Apilex\Support\OperationExtensions\RulesExtractor\ParametersExtractionResult;
+use AliAslani\Apilex\Support\RouteInfo;
+use AliAslani\Apilex\Support\Type\Contracts\LiteralString;
+use AliAslani\Apilex\Support\Type\Generic;
+use AliAslani\Apilex\Support\Type\Literal\LiteralBooleanType;
+use AliAslani\Apilex\Support\Type\ObjectType;
+use AliAslani\Apilex\Support\Type\TemplateType;
+use AliAslani\Apilex\Support\Type\Type;
+use AliAslani\Apilex\Support\Type\TypeWalker;
+use AliAslani\Apilex\Support\TypeManagers\JsonApiResourceTypeManager;
 use Illuminate\Http\Resources\JsonApi\JsonApiResource;
 
 class JsonApiResourceParametersExtractor implements ParameterExtractor

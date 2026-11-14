@@ -1,9 +1,9 @@
 <?php
 
-namespace AliAslani\Scramble\Infer\Visitors;
+namespace AliAslani\Apilex\Infer\Visitors;
 
-use AliAslani\Scramble\Infer\Services\FileNameResolver;
-use AliAslani\Scramble\Support\PhpDoc;
+use AliAslani\Apilex\Infer\Services\FileNameResolver;
+use AliAslani\Apilex\Support\PhpDoc;
 use Illuminate\Support\Str;
 use PhpParser\Comment;
 use PhpParser\Comment\Doc;

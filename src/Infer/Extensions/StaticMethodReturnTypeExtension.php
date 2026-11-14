@@ -1,9 +1,9 @@
 <?php
 
-namespace AliAslani\Scramble\Infer\Extensions;
+namespace AliAslani\Apilex\Infer\Extensions;
 
-use AliAslani\Scramble\Infer\Extensions\Event\StaticMethodCallEvent;
-use AliAslani\Scramble\Support\Type\Type;
+use AliAslani\Apilex\Infer\Extensions\Event\StaticMethodCallEvent;
+use AliAslani\Apilex\Support\Type\Type;
 
 interface StaticMethodReturnTypeExtension extends InferExtension
 {

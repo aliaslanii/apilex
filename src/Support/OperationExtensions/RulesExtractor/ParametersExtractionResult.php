@@ -1,8 +1,8 @@
 <?php
 
-namespace AliAslani\Scramble\Support\OperationExtensions\RulesExtractor;
+namespace AliAslani\Apilex\Support\OperationExtensions\RulesExtractor;
 
-use AliAslani\Scramble\Support\Generator\Parameter;
+use AliAslani\Apilex\Support\Generator\Parameter;
 
 /**
  * @internal

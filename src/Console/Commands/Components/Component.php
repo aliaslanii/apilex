@@ -1,6 +1,6 @@
 <?php
 
-namespace AliAslani\Scramble\Console\Commands\Components;
+namespace AliAslani\Apilex\Console\Commands\Components;
 
 use Illuminate\Console\OutputStyle;
 

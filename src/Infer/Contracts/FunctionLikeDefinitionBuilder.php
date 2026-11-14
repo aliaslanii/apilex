@@ -1,8 +1,8 @@
 <?php
 
-namespace AliAslani\Scramble\Infer\Contracts;
+namespace AliAslani\Apilex\Infer\Contracts;
 
-use AliAslani\Scramble\Infer\Definition\FunctionLikeDefinition;
+use AliAslani\Apilex\Infer\Definition\FunctionLikeDefinition;
 
 interface FunctionLikeDefinitionBuilder
 {

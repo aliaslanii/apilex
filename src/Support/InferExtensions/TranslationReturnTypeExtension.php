@@ -1,12 +1,12 @@
 <?php
 
-namespace AliAslani\Scramble\Support\InferExtensions;
+namespace AliAslani\Apilex\Support\InferExtensions;
 
-use AliAslani\Scramble\Infer\Extensions\Event\FunctionCallEvent;
-use AliAslani\Scramble\Infer\Extensions\FunctionReturnTypeExtension;
-use AliAslani\Scramble\Support\Type\StringType;
-use AliAslani\Scramble\Support\Type\TranslatedStringType;
-use AliAslani\Scramble\Support\Type\Type;
+use AliAslani\Apilex\Infer\Extensions\Event\FunctionCallEvent;
+use AliAslani\Apilex\Infer\Extensions\FunctionReturnTypeExtension;
+use AliAslani\Apilex\Support\Type\StringType;
+use AliAslani\Apilex\Support\Type\TranslatedStringType;
+use AliAslani\Apilex\Support\Type\Type;
 
 class TranslationReturnTypeExtension implements FunctionReturnTypeExtension
 {

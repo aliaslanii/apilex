@@ -1,6 +1,6 @@
 <?php
 
-namespace AliAslani\Scramble\Support\IndexBuilders;
+namespace AliAslani\Apilex\Support\IndexBuilders;
 
 /**
  * @template T of array<string, mixed>

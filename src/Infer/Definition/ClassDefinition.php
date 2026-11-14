@@ -1,29 +1,29 @@
 <?php
 
-namespace AliAslani\Scramble\Infer\Definition;
+namespace AliAslani\Apilex\Infer\Definition;
 
-use AliAslani\Scramble\Infer\Analyzer\MethodAnalyzer;
-use AliAslani\Scramble\Infer\Contracts\ClassDefinition as ClassDefinitionContract;
-use AliAslani\Scramble\Infer\DefinitionBuilders\FunctionLikeAstDefinitionBuilder;
-use AliAslani\Scramble\Infer\DefinitionBuilders\FunctionLikeReflectionDefinitionBuilder;
-use AliAslani\Scramble\Infer\Reflector\ClassReflector;
-use AliAslani\Scramble\Infer\Scope\GlobalScope;
-use AliAslani\Scramble\Infer\Scope\Index;
-use AliAslani\Scramble\Infer\Scope\NodeTypesResolver;
-use AliAslani\Scramble\Infer\Scope\Scope;
-use AliAslani\Scramble\Infer\Scope\ScopeContext;
-use AliAslani\Scramble\Infer\Services\FileNameResolver;
-use AliAslani\Scramble\PhpDoc\PhpDocTypeHelper;
-use AliAslani\Scramble\Scramble;
-use AliAslani\Scramble\Support\IndexBuilders\IndexBuilder;
-use AliAslani\Scramble\Support\PhpDoc;
-use AliAslani\Scramble\Support\Type\FunctionType;
-use AliAslani\Scramble\Support\Type\Generic;
-use AliAslani\Scramble\Support\Type\ObjectType;
-use AliAslani\Scramble\Support\Type\TemplateType;
-use AliAslani\Scramble\Support\Type\Type;
-use AliAslani\Scramble\Support\Type\TypeWalker;
-use AliAslani\Scramble\Support\Type\UnknownType;
+use AliAslani\Apilex\Apilex;
+use AliAslani\Apilex\Infer\Analyzer\MethodAnalyzer;
+use AliAslani\Apilex\Infer\Contracts\ClassDefinition as ClassDefinitionContract;
+use AliAslani\Apilex\Infer\DefinitionBuilders\FunctionLikeAstDefinitionBuilder;
+use AliAslani\Apilex\Infer\DefinitionBuilders\FunctionLikeReflectionDefinitionBuilder;
+use AliAslani\Apilex\Infer\Reflector\ClassReflector;
+use AliAslani\Apilex\Infer\Scope\GlobalScope;
+use AliAslani\Apilex\Infer\Scope\Index;
+use AliAslani\Apilex\Infer\Scope\NodeTypesResolver;
+use AliAslani\Apilex\Infer\Scope\Scope;
+use AliAslani\Apilex\Infer\Scope\ScopeContext;
+use AliAslani\Apilex\Infer\Services\FileNameResolver;
+use AliAslani\Apilex\PhpDoc\PhpDocTypeHelper;
+use AliAslani\Apilex\Support\IndexBuilders\IndexBuilder;
+use AliAslani\Apilex\Support\PhpDoc;
+use AliAslani\Apilex\Support\Type\FunctionType;
+use AliAslani\Apilex\Support\Type\Generic;
+use AliAslani\Apilex\Support\Type\ObjectType;
+use AliAslani\Apilex\Support\Type\TemplateType;
+use AliAslani\Apilex\Support\Type\Type;
+use AliAslani\Apilex\Support\Type\TypeWalker;
+use AliAslani\Apilex\Support\Type\UnknownType;
 use Illuminate\Support\Collection;
 use Illuminate\Support\Str;
 use PhpParser\ErrorHandler\Throwing;
@@ -109,7 +109,7 @@ class ClassDefinition implements ClassDefinitionContract
 
         if (
             $reflectionMethod->class === $this->name
-            || Scramble::infer()->config->shouldAnalyzeAst($reflectionMethod->class)
+            || Apilex::infer()->config->shouldAnalyzeAst($reflectionMethod->class)
         ) {
             return $this->methods[$reflectionMethod->name] = new FunctionLikeDefinition(
                 new FunctionType(
@@ -187,7 +187,7 @@ class ClassDefinition implements ClassDefinitionContract
                 return false;
             }
 
-            return ! Scramble::infer()->config->shouldAnalyzeAst($traitName);
+            return ! Apilex::infer()->config->shouldAnalyzeAst($traitName);
         }
 
         return false;

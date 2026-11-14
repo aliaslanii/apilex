@@ -1,10 +1,10 @@
 <?php
 
-namespace AliAslani\Scramble\Contracts;
+namespace AliAslani\Apilex\Contracts;
 
-use AliAslani\Scramble\Support\RuleTransforming\NormalizedRule;
-use AliAslani\Scramble\Support\RuleTransforming\RuleTransformerContext;
-use AliAslani\Scramble\Support\RuleTransforming\SchemaBag;
+use AliAslani\Apilex\Support\RuleTransforming\NormalizedRule;
+use AliAslani\Apilex\Support\RuleTransforming\RuleTransformerContext;
+use AliAslani\Apilex\Support\RuleTransforming\SchemaBag;
 
 interface AllRulesSchemasTransformer
 {

@@ -1,29 +1,29 @@
 <?php
 
-namespace AliAslani\Scramble\Infer\Services;
+namespace AliAslani\Apilex\Infer\Services;
 
-use AliAslani\Scramble\Infer\Contracts\Index as IndexContract;
-use AliAslani\Scramble\Infer\Definition\ClassDefinition;
-use AliAslani\Scramble\Infer\Definition\FunctionLikeDefinition;
-use AliAslani\Scramble\Infer\Scope\Scope;
-use AliAslani\Scramble\Support\Type\CallableStringType;
-use AliAslani\Scramble\Support\Type\FunctionType;
-use AliAslani\Scramble\Support\Type\Literal\LiteralStringType;
-use AliAslani\Scramble\Support\Type\MixedType;
-use AliAslani\Scramble\Support\Type\ObjectType;
-use AliAslani\Scramble\Support\Type\Reference\AbstractReferenceType;
-use AliAslani\Scramble\Support\Type\Reference\CallableCallReferenceType;
-use AliAslani\Scramble\Support\Type\Reference\ConstFetchReferenceType;
-use AliAslani\Scramble\Support\Type\Reference\MethodCallReferenceType;
-use AliAslani\Scramble\Support\Type\Reference\NewCallReferenceType;
-use AliAslani\Scramble\Support\Type\Reference\PropertyFetchReferenceType;
-use AliAslani\Scramble\Support\Type\Reference\StaticMethodCallReferenceType;
-use AliAslani\Scramble\Support\Type\Reference\StaticReference;
-use AliAslani\Scramble\Support\Type\SelfType;
-use AliAslani\Scramble\Support\Type\TemplateType;
-use AliAslani\Scramble\Support\Type\Type;
-use AliAslani\Scramble\Support\Type\TypeWalker;
-use AliAslani\Scramble\Support\Type\UnknownType;
+use AliAslani\Apilex\Infer\Contracts\Index as IndexContract;
+use AliAslani\Apilex\Infer\Definition\ClassDefinition;
+use AliAslani\Apilex\Infer\Definition\FunctionLikeDefinition;
+use AliAslani\Apilex\Infer\Scope\Scope;
+use AliAslani\Apilex\Support\Type\CallableStringType;
+use AliAslani\Apilex\Support\Type\FunctionType;
+use AliAslani\Apilex\Support\Type\Literal\LiteralStringType;
+use AliAslani\Apilex\Support\Type\MixedType;
+use AliAslani\Apilex\Support\Type\ObjectType;
+use AliAslani\Apilex\Support\Type\Reference\AbstractReferenceType;
+use AliAslani\Apilex\Support\Type\Reference\CallableCallReferenceType;
+use AliAslani\Apilex\Support\Type\Reference\ConstFetchReferenceType;
+use AliAslani\Apilex\Support\Type\Reference\MethodCallReferenceType;
+use AliAslani\Apilex\Support\Type\Reference\NewCallReferenceType;
+use AliAslani\Apilex\Support\Type\Reference\PropertyFetchReferenceType;
+use AliAslani\Apilex\Support\Type\Reference\StaticMethodCallReferenceType;
+use AliAslani\Apilex\Support\Type\Reference\StaticReference;
+use AliAslani\Apilex\Support\Type\SelfType;
+use AliAslani\Apilex\Support\Type\TemplateType;
+use AliAslani\Apilex\Support\Type\Type;
+use AliAslani\Apilex\Support\Type\TypeWalker;
+use AliAslani\Apilex\Support\Type\UnknownType;
 
 class ShallowTypeResolver
 {

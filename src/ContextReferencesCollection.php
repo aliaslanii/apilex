@@ -1,8 +1,8 @@
 <?php
 
-namespace AliAslani\Scramble;
+namespace AliAslani\Apilex;
 
-use AliAslani\Scramble\Support\Generator\Reference;
+use AliAslani\Apilex\Support\Generator\Reference;
 use Illuminate\Support\Str;
 
 /** @internal */

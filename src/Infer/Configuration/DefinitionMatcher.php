@@ -1,6 +1,6 @@
 <?php
 
-namespace AliAslani\Scramble\Infer\Configuration;
+namespace AliAslani\Apilex\Infer\Configuration;
 
 interface DefinitionMatcher
 {

@@ -1,9 +1,9 @@
 <?php
 
-namespace AliAslani\Scramble\Contracts;
+namespace AliAslani\Apilex\Contracts;
 
-use AliAslani\Scramble\Configuration\SecurityDocumentationContext;
-use AliAslani\Scramble\GeneratorConfig;
+use AliAslani\Apilex\Configuration\SecurityDocumentationContext;
+use AliAslani\Apilex\GeneratorConfig;
 
 interface SecurityDocumentationStrategy
 {

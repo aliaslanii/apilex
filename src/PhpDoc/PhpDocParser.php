@@ -1,6 +1,6 @@
 <?php
 
-namespace AliAslani\Scramble\PhpDoc;
+namespace AliAslani\Apilex\PhpDoc;
 
 use PHPStan\PhpDocParser\Ast;
 use PHPStan\PhpDocParser\Parser\PhpDocParser as VendorPhpDocParser;
@@ -14,7 +14,7 @@ class PhpDocParser extends VendorPhpDocParser
             $tag = '@return';
         }
 
-        if ($tag === '@scramble-return') {
+        if ($tag === '@apilex-return') {
             $tag = '@return';
         }
 

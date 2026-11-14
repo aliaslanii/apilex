@@ -1,9 +1,9 @@
 <?php
 
-namespace AliAslani\Scramble\Support\Type;
+namespace AliAslani\Apilex\Support\Type;
 
-use AliAslani\Scramble\Support\Type\Contracts\LiteralType;
-use AliAslani\Scramble\Support\Type\Literal\LiteralStringType;
+use AliAslani\Apilex\Support\Type\Contracts\LiteralType;
+use AliAslani\Apilex\Support\Type\Literal\LiteralStringType;
 
 /**
  * Represents an array with known keys. This may represent a list as well.

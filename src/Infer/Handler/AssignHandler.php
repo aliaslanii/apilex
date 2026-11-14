@@ -1,15 +1,15 @@
 <?php
 
-namespace AliAslani\Scramble\Infer\Handler;
+namespace AliAslani\Apilex\Infer\Handler;
 
-use AliAslani\Scramble\Infer\Scope\Scope;
-use AliAslani\Scramble\Support\Type\ArrayItemType_;
-use AliAslani\Scramble\Support\Type\KeyedArrayType;
-use AliAslani\Scramble\Support\Type\Literal\LiteralIntegerType;
-use AliAslani\Scramble\Support\Type\OffsetAccessType;
-use AliAslani\Scramble\Support\Type\OffsetSetType;
-use AliAslani\Scramble\Support\Type\TemplatePlaceholderType;
-use AliAslani\Scramble\Support\Type\Type;
+use AliAslani\Apilex\Infer\Scope\Scope;
+use AliAslani\Apilex\Support\Type\ArrayItemType_;
+use AliAslani\Apilex\Support\Type\KeyedArrayType;
+use AliAslani\Apilex\Support\Type\Literal\LiteralIntegerType;
+use AliAslani\Apilex\Support\Type\OffsetAccessType;
+use AliAslani\Apilex\Support\Type\OffsetSetType;
+use AliAslani\Apilex\Support\Type\TemplatePlaceholderType;
+use AliAslani\Apilex\Support\Type\Type;
 use Illuminate\Support\Arr;
 use PhpParser\Node;
 use PhpParser\Node\Expr;

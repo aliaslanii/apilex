@@ -1,17 +1,17 @@
 <?php
 
-namespace AliAslani\Scramble\Console\Commands;
+namespace AliAslani\Apilex\Console\Commands;
 
-use AliAslani\Scramble\Console\Commands\Concerns\ManagesDocumentationCache;
-use AliAslani\Scramble\Generator;
-use AliAslani\Scramble\Scramble;
+use AliAslani\Apilex\Apilex;
+use AliAslani\Apilex\Console\Commands\Concerns\ManagesDocumentationCache;
+use AliAslani\Apilex\Generator;
 use Illuminate\Console\Command;
 
 class CacheDocumentation extends Command
 {
     use ManagesDocumentationCache;
 
-    protected $signature = 'scramble:cache
+    protected $signature = 'apilex:cache
         {--api=* : The API to cache a documentation for (by default, caches all APIs)}
     ';
 
@@ -29,7 +29,7 @@ class CacheDocumentation extends Command
         }
 
         foreach ($this->resolveApis() as $api) {
-            $config = Scramble::getGeneratorConfig($api);
+            $config = Apilex::getGeneratorConfig($api);
 
             cache()->store($store)->forever(
                 $this->cacheKey($api),

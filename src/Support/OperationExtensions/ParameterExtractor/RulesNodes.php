@@ -1,8 +1,8 @@
 <?php
 
-namespace AliAslani\Scramble\Support\OperationExtensions\ParameterExtractor;
+namespace AliAslani\Apilex\Support\OperationExtensions\ParameterExtractor;
 
-use AliAslani\Scramble\Support\OperationExtensions\RulesEvaluator\ConstFetchEvaluator;
+use AliAslani\Apilex\Support\OperationExtensions\RulesEvaluator\ConstFetchEvaluator;
 use PhpParser\ConstExprEvaluationException;
 use PhpParser\ConstExprEvaluator;
 use PhpParser\Node;

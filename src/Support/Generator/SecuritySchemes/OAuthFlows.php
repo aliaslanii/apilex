@@ -1,6 +1,6 @@
 <?php
 
-namespace AliAslani\Scramble\Support\Generator\SecuritySchemes;
+namespace AliAslani\Apilex\Support\Generator\SecuritySchemes;
 
 class OAuthFlows
 {

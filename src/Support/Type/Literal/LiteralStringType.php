@@ -1,10 +1,10 @@
 <?php
 
-namespace AliAslani\Scramble\Support\Type\Literal;
+namespace AliAslani\Apilex\Support\Type\Literal;
 
-use AliAslani\Scramble\Support\Type\Contracts\LiteralString;
-use AliAslani\Scramble\Support\Type\StringType;
-use AliAslani\Scramble\Support\Type\Type;
+use AliAslani\Apilex\Support\Type\Contracts\LiteralString;
+use AliAslani\Apilex\Support\Type\StringType;
+use AliAslani\Apilex\Support\Type\Type;
 
 class LiteralStringType extends StringType implements LiteralString
 {

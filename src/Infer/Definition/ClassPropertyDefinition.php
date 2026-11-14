@@ -1,8 +1,8 @@
 <?php
 
-namespace AliAslani\Scramble\Infer\Definition;
+namespace AliAslani\Apilex\Infer\Definition;
 
-use AliAslani\Scramble\Support\Type\Type;
+use AliAslani\Apilex\Support\Type\Type;
 use PHPStan\PhpDocParser\Ast\PhpDoc\PhpDocNode;
 
 class ClassPropertyDefinition

@@ -1,9 +1,9 @@
 <?php
 
-namespace AliAslani\Scramble\Infer\SimpleTypeGetters;
+namespace AliAslani\Apilex\Infer\SimpleTypeGetters;
 
-use AliAslani\Scramble\Support\Type\BooleanType;
-use AliAslani\Scramble\Support\Type\Type;
+use AliAslani\Apilex\Support\Type\BooleanType;
+use AliAslani\Apilex\Support\Type\Type;
 use PhpParser\Node;
 
 class BooleanNotTypeGetter

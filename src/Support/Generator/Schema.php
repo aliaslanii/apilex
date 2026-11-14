@@ -1,10 +1,10 @@
 <?php
 
-namespace AliAslani\Scramble\Support\Generator;
+namespace AliAslani\Apilex\Support\Generator;
 
-use AliAslani\Scramble\Support\Generator\Types\ObjectType;
-use AliAslani\Scramble\Support\Generator\Types\StringType;
-use AliAslani\Scramble\Support\Generator\Types\Type;
+use AliAslani\Apilex\Support\Generator\Types\ObjectType;
+use AliAslani\Apilex\Support\Generator\Types\StringType;
+use AliAslani\Apilex\Support\Generator\Types\Type;
 use Illuminate\Support\Collection;
 
 class Schema

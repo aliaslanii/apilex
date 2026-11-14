@@ -1,6 +1,6 @@
 <?php
 
-namespace AliAslani\Scramble\Support\Generator;
+namespace AliAslani\Apilex\Support\Generator;
 
 class SecurityRequirement
 {
@@ -25,4 +25,4 @@ class SecurityRequirement
 }
 
 // To keep backward compatibility
-class_alias(SecurityRequirement::class, 'AliAslani\Scramble\Support\Generator\Security');
+class_alias(SecurityRequirement::class, 'AliAslani\Apilex\Support\Generator\Security');

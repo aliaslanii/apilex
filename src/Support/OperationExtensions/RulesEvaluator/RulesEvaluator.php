@@ -1,8 +1,8 @@
 <?php
 
-namespace AliAslani\Scramble\Support\OperationExtensions\RulesEvaluator;
+namespace AliAslani\Apilex\Support\OperationExtensions\RulesEvaluator;
 
-use AliAslani\Scramble\Exceptions\RulesEvaluationException;
+use AliAslani\Apilex\Exceptions\RulesEvaluationException;
 
 interface RulesEvaluator
 {

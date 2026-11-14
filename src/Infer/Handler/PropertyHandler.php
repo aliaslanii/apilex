@@ -1,14 +1,14 @@
 <?php
 
-namespace AliAslani\Scramble\Infer\Handler;
+namespace AliAslani\Apilex\Infer\Handler;
 
-use AliAslani\Scramble\Infer\Definition\AttributeDefinition;
-use AliAslani\Scramble\Infer\Definition\ClassPropertyDefinition;
-use AliAslani\Scramble\Infer\Definition\PendingDocComment;
-use AliAslani\Scramble\Infer\Definition\PropertyVisibility;
-use AliAslani\Scramble\Infer\Scope\Scope;
-use AliAslani\Scramble\Support\Type\TemplateType;
-use AliAslani\Scramble\Support\Type\TypeHelper;
+use AliAslani\Apilex\Infer\Definition\AttributeDefinition;
+use AliAslani\Apilex\Infer\Definition\ClassPropertyDefinition;
+use AliAslani\Apilex\Infer\Definition\PendingDocComment;
+use AliAslani\Apilex\Infer\Definition\PropertyVisibility;
+use AliAslani\Apilex\Infer\Scope\Scope;
+use AliAslani\Apilex\Support\Type\TemplateType;
+use AliAslani\Apilex\Support\Type\TypeHelper;
 use Illuminate\Support\Str;
 use PhpParser\Node;
 use ReflectionProperty;

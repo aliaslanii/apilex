@@ -1,11 +1,11 @@
 <?php
 
-namespace AliAslani\Scramble\Infer\Extensions\Event;
+namespace AliAslani\Apilex\Infer\Extensions\Event;
 
-use AliAslani\Scramble\Infer\Contracts\ArgumentTypeBag;
-use AliAslani\Scramble\Infer\Definition\FunctionLikeDefinition;
-use AliAslani\Scramble\Infer\Extensions\Event\Concerns\ArgumentTypesAware;
-use AliAslani\Scramble\Infer\Scope\Scope;
+use AliAslani\Apilex\Infer\Contracts\ArgumentTypeBag;
+use AliAslani\Apilex\Infer\Definition\FunctionLikeDefinition;
+use AliAslani\Apilex\Infer\Extensions\Event\Concerns\ArgumentTypesAware;
+use AliAslani\Apilex\Infer\Scope\Scope;
 use PhpParser\Node\Expr\CallLike;
 
 class SideEffectCallEvent

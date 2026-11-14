@@ -1,9 +1,9 @@
 <?php
 
-namespace AliAslani\Scramble\Support;
+namespace AliAslani\Apilex\Support;
 
-use AliAslani\Scramble\Support\Generator\Server;
-use AliAslani\Scramble\Support\Generator\ServerVariable;
+use AliAslani\Apilex\Support\Generator\Server;
+use AliAslani\Apilex\Support\Generator\ServerVariable;
 use Illuminate\Support\Str;
 
 class ServerFactory

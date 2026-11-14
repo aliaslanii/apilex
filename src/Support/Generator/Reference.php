@@ -1,10 +1,10 @@
 <?php
 
-namespace AliAslani\Scramble\Support\Generator;
+namespace AliAslani\Apilex\Support\Generator;
 
-use AliAslani\Scramble\Support\Generator\Combined\AnyOf;
-use AliAslani\Scramble\Support\Generator\Types\NullType;
-use AliAslani\Scramble\Support\Generator\Types\Type;
+use AliAslani\Apilex\Support\Generator\Combined\AnyOf;
+use AliAslani\Apilex\Support\Generator\Types\NullType;
+use AliAslani\Apilex\Support\Generator\Types\Type;
 use Illuminate\Support\Str;
 
 class Reference extends Type

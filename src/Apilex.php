@@ -1,22 +1,22 @@
 <?php
 
-namespace AliAslani\Scramble;
+namespace AliAslani\Apilex;
 
-use AliAslani\Scramble\Configuration\GeneratorConfigCollection;
-use AliAslani\Scramble\Extensions\ExceptionToResponseExtension;
-use AliAslani\Scramble\Extensions\OperationExtension;
-use AliAslani\Scramble\Extensions\TypeToSchemaExtension;
-use AliAslani\Scramble\Http\Middleware\RestrictedDocsAccess;
-use AliAslani\Scramble\Infer\Extensions\InferExtension;
-use AliAslani\Scramble\Support\Generator\Operation;
-use AliAslani\Scramble\Support\Generator\ServerVariable;
-use AliAslani\Scramble\Support\Generator\Types\Type as OpenApiType;
-use AliAslani\Scramble\Support\RouteInfo;
+use AliAslani\Apilex\Configuration\GeneratorConfigCollection;
+use AliAslani\Apilex\Extensions\ExceptionToResponseExtension;
+use AliAslani\Apilex\Extensions\OperationExtension;
+use AliAslani\Apilex\Extensions\TypeToSchemaExtension;
+use AliAslani\Apilex\Http\Middleware\RestrictedDocsAccess;
+use AliAslani\Apilex\Infer\Extensions\InferExtension;
+use AliAslani\Apilex\Support\Generator\Operation;
+use AliAslani\Apilex\Support\Generator\ServerVariable;
+use AliAslani\Apilex\Support\Generator\Types\Type as OpenApiType;
+use AliAslani\Apilex\Support\RouteInfo;
 use Illuminate\Routing\Route;
 use Illuminate\Support\Arr;
 use Illuminate\Support\Facades\Route as RouteFacade;
 
-class Scramble
+class Apilex
 {
     const DEFAULT_API = 'default';
 
@@ -113,7 +113,7 @@ class Scramble
 
     /**
      * @param  bool  $throw  When `true` documentation won't be generated in case of the error. When `false`,
-     *                       documentation will be generated but errors will be available in `scramble:analyze` command.
+     *                       documentation will be generated but errors will be available in `apilex:analyze` command.
      */
     public static function enforceSchema(callable $cb, string|callable $errorMessageGetter, array $ignorePaths = [], bool $throw = true)
     {

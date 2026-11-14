@@ -1,8 +1,8 @@
 <?php
 
-namespace AliAslani\Scramble\Configuration;
+namespace AliAslani\Apilex\Configuration;
 
-use AliAslani\Scramble\GeneratorConfig;
+use AliAslani\Apilex\GeneratorConfig;
 use Illuminate\Support\Collection;
 
 class SecurityDocumentationContext
