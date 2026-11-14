@@ -1,6 +1,6 @@
 <?php
 
-namespace AliAslani\Scramble\Http\Middleware;
+namespace AliAslani\Apilex\Http\Middleware;
 
 use Closure;
 use Illuminate\Http\Request;
@@ -20,11 +20,10 @@ class RestrictedDocsAccess
         // 1. Check Token Auth
         $configuredToken = config('api-docs.auth.token');
         if (! empty($configuredToken) && is_string($configuredToken)) {
-            $providedToken = $request->query('token')
-                ?? $request->header('X-Api-Docs-Token')
+            $providedToken = $request->header('X-Api-Docs-Token')
                 ?? $request->bearerToken();
 
-            if ($providedToken === $configuredToken) {
+            if (is_string($providedToken) && hash_equals($configuredToken, $providedToken)) {
                 return $next($request);
             }
         }

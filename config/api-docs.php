@@ -1,10 +1,10 @@
 <?php
 
-use AliAslani\Scramble\Http\Middleware\RestrictedDocsAccess;
+use AliAslani\Apilex\Http\Middleware\RestrictedDocsAccess;
 
 return [
     /*
-     * Which routes to document. String or array form; use Scramble::routes() for custom selection.
+     * Which routes to document. String or array form; use Apilex::routes() for custom selection.
      *
      * 'api_path' => [
      *     'include' => 'api',
@@ -16,7 +16,7 @@ return [
      *
      * One static include → default server is /{include} and paths are stripped (/users).
      * Multiple includes or wildcards → server defaults to / and paths stay full (/api/users).
-     * Override with `servers`, or use Scramble::registerApi() for separate bases.
+     * Override with `servers`, or use Apilex::registerApi() for separate bases.
      */
     'api_path' => 'api',
 
@@ -34,7 +34,7 @@ return [
     /*
      * Cache configuration for the generated OpenAPI document.
      *
-     * Use `scramble:cache` to warm the cache and `scramble:clear` to invalidate it.
+     * Use `apilex:cache` to warm the cache and `apilex:clear` to invalidate it.
      */
     'cache' => [
         'key' => 'api-docs.openapi',
@@ -105,7 +105,7 @@ return [
     'servers' => null,
 
     /**
-     * Determines how Scramble stores the descriptions of enum cases.
+     * Determines how Apilex stores the descriptions of enum cases.
      * Available options:
      * - 'description' – Case descriptions are stored as the enum schema's description using table formatting.
      * - 'extension' – Case descriptions are stored in the `x-enumDescriptions` enum schema extension.
@@ -116,7 +116,7 @@ return [
     'enum_cases_description_strategy' => 'description',
 
     /**
-     * Determines how Scramble stores the names of enum cases.
+     * Determines how Apilex stores the names of enum cases.
      * Available options:
      * - 'names' – Case names are stored in the `x-enumNames` enum schema extension.
      * - 'varnames' - Case names are stored in the `x-enum-varnames` enum schema extension.
@@ -125,26 +125,48 @@ return [
     'enum_cases_names_strategy' => false,
 
     /**
-     * When Scramble encounters deep objects in query parameters, it flattens the parameters so the generated
+     * When Apilex encounters deep objects in query parameters, it flattens the parameters so the generated
      * OpenAPI document correctly describes the API. Flattening deep query parameters is relevant until
      * OpenAPI 3.2 is released and query string structure can be described properly.
      *
      * For example, this nested validation rule describes the object with `bar` property:
      * `['foo.bar' => ['required', 'int']]`.
      *
-     * When `flatten_deep_query_parameters` is `true`, Scramble will document the parameter like so:
+     * When `flatten_deep_query_parameters` is `true`, Apilex will document the parameter like so:
      * `{"name":"foo[bar]", "schema":{"type":"int"}, "required":true}`.
      *
-     * When `flatten_deep_query_parameters` is `false`, Scramble will document the parameter like so:
+     * When `flatten_deep_query_parameters` is `false`, Apilex will document the parameter like so:
      *  `{"name":"foo", "schema": {"type":"object", "properties":{"bar":{"type": "int"}}, "required": ["bar"]}, "required":true}`.
      */
     'flatten_deep_query_parameters' => true,
 
+    /*
+     * Path users are redirected to after a successful login.
+     */
+    'ui_route' => '/docs/api',
+
     'auth' => [
         'enabled' => env('API_DOCS_AUTH_ENABLED', true),
-        'username' => env('API_DOCS_USERNAME', 'admin'),
-        'password' => env('API_DOCS_PASSWORD', 'secret'),
-        'token' => env('API_DOCS_TOKEN', null),
+
+        /*
+         * Login credentials. In the `local` environment `admin` / `secret` are used when these are
+         * not set. In any other environment login is refused until both are configured.
+         *
+         * The password may be plain text or a hash (bcrypt/argon, e.g. from `Hash::make()`).
+         */
+        'username' => env('API_DOCS_USERNAME'),
+        'password' => env('API_DOCS_PASSWORD'),
+
+        /*
+         * Optional token for non-browser access. Sent via `X-Api-Docs-Token` header or
+         * `Authorization: Bearer` (query string tokens are not accepted).
+         */
+        'token' => env('API_DOCS_TOKEN'),
+
+        /*
+         * Max login attempts per minute (per IP).
+         */
+        'max_attempts' => 5,
     ],
 
     'middleware' => [
@@ -169,13 +191,13 @@ return [
      * Customize with a class-string or [class, options]:
      *
      * 'security_strategy' => [
-     *     \AliAslani\Scramble\SecurityDocumentation\MiddlewareAuthSecurityStrategy::class,
+     *     \AliAslani\Apilex\SecurityDocumentation\MiddlewareAuthSecurityStrategy::class,
      *     [
      *         'middleware' => ['auth', 'auth:*'],
-     *         'scheme' => \AliAslani\Scramble\Support\Generator\SecurityScheme::http('bearer'),
+     *         'scheme' => \AliAslani\Apilex\Support\Generator\SecurityScheme::http('bearer'),
      *     ],
      * ],
      */
-    // 'security_strategy' => \AliAslani\Scramble\SecurityDocumentation\MiddlewareAuthSecurityStrategy::class,
+    // 'security_strategy' => \AliAslani\Apilex\SecurityDocumentation\MiddlewareAuthSecurityStrategy::class,
     'security_strategy' => null,
 ];
